@@ -15,6 +15,13 @@ async def main():
                 await pg.locator(sel).first.click(timeout=3000); rep['cookie']=sel; break
             except Exception: pass
         await pg.wait_for_timeout(1500)
+        # zamknięcie reklamowego okna (popin)
+        try:
+            await pg.keyboard.press('Escape'); await pg.wait_for_timeout(500)
+            await pg.locator('.v-dialog--active button[aria-label="Zamknij"], .v-dialog--active .close-button, button[aria-label="Zamknij"]:visible').first.click(timeout=3000)
+            rep['popin']='closed'
+        except Exception as e: rep['popin']=str(e)[:150]
+        await pg.wait_for_timeout(1500)
         try:
             await pg.get_by_role('button', name=re.compile('^\\s*TAK\\s*$', re.I)).first.click(timeout=10000)
         except Exception as e: rep['click_err']=str(e)
