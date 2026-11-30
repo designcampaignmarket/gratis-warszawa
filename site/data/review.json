@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:43:42+01:00",
+ "generated_at": "2026-11-30T15:40:07+01:00",
  "items": [
   {
    "store": "Lidl",
@@ -17,7 +17,7 @@
    "status": "needs_review",
    "reason": "nie rozpoznano opisu produktu",
    "promo_label": "2+1 GRATIS",
-   "page_number": 92,
+   "page_number": 93,
    "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-11-pon-kw49/ar/0",
    "evidence_text": "To wychodzi za sztukę 2 + 1 gratis",
    "valid_from": "2026-11-30",
