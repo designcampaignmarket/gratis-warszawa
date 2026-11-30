@@ -7,5 +7,5 @@ pytesseract>=0.3.10
 Pillow>=10.0
 pytest>=8.0
 # OCR Biedronki. Na GitHub Actions torch instalowany jest wcześniej w wersji CPU (mniejszy):
-#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 easyocr>=1.7
