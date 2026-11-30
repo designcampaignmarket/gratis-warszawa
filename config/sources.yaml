@@ -1,0 +1,100 @@
+# Źródła danych Gratis Warszawa.
+# status_weryfikacji: verified (sprawdzone na prawdziwych danych) / partial / unverified / unsupported
+# Ostatnia kontrola ręczna: 2026-11-30 (przeglądarka, sieć z Polski).
+# Wszystkie wymienione oferty są ogólnopolskie (obowiązują także w Warszawie).
+
+region: Warszawa
+timezone: Europe/Warsaw
+allow_images: false     # zdjęcia produktów tylko za zgodą sieci; domyślnie placeholder + link
+
+stores:
+  - id: kaufland
+    name: Kaufland
+    adapter: kaufland
+    enabled: true
+    url: https://sklep.kaufland.pl/oferta/przeglad.html?kloffer-week=current
+    source_type: HTML z osadzonym JSON (oficjalna strona)
+    region: ogólnopolska
+    verification_status: verified
+    restrictions: "Brak logowania i CAPTCHA. Część ofert wymaga karty Kaufland Card (oznaczane)."
+    last_checked: 2026-11-30
+    options:
+      weeks: [current, next]
+
+  - id: aldi
+    name: Aldi
+    adapter: aldi
+    enabled: true
+    url: https://www.aldi.pl/oferty.html
+    source_type: HTML (oficjalna strona)
+    region: ogólnopolska
+    verification_status: verified
+    restrictions: "Brak logowania. Termin odczytywany z identyfikatora sekcji (np. 30-11-6-12)."
+    last_checked: 2026-11-30
+    options:
+      urls: [https://www.aldi.pl/oferty.html]
+
+  - id: netto
+    name: Netto
+    adapter: netto
+    enabled: true
+    url: https://www.netto.pl/gazetka-netto/
+    source_type: JSON API platformy gazetek Tjek (używane przez netto.pl)
+    region: ogólnopolska
+    verification_status: verified
+    restrictions: "Publiczne API bez klucza; dealer_id acc54D."
+    last_checked: 2026-11-30
+    options:
+      dealer_id: acc54D
+
+  - id: lidl
+    name: Lidl
+    adapter: lidl
+    enabled: true
+    publish: false          # wyniki tylko do weryfikacji (review.json)
+    url: https://www.lidl.pl/c/nasze-gazetki/s10008614
+    source_type: API gazetek Schwarz + PDF
+    region: ogólnopolska
+    verification_status: partial
+    restrictions: "Brak danych strukturalnych o promocjach; PDF ~40 MB; wymaga ekstrakcji tekstu / OCR."
+    last_checked: 2026-11-30
+    options:
+      include_pattern: "^gazetka-"
+      max_flyers: 3
+
+  - id: biedronka
+    name: Biedronka
+    adapter: biedronka
+    enabled: true
+    publish: false          # wyniki OCR tylko do weryfikacji (review.json)
+    url: https://www.biedronka.pl/pl/gazetki
+    source_type: obrazy stron gazetki (wymaga OCR)
+    region: ogólnopolska
+    verification_status: partial
+    restrictions: "Brak tekstu i terminu końca w danych; termin tylko w treści obrazu. Strona home.biedronka.pl niezweryfikowana."
+    last_checked: 2026-11-30
+    options:
+      max_leaflets: 4
+      max_pages: 40
+
+  - id: carrefour
+    name: Carrefour
+    adapter: null
+    enabled: false
+    url: https://www.carrefour.pl/gazetka-handlowa
+    source_type: aplikacja JS bez znalezionego publicznego źródła danych
+    region: ogólnopolska
+    verification_status: unsupported
+    restrictions: "Strona ładuje gazetki skryptem; nie znaleziono dozwolonego źródła danych."
+    last_checked: 2026-11-30
+
+  - id: auchan
+    name: Auchan
+    adapter: null
+    enabled: false
+    url: https://www.auchan.pl/pl/gazetki
+    source_type: niezweryfikowane
+    region: ogólnopolska / lokalna
+    verification_status: unverified
+    restrictions: "Nie udało się sprawdzić struktury strony w tej wersji."
+    last_checked: 2026-11-30

@@ -1,0 +1,85 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-11-30T12:29:30+01:00",
+ "last_success_at": null,
+ "offers": [],
+ "sources": [
+  {
+   "store": "Kaufland",
+   "status": "error",
+   "last_success_at": null,
+   "checked_at": null,
+   "error_summary": "Dane nie zostały jeszcze pobrane — pierwsza aktualizacja wykonuje się w GitHub Actions.",
+   "offer_count": 0,
+   "review_count": 0,
+   "source_url": "https://sklep.kaufland.pl/oferta/przeglad.html?kloffer-week=current",
+   "note": null
+  },
+  {
+   "store": "Aldi",
+   "status": "error",
+   "last_success_at": null,
+   "checked_at": null,
+   "error_summary": "Dane nie zostały jeszcze pobrane — pierwsza aktualizacja wykonuje się w GitHub Actions.",
+   "offer_count": 0,
+   "review_count": 0,
+   "source_url": "https://www.aldi.pl/oferty.html",
+   "note": null
+  },
+  {
+   "store": "Netto",
+   "status": "error",
+   "last_success_at": null,
+   "checked_at": null,
+   "error_summary": "Dane nie zostały jeszcze pobrane — pierwsza aktualizacja wykonuje się w GitHub Actions.",
+   "offer_count": 0,
+   "review_count": 0,
+   "source_url": "https://www.netto.pl/gazetka-netto/",
+   "note": null
+  },
+  {
+   "store": "Lidl",
+   "status": "error",
+   "last_success_at": null,
+   "checked_at": null,
+   "error_summary": "Dane nie zostały jeszcze pobrane — pierwsza aktualizacja wykonuje się w GitHub Actions.",
+   "offer_count": 0,
+   "review_count": 0,
+   "source_url": "https://www.lidl.pl/c/nasze-gazetki/s10008614",
+   "note": null
+  },
+  {
+   "store": "Biedronka",
+   "status": "error",
+   "last_success_at": null,
+   "checked_at": null,
+   "error_summary": "Dane nie zostały jeszcze pobrane — pierwsza aktualizacja wykonuje się w GitHub Actions.",
+   "offer_count": 0,
+   "review_count": 0,
+   "source_url": "https://www.biedronka.pl/pl/gazetki",
+   "note": null
+  },
+  {
+   "store": "Carrefour",
+   "status": "unsupported",
+   "last_success_at": null,
+   "checked_at": "2026-11-30",
+   "error_summary": "Strona ładuje gazetki skryptem; nie znaleziono dozwolonego źródła danych.",
+   "offer_count": 0,
+   "review_count": 0,
+   "source_url": "https://www.carrefour.pl/gazetka-handlowa",
+   "note": "aplikacja JS bez znalezionego publicznego źródła danych"
+  },
+  {
+   "store": "Auchan",
+   "status": "unsupported",
+   "last_success_at": null,
+   "checked_at": "2026-11-30",
+   "error_summary": "Nie udało się sprawdzić struktury strony w tej wersji.",
+   "offer_count": 0,
+   "review_count": 0,
+   "source_url": "https://www.auchan.pl/pl/gazetki",
+   "note": "niezweryfikowane"
+  }
+ ]
+}

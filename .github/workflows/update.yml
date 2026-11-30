@@ -1,0 +1,86 @@
+name: Aktualizacja promocji i publikacja
+
+on:
+  workflow_dispatch:          # ręczny start: Actions → „Aktualizacja promocji i publikacja” → Run workflow
+  schedule:
+    - cron: "0 5 * * *"       # 05:00 UTC = 06:00 zimą / 07:00 latem w Warszawie (GitHub może opóźnić start)
+  push:
+    branches: [main]
+    paths: ["src/**", "site/index.html", "site/app.js", "site/styles.css", "config/**", "schemas/**", "requirements.txt", ".github/workflows/**"]
+
+concurrency:
+  group: gratis-warszawa-update
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write         # zapis tylko site/data/*.json (zachowanie ostatniej udanej wersji)
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Tesseract OCR (pol + eng)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-pol tesseract-ocr-eng
+
+      - name: Zależności Python
+        run: pip install -r requirements.txt
+
+      - name: Cache przetworzonych gazetek
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: leaflets-${{ hashFiles('config/sources.yaml', 'src/extract.py') }}-${{ github.run_id }}
+          restore-keys: |
+            leaflets-${{ hashFiles('config/sources.yaml', 'src/extract.py') }}-
+
+      - name: Testy
+        run: python -m pytest -q
+
+      - name: Zbieranie promocji
+        run: python -m src.pipeline --region Warsaw --output site/data/offers.json
+
+      - name: Walidacja wyniku
+        run: python -c "from src.validate import validate_file; d=validate_file('site/data/offers.json'); print('OK, ofert:', len(d['offers']))"
+
+      - name: Zapis danych w repozytorium
+        run: |
+          git config user.name "gratis-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/offers.json site/data/review.json
+          if git diff --cached --quiet; then
+            echo "Brak zmian w danych."
+          else
+            git commit -m "Aktualizacja promocji $(TZ=Europe/Warsaw date +'%Y-%m-%d %H:%M')"
+            git pull --rebase --autostash origin main || true
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

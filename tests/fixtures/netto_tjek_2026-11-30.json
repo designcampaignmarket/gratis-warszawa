@@ -1,0 +1,108 @@
+{
+ "_note": "FIXTURE TESTOWA: odpowiedź API Tjek dla Netto z 30.11.2026. Nie używać w produkcji.",
+ "catalog": {
+  "id": "K49xzrsW",
+  "label": "Netto Gazetka T49A Food 2026",
+  "run_from": "2026-11-29T23:00:00+0000",
+  "run_till": "2026-12-06T22:59:59+0000"
+ },
+ "offers": [
+  {
+   "id": "t1",
+   "heading": "Jogurt Łakomisie",
+   "description": "(różne rodzaje) 113 g Cena regularna: 3,09 za 1 szt. 27,35/1 kg Promocja obowiązuje od 30.11 do 5.12.2026 r. 2+1 GRATIS MIKSUJ DOWOLNIE",
+   "catalog_page": 18,
+   "pricing": {
+    "price": 3.09,
+    "pre_price": null,
+    "currency": "PLN"
+   },
+   "quantity": {
+    "pieces": {
+     "from": 1,
+     "to": 1,
+     "min": null,
+     "max": null
+    }
+   },
+   "run_from": "2026-11-29T23:00:00+0000",
+   "run_till": "2026-12-06T22:59:59+0000"
+  },
+  {
+   "id": "t2",
+   "heading": "Mus BoboVita Peppa Pig",
+   "description": "3+1 GRATIS\n(różne rodzaje)\n100 g\nCena regularna: 5,25 za 1 szt.\n52,50/1 kg\nPromocja obowiązuje od 30.11 do 5.12.2026 r.\nMIKSUJ DOWOLNIE",
+   "catalog_page": 40,
+   "pricing": {
+    "price": 5.25,
+    "pre_price": null,
+    "currency": "PLN"
+   },
+   "quantity": {
+    "pieces": {
+     "from": 1,
+     "to": 1,
+     "min": null,
+     "max": null
+    }
+   },
+   "run_from": "2026-11-29T23:00:00+0000",
+   "run_till": "2026-12-06T22:59:59+0000"
+  },
+  {
+   "id": "t3",
+   "heading": "Antyperspirant w sprayu Nivea",
+   "description": "1+1 GRATIS\nMIKSUJ DOWOLNIE\n(różne rodzaje)\n200 ml\nCena regularna: 21,99 za 1 szt.\n109,95/1 l",
+   "catalog_page": 39,
+   "pricing": {
+    "price": 21.99,
+    "pre_price": null,
+    "currency": "PLN"
+   },
+   "quantity": {
+    "pieces": {
+     "from": 1,
+     "to": 1,
+     "min": null,
+     "max": null
+    }
+   },
+   "run_from": "2026-11-29T23:00:00+0000",
+   "run_till": "2026-12-06T22:59:59+0000"
+  },
+  {
+   "id": "t4",
+   "heading": "Skrzynka małego majsterkowicza",
+   "description": "wiek 3+\n6 śrub z nakrętkami\n4 listewki\n1 opak.",
+   "catalog_page": 12,
+   "pricing": {
+    "price": 49,
+    "pre_price": null,
+    "currency": "PLN"
+   },
+   "run_from": "2026-11-01T23:00:00+0000",
+   "run_till": "2026-12-23T22:59:59+0000"
+  },
+  {
+   "id": "t5",
+   "heading": "Mini ciastko z kapustą i grzybami",
+   "description": "CENA ZA 1 SZT. PRZY ZAKUPIE 4 SZT.\n16% TANIEJ*\n40 g\n*w odniesieniu do ceny regularnej\nPrzy zakupie 4 szt. 0,99/1 szt. (24,75/1 kg)",
+   "catalog_page": 25,
+   "pricing": {
+    "price": 0.99,
+    "pre_price": 1.19,
+    "currency": "PLN"
+   },
+   "quantity": {
+    "pieces": {
+     "from": 1,
+     "to": 1,
+     "min": 4,
+     "max": null
+    }
+   },
+   "run_from": "2026-11-29T23:00:00+0000",
+   "run_till": "2026-12-06T22:59:59+0000"
+  }
+ ]
+}

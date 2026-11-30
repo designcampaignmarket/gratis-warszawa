@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gratis Warszawa — offers.json",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "last_success_at", "offers", "sources"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "last_success_at": {"type": ["string", "null"], "format": "date-time"},
+    "offers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "store", "product_name_pl", "category", "pack_size", "region", "promo_label",
+                     "promo_type", "is_equal_promo", "paid_qty", "free_qty", "regular_unit_price_grosz",
+                     "bundle_price_grosz", "effective_unit_price_grosz", "savings_grosz", "currency",
+                     "valid_from", "valid_to", "loyalty_required", "coupon_required", "purchase_limit",
+                     "conditions_pl", "conditions_ru", "source_url", "source_type", "leaflet_id",
+                     "page_number", "evidence_text", "image_url", "confidence", "verification_status",
+                     "last_seen_at"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
+          "store": {"type": "string", "minLength": 1},
+          "product_name_pl": {"type": "string", "minLength": 2},
+          "category": {"type": ["string", "null"]},
+          "pack_size": {"type": ["string", "null"]},
+          "region": {"type": "string"},
+          "promo_label": {"type": "string", "pattern": "^[1-9]\\+[1-9] GRATIS$"},
+          "promo_type": {"type": "string", "pattern": "^[1-9]\\+[1-9]$"},
+          "is_equal_promo": {"type": "boolean"},
+          "paid_qty": {"type": "integer", "minimum": 1, "maximum": 9},
+          "free_qty": {"type": "integer", "minimum": 1, "maximum": 9},
+          "regular_unit_price_grosz": {"type": ["integer", "null"], "minimum": 0},
+          "bundle_price_grosz": {"type": ["integer", "null"], "minimum": 0},
+          "effective_unit_price_grosz": {"type": ["integer", "null"], "minimum": 0},
+          "savings_grosz": {"type": ["integer", "null"], "minimum": 0},
+          "currency": {"const": "PLN"},
+          "valid_from": {"type": ["string", "null"], "format": "date"},
+          "valid_to": {"type": "string", "format": "date"},
+          "loyalty_required": {"type": ["boolean", "null"]},
+          "coupon_required": {"type": ["boolean", "null"]},
+          "purchase_limit": {"type": ["string", "null"]},
+          "conditions_pl": {"type": ["string", "null"]},
+          "conditions_ru": {"type": ["string", "null"]},
+          "source_url": {"type": "string", "pattern": "^https://"},
+          "source_type": {"enum": ["official_structured", "official_pdf", "official_ocr", "aggregator"]},
+          "leaflet_id": {"type": ["string", "null"]},
+          "page_number": {"type": ["integer", "null"], "minimum": 1},
+          "evidence_text": {"type": "string"},
+          "image_url": {"type": ["string", "null"], "pattern": "^https://"},
+          "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+          "verification_status": {"enum": ["confirmed_source", "auto_extracted", "stale"]},
+          "last_seen_at": {"type": "string", "format": "date-time"}
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["store", "status", "last_success_at", "checked_at", "error_summary", "offer_count"],
+        "properties": {
+          "store": {"type": "string"},
+          "status": {"enum": ["ok", "partial", "error", "unsupported"]},
+          "last_success_at": {"type": ["string", "null"]},
+          "checked_at": {"type": ["string", "null"]},
+          "error_summary": {"type": ["string", "null"]},
+          "offer_count": {"type": "integer", "minimum": 0},
+          "review_count": {"type": "integer", "minimum": 0},
+          "source_url": {"type": ["string", "null"]},
+          "note": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

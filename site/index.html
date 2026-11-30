@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gratis Warszawa — promocje 1+1, 2+2… GRATIS</title>
+  <meta name="description" content="Aktualne promocje 1+1, 2+2, 3+3, 4+4 i 5+5 GRATIS z gazetek sklepów w Warszawie. Bez rejestracji.">
+  <meta name="theme-color" content="#0a7a3d">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a7a3d'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3E1+1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#lista">Przejdź do ofert</a>
+  <header class="top">
+    <div class="wrap top__row">
+      <div>
+        <h1 class="brand">Gratis <span>Warszawa</span></h1>
+        <p class="meta" id="meta" aria-live="polite">Ładowanie danych…</p>
+      </div>
+      <button type="button" class="btn btn--share" id="share">Udostępnij</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="banner banner--warn" id="stale" hidden></div>
+
+    <section class="filters" aria-label="Filtry">
+      <div class="chips" role="group" aria-label="Typ promocji" id="types"></div>
+
+      <div class="row">
+        <label class="field field--grow">
+          <span class="sr">Szukaj produktu</span>
+          <input type="search" id="q" placeholder="Szukaj produktu…" autocomplete="off" enterkeyhint="search">
+        </label>
+      </div>
+
+      <div class="row row--selects">
+        <label class="field"><span class="label">Sklep</span><select id="store"><option value="">Wszystkie</option></select></label>
+        <label class="field"><span class="label">Kategoria</span><select id="cat"><option value="">Wszystkie</option></select></label>
+        <label class="field"><span class="label">Kiedy</span>
+          <select id="when">
+            <option value="current">Dzisiaj</option>
+            <option value="future">Wkrótce</option>
+            <option value="all">Wszystkie</option>
+          </select>
+        </label>
+        <label class="field"><span class="label">Sortuj</span>
+          <select id="sort">
+            <option value="end">Koniec promocji</option>
+            <option value="unit">Cena za sztukę</option>
+            <option value="saving">Oszczędność</option>
+            <option value="name">Nazwa</option>
+          </select>
+        </label>
+      </div>
+      <div class="row row--toggles">
+        <label class="check"><input type="checkbox" id="other"> Pokaż też 2+1, 3+1 itp.</label>
+        <label class="check"><input type="checkbox" id="favOnly"> Tylko ulubione</label>
+      </div>
+    </section>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <div id="state" class="state" role="status"></div>
+    <ul class="grid" id="lista" aria-label="Lista promocji"></ul>
+
+    <section class="panel" aria-labelledby="listH">
+      <h2 id="listH">Moja lista zakupów</h2>
+      <p class="hint">Zapisywana tylko na tym urządzeniu. Dodaj produkty przyciskiem „☆ Na listę”.</p>
+      <div id="shopping"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="srcH">
+      <h2 id="srcH">Status sklepów</h2>
+      <ul class="sources" id="sources"></ul>
+      <p class="hint">Promocje ogólnopolskie obowiązujące także w Warszawie. Dane pobierane automatycznie raz dziennie z oficjalnych stron sieci. Zawsze sprawdź warunki w oryginalnej gazetce — mogą obowiązywać limity i dostępność do wyczerpania zapasów.</p>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>Gratis Warszawa — prywatny, niekomercyjny agregator. Nie jest powiązany z żadną siecią handlową. Bez rejestracji i bez zbierania danych osobowych.</p>
+  </footer>
+
+  <template id="tpl-card">
+    <li class="card">
+      <div class="card__top">
+        <span class="badge"></span>
+        <span class="store"></span>
+      </div>
+      <div class="ph" aria-hidden="true"><span></span></div>
+      <h3 class="name"></h3>
+      <p class="pack"></p>
+      <div class="price">
+        <p class="price__bundle"></p>
+        <p class="price__unit"></p>
+        <p class="price__save"></p>
+      </div>
+      <p class="dates"></p>
+      <ul class="tags"></ul>
+      <div class="card__actions">
+        <a class="btn btn--src" target="_blank" rel="noopener noreferrer">Oryginalna gazetka</a>
+        <button type="button" class="btn btn--fav" aria-pressed="false">☆ Na listę</button>
+      </div>
+    </li>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
