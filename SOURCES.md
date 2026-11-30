@@ -12,7 +12,7 @@ logowania ani CAPTCHA; nie omijamy blokad. Wszystkie oferty poniżej to gazetki
 | **Lidl** | ⚠️ tylko do weryfikacji | `www.lidl.pl/c/nasze-gazetki/s10008614` → `endpoints.leaflets.schwarz/v4/flyer` | PDF (~40 MB) + opisy stron; brak danych strukturalnych promocji | Strony z dopiskiem „gratis” (np. Ryneczek Lidla, mięso z kuponem) — wymagają odczytu PDF/OCR |
 | **Biedronka** | ⚠️ tylko do weryfikacji | `www.biedronka.pl/pl/gazetki` → `press,id,…` → `leaflet-api.prod.biedronka.cloud/api/leaflets/<uuid>` | tylko obrazy stron (OCR) | Brak tekstu i daty końca w danych — termin widoczny tylko na obrazie |
 | **Carrefour** | ❌ nieobsługiwany | `www.carrefour.pl/gazetka-handlowa` | aplikacja JavaScript | Nie znaleziono publicznego źródła danych gazetki |
-| **Auchan** | ❔ niezweryfikowany | `www.auchan.pl/pl/gazetki` | — | Nie udało się sprawdzić struktury strony w tej wersji |
+| **Auchan** | ✅ działa (OCR) | `www.auchan.pl/pl/gazetki` → przeglądarka bez interfejsu (Playwright) → obrazy stron `aristorsmi001.blob.core.windows.net` | obrazy stron → EasyOCR | Bramka 18+ potwierdzana za wyraźną zgodą właścicielki (30.11.2026). Typ promocji z tekstu albo z rachunku ceny; „1+1 za 1 zł” odrzucane |
 
 Agregatory (Blix.pl, Ding.pl, Gazetkowo.pl) nie są używane w wersji 1.0 — oficjalne źródła
 trzech sieci wystarczają, a agregatory mają własne regulaminy i nie są źródłem pierwotnym.
