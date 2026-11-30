@@ -280,3 +280,14 @@ def test_biedronka_tiles_corega():
 def test_page_dates_range():
     assert page_dates("PONIEDZIAŁEK – ŚRODA 30.11-2.12", 2026) == (date(2026, 11, 30), date(2026, 12, 2))
     assert page_dates("brak dat", 2026) == (None, None)
+
+
+@pytest.mark.parametrize("name,ok", [
+    ("WSZYSTKIE PIWA DESPERADOS", True), ("KREM MOCUJĄCY DO PROTEZ COREGA, 70 G", True),
+    ("DOWOINIE<", False), ("DRUGI ZA", False), ("TERAZ TANIEJ", False), ("ZKARTĄ LUB", False),
+    ("'DOISZNE S", False), ("PONIEDZIAŁEK", False), ("46% TANIEJ", False), ("WSZYSTKIE", False),
+    ("WSZYSTKIE RYŻE", True), ("WSZYSTKIE AB", False), ("PIWO ŻATECKY", True),
+])
+def test_plausible_name(name, ok):
+    from src.extract import plausible_name
+    assert plausible_name(name) is ok

@@ -135,6 +135,14 @@ class LidlAdapter(Adapter):
         return res
 
 
+def _badge_lookup(boxes, bmap, x0, y0, x1, y1):
+    for b in boxes:
+        k = f"{int(b.x0)},{int(b.y0)}"
+        if k in bmap and abs(int(b.x0 - 0.1 * (b.x1 - b.x0)) - x0) <= 3 and abs(int(b.y0 - 1.6 * b.h) - y0) <= 3:
+            return bmap[k]
+    return None
+
+
 class BiedronkaAdapter(Adapter):
     """Biedronka: obrazy stron -> EasyOCR (pol+eng) -> kafelki „N+M GRATIS”.
     Wyniki per strona są zapisywane w cache, więc każda strona jest czytana tylko raz.
@@ -143,6 +151,18 @@ class BiedronkaAdapter(Adapter):
     store_id = "biedronka"
     store_name = "Biedronka"
     _reader = None
+
+    @staticmethod
+    def _prefilter(img_bytes: bytes) -> bool:
+        """Szybki Tesseract: czy strona w ogóle zawiera „gratis” / „N+N”? (oszczędza czas EasyOCR)."""
+        try:
+            import pytesseract
+            from PIL import Image
+            im = Image.open(io.BytesIO(img_bytes)).convert("L")
+            t = pytesseract.image_to_string(im, lang="pol+eng", config="--psm 11").lower()
+            return bool(re.search(r"gr?at[i1l]s|\d\s*\+\s*[\d\]|]", t))
+        except Exception:
+            return True  # brak Tesseracta -> nie pomijamy strony
 
     def _ocr(self, img_bytes: bytes):
         import numpy as np
@@ -166,7 +186,7 @@ class BiedronkaAdapter(Adapter):
         return boxes, im.width, im.height, read_badge
 
     def fetch(self) -> AdapterResult:
-        from ..extract import biedronka_offers_from_boxes, page_dates
+        from ..extract import OBox, biedronka_offers_from_boxes, page_dates
         res = AdapterResult(store=self.store_name, status="ok")
         today = today_warsaw()
         started = time.monotonic()
@@ -185,7 +205,7 @@ class BiedronkaAdapter(Adapter):
             if done >= max_leaflets:
                 break
             m = re.search(r"od-(\d{1,2})-(\d{1,2})$", p)
-            if not m or "home-od" in p:
+            if not m or re.search(self.config.get("skip_pattern", r"home-od"), p):
                 continue  # tylko gazetki spożywcze z datą startu w tytule
             try:
                 start = date(today.year, int(m.group(2)), int(m.group(1)))
@@ -209,15 +229,21 @@ class BiedronkaAdapter(Adapter):
             for i, img_url in enumerate(imgs[:max_pages], start=1):
                 if not img_url.startswith("https://"):
                     continue
-                key = "v3:" + hashlib.sha1(img_url.encode()).hexdigest()
+                key = "v4:" + hashlib.sha1(img_url.encode()).hexdigest()
                 keep.add(key)
                 cached = cache.get(key)
                 if cached is None:
                     if time.monotonic() - started > budget:
                         pending_pages += 1
                         continue
+                    img = self.session.get(img_url).content
+                    if not self._prefilter(img):
+                        cached = {"skip": True}
+                        cache.set(key, cached)
+                        pages_data.append((i, cached))
+                        continue
                     try:
-                        boxes, w, h, rb = self._ocr(self.session.get(img_url).content)
+                        boxes, w, h, rb = self._ocr(img)
                     except Exception as e:  # pojedyncza strona nie psuje całej gazetki
                         import logging, traceback
                         ocr_errors += 1
@@ -228,12 +254,31 @@ class BiedronkaAdapter(Adapter):
                         if ocr_errors >= 5 and not res.offers and not pages_data:
                             raise
                         continue
-                    text = " ".join(b.text for b in sorted(boxes, key=lambda o: (o.y0, o.x0)))
-                    pf, pt = page_dates(text, start.year)
-                    cached = {"dates": [pf.isoformat() if pf else None, pt.isoformat() if pt else None],
-                              "tiles": biedronka_offers_from_boxes(boxes, w, h, read_badge=rb)}
+                    badges = {}
+                    for g in boxes:
+                        if re.search(r"gr?at[i1l]s", g.text, re.I) and g.h >= 0.017 * h:
+                            bw = g.x1 - g.x0
+                            badges[f"{int(g.x0)},{int(g.y0)}"] = rb(int(g.x0 - 0.1 * bw), int(g.y0 - 1.6 * g.h),
+                                                                    int(g.x1 + 0.1 * bw), int(g.y0 + 0.1 * g.h))
+                    cached = {"w": w, "h": h, "badges": badges,
+                              "boxes": [[round(b.x0), round(b.y0), round(b.x1), round(b.y1), b.text, round(b.conf, 2)] for b in boxes]}
                     cache.set(key, cached)
                 pages_data.append((i, cached))
+            # odczyt kafelków z zapisanych ramek OCR (szybkie — bez ponownego OCR)
+            parsed = []
+            for i, c in pages_data:
+                if c.get("skip"):
+                    continue
+                boxes = [OBox(*b) for b in c["boxes"]]
+                bmap = c.get("badges", {})
+                text = " ".join(b.text for b in sorted(boxes, key=lambda o: (o.y0, o.x0)))
+                pf, pt = page_dates(text, start.year)
+                tiles = biedronka_offers_from_boxes(
+                    boxes, c["w"], c["h"],
+                    read_badge=lambda x0, y0, x1, y1, _b=boxes, _m=bmap: _badge_lookup(_b, _m, x0, y0, x1, y1))
+                parsed.append((i, {"dates": [pf.isoformat() if pf else None, pt.isoformat() if pt else None],
+                                   "tiles": tiles}))
+            pages_data = parsed
             # termin gazetki: najczęstszy zakres wielodniowy znaleziony na stronach
             ranges = [tuple(c["dates"]) for _, c in pages_data if c["dates"][0] and c["dates"][1] and c["dates"][0] != c["dates"][1]]
             leaflet_range = max(set(ranges), key=ranges.count) if ranges else (None, None)

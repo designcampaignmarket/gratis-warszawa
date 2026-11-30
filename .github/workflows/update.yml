@@ -18,7 +18,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     permissions:
       contents: write         # zapis tylko site/data/*.json (zachowanie ostatniej udanej wersji)
     env:
@@ -51,9 +51,9 @@ jobs:
         uses: actions/cache@v4
         with:
           path: .cache
-          key: leaflets-${{ hashFiles('config/sources.yaml', 'src/extract.py') }}-${{ github.run_id }}
+          key: leaflets-v4-${{ github.run_id }}
           restore-keys: |
-            leaflets-${{ hashFiles('config/sources.yaml', 'src/extract.py') }}-
+            leaflets-v4-
 
       - name: Testy
         run: python -m pytest -q

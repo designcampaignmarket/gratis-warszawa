@@ -78,7 +78,8 @@ stores:
     options:
       max_leaflets: 8
       max_pages: 120
-      time_budget_min: 45
+      time_budget_min: 85
+      skip_pattern: "home-od|hity-i-inspiracje"
 
   - id: carrefour
     name: Carrefour

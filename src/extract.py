@@ -212,6 +212,23 @@ def _aligned_group(cands: list[OBox], max_gap_factor: float = 1.8) -> list[OBox]
     return grp
 
 
+JUNK_NAME = re.compile(r"^(dowo|dowoz|drugi\s*za|teraz|z\s*kart|zkart|poniedzia|wtorek|środa|sroda|czwartek|piątek|"
+                       r"sobota|niedziela|tylko|\d+\s*%|miesz|limit|cena|super\s*cena|nowość|hit\b)", re.I)
+
+
+def plausible_name(name: str) -> bool:
+    """Odrzuca przekłamania OCR i fragmenty dekoracji zamiast nazwy produktu."""
+    n = name.strip()
+    if not n or not n[0].isalpha() or JUNK_NAME.search(n):
+        return False
+    words = re.findall(r"[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]{2,}", n)
+    if len(words) < 2:
+        return len(words) == 1 and len(words[0]) >= 6 and words[0].upper() != "WSZYSTKIE"
+    if words[0].upper() == "WSZYSTKIE" and len(words) < 3 and len(words[-1]) < 4:
+        return False
+    return True
+
+
 def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float, read_badge=None) -> list[dict]:
     """Kafelki „N+M GRATIS” ze strony Biedronki.
 
@@ -270,7 +287,7 @@ def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float,
             name = " ".join(name_parts)
         else:
             name = None  # nagłówek bez „WSZYSTKIE” bywa elementem dekoracji — nie zgadujemy
-        if name and len(re.sub(r"[^A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]", "", name)) < 4:
+        if name and not plausible_name(name):
             name = None
         cell_text = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: (round(o.y0 / 12), o.x0)))
         lim_box = next((o for o in cell if re.search(r"limit", o.text, re.I) and o.y0 > g.y1), None)
