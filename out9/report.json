@@ -1,6 +1,7 @@
 {
- "click_err": "Locator.click: Timeout 10000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"^\\s*TAK\\s*$\", re.IGNORECASE)).first\n    - locator resolved to <button type=\"button\" data-v-26d976ce=\"\" data-v-72ba0055=\"\" data-v-3b63f768=\"\" class=\"adult-button ml-4 button light large primary\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"onetrust-pc-dark-filter ot-fade-in\"></div> from <div data-nosnippet=\"true\" id=\"onetrust-consent-sdk\">…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"onetrust-pc-dark-filter ot-fade-in\"></div> from <div data-nosnippet=\"true\" id=\"onetrust-consent-sdk\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    19 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"onetrust-pc-dark-filter ot-fade-in\"></div> from <div data-nosnippet=\"true\" id=\"onetrust-consent-sdk\">…</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
- "text": "Przejdź do treści głównej\nLogowanie\nMenu\nSklepy\nFranczyza\n(otwiera się w nowej karcie)\nGazetki\nAplikacja\nZakupy online\n(otwiera się w nowej karcie)\nGazetki\nGazetka 4 tygodnie i mamy Święta? Na Spokojnie! Hipermarket Auchan\nGazetka przeznaczona dla osób pełnoletnich.\nCzy masz ukończone 18 lat?\nNIE\nTAK\nChcesz otrzymywać nowości?\nBądź na bieżąco, zapisz się do newslettera\nZAPISZ SIĘ DO NEWSLETTERA\nZaplanuj zakupy\nZakupy on-line\n(otwiera się w nowej karcie)\nNasze gazetki\nNasze sklepy\nProgram Skarbonka\nO Auchan\nPress room\n(otwiera się w nowej karcie)\nOferty Pracy\nStaże\nFranczyza\nMapa Witryny\nRecyklomaty\n(otwiera się w nowej karcie)\nInformacje prawne\nPolityka prywatności\nRegulaminy\nRegulaminy akcji promocyjnych\nInformacja o dostępności usług handlu elektronicznego Auchan Polska\n(otwiera się w nowej karcie)\nReklamacje\nWycofane produkty\n(otwiera się w nowej karcie)\nStrategie podatkowe\n(otwiera się w nowej karcie)\nPomoc\nKontakt\nFormularz kontaktowy\nFAQ\nZadzwoń: 22 444 02 22\nNapisz: kontakt@auchan.pl\nZgłoś naruszenie\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\nAuchan Retail International 2026 - Wszelkie prawa zastrzeżone\n(otwiera się w nowej karcie)\nNasza strona internetowa wykorzystuje pliki cookie oraz inne identyfikatory, w tym mobilne identyfikatory reklamowe, w celu zapewnienia prawidłowego działania strony, analizy ruchu oraz wyświetlania reklam. W zależności od Państwa wyborów oraz obowiązujących ustawień pliki cookie i identyfikatory reklamowe mogą być wykorzystywane zarówno do wyświetlania reklam spersonalizowanych, jak i niespersonalizowanych. Personalizacja reklam może polegać na dostosowywaniu wyświetlanych reklam do informacji o Państwa aktywności, zainteresowaniach lub preferencjach. Domyślnie aktywne są wyłącznie pliki cookie i technologie niezbędne do prawidłowego działania strony. Pozostałe kategorie, w tym analityczne, funkcjonalne i marketingowe, mogą być wykorzystywane zgodnie z dokonanymi przez Państwa wyborami. Mogą Państwo zaakceptować wszystkie opcjonalne technologie, odmówić ich wykorzystania (z wyjątkiem niezbędnych) lub szczegółowo zarządzać swoimi preferencjami w zakładce „Ustawienia plików cookie”. Więcej informacji o tym, jak Google wykorzystuje dane przekazywane przez firmy korzystające z jego usług, znajdą Państwo na stronie: Kliknij tutaj\nLista naszych partnerów\nAkceptuję wszystkie\nUstawienia plików cookie\nKontynuuj bez akceptacji",
+ "cookie": "button:has-text(\"Kontynuuj bez akceptacji\")",
+ "click_err": "Locator.click: Timeout 10000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"^\\s*TAK\\s*$\", re.IGNORECASE)).first\n    - locator resolved to <button type=\"button\" data-v-26d976ce=\"\" data-v-72ba0055=\"\" data-v-3b63f768=\"\" class=\"adult-button ml-4 button light large primary\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"v-overlay__scrim\"></div> from <div class=\"v-overlay v-overlay--active theme--dark\">…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"v-overlay__scrim\"></div> from <div class=\"v-overlay v-overlay--active theme--dark\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    19 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"v-overlay__scrim\"></div> from <div class=\"v-overlay v-overlay--active theme--dark\">…</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+ "text": "Przejdź do treści głównej\nLogowanie\nMenu\nSklepy\nFranczyza\n(otwiera się w nowej karcie)\nGazetki\nAplikacja\nZakupy online\n(otwiera się w nowej karcie)\nGazetki\nGazetka 4 tygodnie i mamy Święta? Na Spokojnie! Hipermarket Auchan\nGazetka przeznaczona dla osób pełnoletnich.\nCzy masz ukończone 18 lat?\nNIE\nTAK\nChcesz otrzymywać nowości?\nBądź na bieżąco, zapisz się do newslettera\nZAPISZ SIĘ DO NEWSLETTERA\nZaplanuj zakupy\nZakupy on-line\n(otwiera się w nowej karcie)\nNasze gazetki\nNasze sklepy\nProgram Skarbonka\nO Auchan\nPress room\n(otwiera się w nowej karcie)\nOferty Pracy\nStaże\nFranczyza\nMapa Witryny\nRecyklomaty\n(otwiera się w nowej karcie)\nInformacje prawne\nPolityka prywatności\nRegulaminy\nRegulaminy akcji promocyjnych\nInformacja o dostępności usług handlu elektronicznego Auchan Polska\n(otwiera się w nowej karcie)\nReklamacje\nWycofane produkty\n(otwiera się w nowej karcie)\nStrategie podatkowe\n(otwiera się w nowej karcie)\nPomoc\nKontakt\nFormularz kontaktowy\nFAQ\nZadzwoń: 22 444 02 22\nNapisz: kontakt@auchan.pl\nZgłoś naruszenie\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\nAuchan Retail International 2026 - Wszelkie prawa zastrzeżone\n(otwiera się w nowej karcie)",
  "imgs_dom": [
   [
    150,
@@ -131,6 +132,7 @@
  "iframes": [
   ""
  ],
+ "nav_err": "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Następny obraz\").first\n",
  "imgs_after_nav": [
   [
    1896,
@@ -223,7 +225,7 @@
   [
    200,
    "xhr",
-   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/newsletter-banner",
+   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/footer",
    "application/json; charset=UTF-8"
   ],
   [
@@ -235,13 +237,13 @@
   [
    200,
    "xhr",
-   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/tooltip",
+   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/newsletter-banner",
    "application/json; charset=UTF-8"
   ],
   [
    200,
    "xhr",
-   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/footer",
+   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/tooltip",
    "application/json; charset=UTF-8"
   ],
   [
@@ -264,18 +266,6 @@
   ],
   [
    200,
-   "xhr",
-   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/tracts/144332",
-   "application/json; charset=UTF-8"
-  ],
-  [
-   200,
-   "image",
-   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2019/11/appstore-1.1647872310.webp",
-   "image/webp"
-  ],
-  [
-   200,
    "image",
    "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2019/11/Pobierz-z-Google-Play.1647872310.webp",
    "image/webp"
@@ -289,8 +279,20 @@
   [
    200,
    "image",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2019/11/appstore-1.1647872310.webp",
+   "image/webp"
+  ],
+  [
+   200,
+   "image",
    "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/MOSSO-banner-Auchan-750x420-1.1795549633.webp",
    "image/webp"
+  ],
+  [
+   200,
+   "xhr",
+   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/tracts/144332",
+   "application/json; charset=UTF-8"
   ],
   [
    200,
