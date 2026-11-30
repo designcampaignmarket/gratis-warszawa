@@ -1,20 +1,20 @@
 import json, os, re, time, requests
+from urllib.parse import urljoin
 S=requests.Session(); S.headers.update({'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) GratisWarszawa-probe','Accept-Language':'pl-PL'})
-os.makedirs('out3',exist_ok=True); rep={}
-def get(u):
-    time.sleep(0.7)
-    try:
-        r=S.get(u,timeout=40); return r
-    except Exception as e: return e
-for u in ['https://www.auchan.pl/pl/gazetki','https://www.auchan.pl/pl/gazetki-promocyjne','https://www.auchan.pl/','https://zakupy.auchan.pl/','https://www.auchan.pl/pl/promocje']:
-    r=get(u)
-    if isinstance(r,Exception): rep[u]={'err':str(r)}; continue
-    h=r.text; fn='out3/'+re.sub(r'\W+','_',u)[-60:]+'.html'; open(fn,'w').write(h)
-    rep[u]={'status':r.status_code,'final':r.url,'len':len(h),
-      'hosts':sorted(set(re.findall(r'https?://([a-z0-9.-]+)',h)))[:80],
-      'gazetka_links':sorted(set(re.findall(r'href="([^"]*(?:gazetk|leaflet|flyer|katalog)[^"]*)"',h,re.I)))[:60],
-      'pdf':sorted(set(re.findall(r'https?://[^"\' ]+\.pdf',h)))[:20],
-      'iframes':re.findall(r'<iframe[^>]+src="([^"]+)"',h)[:10],
-      'gratis':[m.group(0) for m in re.finditer(r'.{0,80}(gratis|\d\s?\+\s?\d).{0,80}',re.sub(r'<[^>]+>',' ',h),re.I)][:15],
-      'next_data':'__NEXT_DATA__' in h, 'nuxt':'__NUXT__' in h}
-json.dump(rep,open('out3/report.json','w'),ensure_ascii=False,indent=1)
+os.makedirs('out4',exist_ok=True); rep={}
+base='https://www.auchan.pl/pl/gazetki'
+h=S.get(base,timeout=40).text
+srcs=[urljoin(base,s) for s in re.findall(r'<script[^>]+src="([^"]+)"',h)]+[urljoin(base,s) for s in re.findall(r'<link[^>]+href="([^"]+\.js)"',h)]
+rep['srcs']=srcs
+found={}
+for s in srcs[:15]:
+    try: js=S.get(s,timeout=60).text
+    except Exception as e: found[s]=str(e); continue
+    urls=sorted(set(re.findall(r'["\'`](https?://[^"\'`\s]{6,200})["\'`]',js)))
+    paths=sorted(set(re.findall(r'["\'`](/[a-zA-Z0-9_\-/{}.:]*(?:api|gazet|leaflet|newspaper|catalog|flyer|promo)[a-zA-Z0-9_\-/{}.:]*)["\'`]',js,re.I)))
+    ctx=[m.group(0) for m in re.finditer(r'.{0,120}(gazetk|leaflet|newspaper).{0,160}',js,re.I)][:30]
+    found[s]={'len':len(js),'urls':urls[:120],'paths':paths[:120],'ctx':ctx}
+    # chunks
+    for c in sorted(set(re.findall(r'["\'](js/[a-zA-Z0-9_.\-]+\.js)["\']',js)))[:0]: pass
+rep['found']=found
+json.dump(rep,open('out4/report.json','w'),ensure_ascii=False,indent=1)
