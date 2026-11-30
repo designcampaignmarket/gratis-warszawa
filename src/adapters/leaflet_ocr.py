@@ -116,7 +116,7 @@ class LidlAdapter(Adapter):
         r = page.rect
         x0, y0, x1, y1 = bbox
         w = max(x1 - x0, 120)
-        clip = pymupdf.Rect(max(r.x0, x0 - 0.35 * w), max(r.y0, y0 - 1.3 * w), min(r.x1, x1 + 0.35 * w), min(r.y1, y1 + 20))
+        clip = pymupdf.Rect(max(r.x0, x0 - 0.4 * w), max(r.y0, y0 - 0.55 * w), min(r.x1, x1 + 0.4 * w), min(r.y1, y1 + 0.9 * w))
         pix = page.get_pixmap(clip=clip, dpi=110)
         im = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
         return save_crop("lidl", key, im)
@@ -140,7 +140,7 @@ class LidlAdapter(Adapter):
             if vt and vt < today:
                 continue
             pdf_url = data.get("pdfUrl")
-            key = f"v3:{fid}:{data.get('fileSize')}:{data.get('id')}"
+            key = f"v4:{fid}:{data.get('fileSize')}:{data.get('id')}"
             keep.add(key)
             cached = cache.get(key)
             if cached is None:
