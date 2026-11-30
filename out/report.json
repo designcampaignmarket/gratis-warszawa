@@ -1,0 +1,464 @@
+{
+ "presses": [
+  "press,id,j37i922q8,title,moje-dania-gotowe-z-biedronki",
+  "pressadult,id,j3pdwzcqw,title,czas-na-toast-p-oferta-od-30-11",
+  "press,id,j231nf3q3,title,nie-do-wyrzucenia-to-good-to-go",
+  "press,id,j3v4bi683,title,home-od-28-11",
+  "press,id,1wrr3wbn0,title,home-od-21-11",
+  "press,id,j3jxlbng2,title,home-od-14-11",
+  "press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11",
+  "press,id,j3k8y5q7f,title,cyber-monday-oferta-od-30-11",
+  "press,id,j38cuy1uc,title,magiczna-kraina-zabawek",
+  "press,id,j3l0ne1wr,title,festiwal-nabiau-oferta-od-30-11",
+  "press,id,j3mlvlktc,title,wita-pene-smakoykw-od-30-11",
+  "press,id,j3omchtnt,title,hity-i-inspiracje-od-28-11",
+  "press,id,j3hx53uxn,title,codziennie-niskie-ceny-p-oferta-od-26-11",
+  "press,id,j3g1dihxw,title,hity-i-inspiracje-od-21-11",
+  "press,id,j316ef96n,title,wyprzeda"
+ ],
+ "cats": {
+  "/pl/owoce-warzywa": {
+   "status": 200,
+   "len": 102436,
+   "gratis": [],
+   "classes": []
+  },
+  "/pl/mieso-ryby": {
+   "status": 200,
+   "len": 228103,
+   "gratis": [],
+   "classes": []
+  },
+  "/pl/swieta": {
+   "status": 200,
+   "len": 366109,
+   "gratis": [],
+   "classes": [
+    "xmass-magia__product",
+    "xmass-magia__product is-hidden",
+    "xmass-magia__product-dates",
+    "xmass-magia__product-img",
+    "xmass-magia__product-name",
+    "xmass-magia__product-txt",
+    "xmass-magia__product-unit",
+    "xmass-magia__products js-xmass-magia-panel"
+   ]
+  },
+  "/pl/nowe-produkty": {
+   "status": 200,
+   "len": 243613,
+   "gratis": [],
+   "classes": []
+  },
+  "/pl/nowa-oferta": {
+   "status": 200,
+   "len": 139030,
+   "gratis": [],
+   "classes": []
+  },
+  "/pl/oferta-z-karta-moja-biedronka": {
+   "status": 200,
+   "len": 156587,
+   "gratis": [],
+   "classes": []
+  },
+  "/pl/piwny-kacik": {
+   "status": 200,
+   "len": 75248,
+   "gratis": [],
+   "classes": []
+  },
+  "/pl": {
+   "status": 200,
+   "len": 156587,
+   "gratis": [],
+   "classes": []
+  }
+ },
+ "leaflets": [
+  {
+   "p": "press,id,j37i922q8,title,moje-dania-gotowe-z-biedronki",
+   "uuid": null
+  },
+  {
+   "p": "pressadult,id,j3pdwzcqw,title,czas-na-toast-p-oferta-od-30-11",
+   "uuid": null
+  },
+  {
+   "p": "press,id,j231nf3q3,title,nie-do-wyrzucenia-to-good-to-go",
+   "uuid": null
+  },
+  {
+   "p": "press,id,j3v4bi683,title,home-od-28-11",
+   "title": "Home - od 28.11 - Gazetka - Biedronka.pl",
+   "uuid": "4e5f9607-dca7-4bf4-8b78-0d2ae5258ee8",
+   "n_mobile": 6,
+   "keys": [
+    "images_desktop",
+    "images_mobile",
+    "format"
+   ],
+   "first_mobile": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_BIEDRONKAHOME/T_49/BH_2026_Gazetka_T49_okładka_169x275mm.png",
+   "desktop0": {
+    "page": 0,
+    "images": [
+     "",
+     "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_BIEDRONKAHOME/T_49/BH_2026_Gazetka_T49_okładka_169x275mm.png"
+    ]
+   }
+  },
+  {
+   "p": "press,id,1wrr3wbn0,title,home-od-21-11",
+   "title": "Home - od 21.11 - Gazetka - Biedronka.pl",
+   "uuid": "5a9a7f93-30c8-4caf-bd40-a87ba79066d6",
+   "n_mobile": 6,
+   "keys": [
+    "images_desktop",
+    "images_mobile",
+    "format"
+   ],
+   "first_mobile": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_BIEDRONKAHOME/T_48/BH_2026_Gazetka_T48_okładka_169x275mm.png",
+   "desktop0": {
+    "page": 0,
+    "images": [
+     "",
+     "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_BIEDRONKAHOME/T_48/BH_2026_Gazetka_T48_okładka_169x275mm.png"
+    ]
+   }
+  },
+  {
+   "p": "press,id,j3jxlbng2,title,home-od-14-11",
+   "title": "Home - od 14.11 - Gazetka - Biedronka.pl",
+   "uuid": "0cc73c52-d8a6-4991-a0ad-76c9343d0cd9",
+   "n_mobile": 6,
+   "keys": [
+    "images_desktop",
+    "images_mobile",
+    "format"
+   ],
+   "first_mobile": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_BIEDRONKAHOME/T_47/BH_2026_Gazetka_T47_okładka_169x275mm_layout_swiateczny.png",
+   "desktop0": {
+    "page": 0,
+    "images": [
+     "",
+     "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_BIEDRONKAHOME/T_47/BH_2026_Gazetka_T47_okładka_169x275mm_layout_swiateczny.png"
+    ]
+   }
+  },
+  {
+   "p": "press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11",
+   "title": "Codziennie niskie ceny P - oferta od 30.11 - Gazetka - Biedronka.pl",
+   "uuid": "6bd01657-ba9d-4b42-977a-c4648eaab646",
+   "n_mobile": 95,
+   "keys": [
+    "images_desktop",
+    "images_mobile",
+    "format"
+   ],
+   "first_mobile": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T49/2026_FOOD_T49A/2026_FOOD_T49A_PODSTAWA/2026_FOOD_T49_A_PODSTAWA_P01_tcws75js3d.png",
+   "desktop0": {
+    "page": 0,
+    "images": [
+     "",
+     "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T49/2026_FOOD_T49A/2026_FOOD_T49A_PODSTAWA/2026_FOOD_T49_A_PODSTAWA_P01_tcws75js3d.png"
+    ]
+   }
+  },
+  {
+   "p": "press,id,j3k8y5q7f,title,cyber-monday-oferta-od-30-11",
+   "title": "Cyber monday - oferta od 30.11 - Gazetka - Biedronka.pl",
+   "uuid": "4cfef126-ca30-46f4-bd51-e62bc1e5ed05",
+   "n_mobile": 8,
+   "keys": [
+    "images_desktop",
+    "images_mobile",
+    "format"
+   ],
+   "first_mobile": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T49/2026_FOOD_T49_CYBER_MONDAY/s01_T48_CYBER_MONDAY_01_NEW2.png",
+   "desktop0": {
+    "page": 0,
+    "images": [
+     "",
+     "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T49/2026_FOOD_T49_CYBER_MONDAY/s01_T48_CYBER_MONDAY_01_NEW2.png"
+    ]
+   }
+  },
+  {
+   "p": "press,id,j38cuy1uc,title,magiczna-kraina-zabawek",
+   "title": "Magiczna Kraina Zabawek - Gazetka - Biedronka.pl",
+   "uuid": "ca97c14e-02aa-4d00-a27a-9021fb1022ea",
+   "n_mobile": 100,
+   "keys": [
+    "images_desktop",
+    "images_mobile",
+    "format"
+   ],
+   "first_mobile": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_NONFOOD/2026_NONFOOD_XMASS_TOYS/2026_XMAS_P01_SAMX173ndH.png",
+   "desktop0": {
+    "page": 0,
+    "images": [
+     "",
+     "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_NONFOOD/2026_NONFOOD_XMASS_TOYS/2026_XMAS_P01_SAMX173ndH.png"
+    ]
+   }
+  },
+  {
+   "p": "press,id,j3l0ne1wr,title,festiwal-nabiau-oferta-od-30-11",
+   "title": "Festiwal nabiału - oferta od 30.11 - Gazetka - Biedronka.pl",
+   "uuid": "d5cece86-9c1a-47cc-b821-14c154dc60aa",
+   "n_mobile": 2,
+   "keys": [
+    "images_desktop",
+    "images_mobile",
+    "format"
+   ],
+   "first_mobile": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T49/2026_FOOD_T49_FESTIWALE/2026_FOOD_T49_FESTIWALE_NABIAL/T49_Folder_INS_169x275_ONLINE_FESTIWAL_NABIALU_V2__Czesc1.png",
+   "desktop0": {
+    "page": 0,
+    "images": [
+     "",
+     "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T49/2026_FOOD_T49_FESTIWALE/2026_FOOD_T49_FESTIWALE_NABIAL/T49_Folder_INS_169x275_ONLINE_FESTIWAL_NABIALU_V2__Czesc1.png"
+    ]
+   }
+  },
+  {
+   "p": "press,id,j3mlvlktc,title,wita-pene-smakoykw-od-30-11",
+   "title": "Święta pełne smakołyków - od 30.11 - Gazetka - Biedronka.pl",
+   "uuid": "88983d72-8253-4335-ab13-b96526938580",
+   "n_mobile": 5,
+   "keys": [
+    "images_desktop",
+    "images_mobile",
+    "format"
+   ],
+   "first_mobile": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T49/2026_FOOD_T49_PETFOOD/T49_PetFood_169x275_v6.png",
+   "desktop0": {
+    "page": 0,
+    "images": [
+     "",
+     "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T49/2026_FOOD_T49_PETFOOD/T49_PetFood_169x275_v6.png"
+    ]
+   }
+  },
+  {
+   "p": "press,id,j3omchtnt,title,hity-i-inspiracje-od-28-11",
+   "title": "Hity i inspiracje od 28.11 - Gazetka - Biedronka.pl",
+   "uuid": "bf792dbe-40dc-4844-ab83-7fcd30a384c3",
+   "n_mobile": 50,
+   "keys": [
+    "images_desktop",
+    "images_mobile",
+    "format"
+   ],
+   "first_mobile": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_NONFOOD/2026_NONFOOD_T49/2026_NONFOOD_T49_P01_gV5rD47yWs.png",
+   "desktop0": {
+    "page": 0,
+    "images": [
+     "",
+     "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_NONFOOD/2026_NONFOOD_T49/2026_NONFOOD_T49_P01_gV5rD47yWs.png"
+    ]
+   }
+  }
+ ],
+ "main": "press,id,j38cuy1uc,title,magiczna-kraina-zabawek",
+ "ocr": [
+  {
+   "page": 1,
+   "sizes": {
+    "orig": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     2560215
+    ],
+    "nofmt": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     2560215
+    ],
+    "wid2000": [
+     200,
+     [
+      2000,
+      3141
+     ],
+     18855304
+    ],
+    "png2400": "cannot identify image file <_io.BytesIO object at 0x7b09681d4130>"
+   },
+   "used": "wid2000",
+   "psm11": "Te\n\n=\n\nLe,\n\n6\n\nBiedronka\n\nCodziennie niskie ceny\n\nRy\n\nZz Z\n\ndusiafecznych\n\n==\n\n24\n\nOlga Kai\n\niN\n\n\\\n\nA\n\nys 4) e\n\n== m\n\n2a\n\n7 (45 8\n\n2\n\n= &\n\n‘al\n\nw\n\n<=\n\nA\n\n“ils\n\n> Bia\n\n=\n\nJĘ\n\n|\n\n| fs\n\nai\n\nA „SS\n\n=\n\nW.\n\nBA\n\nAN\n\nb=\n\n@ -\n\nWroPL ER\n\nny\n\n> 0.\n\n——\n\nJl\n\neee\n\n/8 )\n\nz\n\n0\n\nMONOPOLY\n\nKde\n\n\"ne\n\nPSZ\n\nR\n\nm:\n\n„\n\nQe\n\n>\n\nCRLd\n\nTaD)\n\ny a\n\n) ©\n\n2\n\ny\n\n\\\n\nLAN\n\nby\n\nOgO\n\nW\n\nr\n\n7\n\nre\n\nIe\n\na;\n\nWw\n\nse\n\nU\n\n8 me .\n\niy\n\nta\n\nre 4\n\n=\n\naż;\n\nw sp\n\nea\n\nan)\n\nwe —\n\n24\n\n0\n\nkę &\n\np\n\nl\n\na Żak\n\nOferta obowiązuje od dat podanych w folderze przy konkretnych produktach do wyczerpania agrestis Grafika stworzonaz użyciemAl\n",
+   "psm3": "Biedronka\n\nCodziennie niskie ceny\n\nOferta obowiązuje od dat podanych w folderze przy konkretnych produktach do wyczerpania agrestis Grafika stworzonaz użyciemAl\n"
+  },
+  {
+   "page": 2,
+   "sizes": {
+    "orig": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     1760266
+    ],
+    "nofmt": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     1760266
+    ],
+    "wid2000": [
+     200,
+     [
+      2000,
+      3141
+     ],
+     18855304
+    ],
+    "png2400": "cannot identify image file <_io.BytesIO object at 0x7b09735e27f0>"
+   },
+   "used": "wid2000",
+   "psm11": "ee\n\nTIWAL ZABAWEK\n\nA— R\n\nFES\n\nw Biedronce\n\n||\n\nĘ\n\nPoznajcie świat Elefun,\n\npodświetldhy okap\n\npodświetlana\n\npełen pomysłów na prezenty\n\nz efektem szumu\n\npłyta kuchenna\n\ni kreatywne spędzanie czasu!\n\nśw,\n\nSy\n\nCzeka na Was mnóstwo inspiracji:\n\n®\n\nlalki, pluszaki, auta, klocki i wiele więcej.\n\n| ME!\n\nSLA\n\nRO dkayicie zabawki, które wywołują uśmiech,\n\n© ©\n\n«coll\n\nrozbudzaja wyobraźnię i i sprawiają,\n\nz\n\ne każda chwila może zamienić się\n\nta”\n\n(}\n\n?\n\nw świetną przygodę!\n\nZe\n\n=\n\nEŃ a\n\n=_\n\nU\n\n4\n\n)\n\n4,\n\nAT\n\nBl vie\n\nWj\n\nI\n\nIN\n\nVi\n\n(Z\n\noa\n\nC\n\nkostkarka\n\nw zestawie\n\ndo lodu\n\n14 akcesoriów\n\nZaprasza!\n\ndo Magicznej Krainy\n\nKuchnia drewniana\n\nZabawek Elefun!\n\nx\n\n+ wym.: 103 x 68 x 30 cm\n\n159-\n\n4 Wytzymałość\n\nFunkgonahate\n\nOba:\n\n| A\n\n_0D 26.10 |\n\n| =]\n\nBĘ\n\nGrafika stworzonaz użyciem Al\n\n[Em ©\n\niF\n\n>\n\na\n\nTar\n\nla\n\nBiedronka\n\nSprawdź katalog na: www.biedronka.pl/kraina-zabawek\n\nCodziennie niskie ceny\n\n[e];\n\na)\n\np\n\n|\n",
+   "psm3": "8 Poznajcie świat Elefun,\npełen pomysłów na prezenty\ni kreatywne spędzanie czasu!\n\nCzeka na Was mnóstwo inspiracji:\nlalki, pluszaki, auta, klocki i wiele więcej.\nRO dkayicie zabawki, które wywołują uśmiech,\n\n= rozbudzają wyobraźnię i i sprawiają,\nże każda chwila może zamienić się\n_. w świetną przygodę!\n\nBiedronka\n\nCodziennie niskie ceny\n\n|\n\n*. podświetldhy okap\n\npodświetlana\n\nz efektem szumu płyta kuchenna\n\nkostkarka w zestawie\ndo lodu 14 akcesoriów\n|SUPERCENA Kuchnia drewniana\n| + wym.: 103 x 68 x 30 cm\n| 9 || SĄ\n\n_0D 26.10 |\n\n"
+  },
+  {
+   "page": 3,
+   "sizes": {
+    "orig": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     6194937
+    ],
+    "nofmt": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     6194937
+    ],
+    "wid2000": [
+     200,
+     [
+      2000,
+      3141
+     ],
+     18855304
+    ],
+    "png2400": "cannot identify image file <_io.BytesIO object at 0x7b09681d4090>"
+   },
+   "used": "wid2000",
+   "psm11": "Ó\n\nvs\n\nFania\n\nFalka *\n\nA\n\nPralka\n\nsuPcncen\n\nI mmm\n\neee\n\nertrckowana\n\n|\n\nc 7460\n\n90\n\nŚ\n\n99 *. wys. „40'cm *\n\n+ w zestawie\n\n7\n\nJopak.\n\n34\n\n| ad |\n\n_smoczek\n\n© ©\n\nW,\n\n42\n\n0% 26.10\n\na OD 26.10 |\n\nee\n\nInteraktywny robot\n\n2\n\nhumanoidalny\n\nwys.: 33 cm\n\n=\n\npolska wersja jezykowa\n\nsterowany gestami.\n\neee\n\nwbudowany\n\nza\n\nakumulator\n\n©\n\n>|\n\nw zestawie:\n\nOD 26.10 -\n\nkonti\n\n-0—\n\nprzewi\n\nBo\n\n@\n\n©\n\nI rojazdy:\n\nPonca\n\n@\n\nA\n\nProdu\n\nkontro\n\n* do wyboru\n\non\n\nkoparka, ambulans,\n\n‘gi Re\n\nradiowóz, wóz strażacki\n\n>\n\nczołg, śmieciarka\n\n© ©\n\nTANCZY ORAZ\n\n‘OF\n\n‘lub autobus szkolny\n\nPZ\n\n. w zestawie baterie\n\nNAGRYWA\n\niy\n\nI ODTWARZA\n\nRU Wy\n\nU\n\nGŁOSY\n\n=\n\nSo\n\na\n\n> =\n\nCY\n\nA a\n\nkontrolowana\n\nCHODZI\n\nw\n\nTov!\n\nc\n\nv\n\nwa\n\n{\n\n/\n\nI WYDAJE\n\nW/\n\nDŹWIĘKI\n\n(\n\nz2\n\nSI\n\n© ©.\n\nfig =?\n\n19.\n\nbx\n\n63 =\n\nI\n\n==)\n\nśś Ą\n\n[4 +\n\n0281 26.10\n\nPluszak\n\nO) o\n\n130\n\ninteraktywny\n\nCITY\n\n+ do wyboru\n\n2 wzory pieska\n\nPa\n\n.\n\nkd\n\n|\n\nkotek lub\n\nca\n\nkróliczek\n\nz\n\n( gd\n\nbel) i\n\n(TLT\n\n+ w zestawie\n\nu”\n\nbaterie\n\neft\n\nhy\n\nar\n\n©\n\nW” x\n\nbo”\n\nJAJ\n\nKolejka\n\nwyta;\n\n27°\n\naol,\n\ndrewniana, 24 el.*\n\nA\n\nkorona\n\nA\n\nkcatrcówana\n\n+ dł. toru: 105 cm\n\ni\n\nOD 26.10\n\n1B CCO3086N0\n\n+ do wyboru: Księżniczki,\n\n* tylko w wybranych sklepach\n\nFarma lub Miasto\n\nGrafika stworzonaz użyciem Al\n",
+   "psm3": "produkcja\n\nkemtrelenana\n\n: morte :\n90 saa 99 +. wys.:;40'cm *\nSJ * wzéstawie |\nJopak. i m ZEE x ni\n\n=| smoczek\n0% 26.10 — - oe 26.10 © 4 oo\nu\n\nInteraktywny robee 3 + AE\nhumanoidalny i\nwys.: 33 cm\n\npolska wersja jezykowa\nsterowany gestami.\nwbudowany\nakumulator\n\nw zestawie:\n\na,\nprzewód USB-C\n\nwWytrzymeżość\nFuniejeralność\nteczność\n\noe ee\n\n4 NŚ |\n— gg. 26.10 - |\n\nite rojazdy:\n* do wyboru:\nkoparka, ambulans,\n„radiowóz, wóz strażacki,\n,”$ czołg, śmieciarka\n* lub autobus szkolny\nOE w zestawie baterie\n\nTAŃCZY ORAZ\nNAGRYWA\n\nDŹWIĘKI\n\n| 999 | fet\n\nOs 26.10\n\nPluszak\ninteraktywny*\n\n+ do wyboru:\n2 wzory pieska,\nkotek lub\nkróliczek\n\n+ wzestawie\nbaterie\n\nSS drewniana, 24 el.* oe\nOD 26.10 - + dł. toru: 105 cm aan\n\n+ do wyboru: Księżniczki,\nFarma lub Miasto\n\n* tylko w wybranych sklepach\n"
+  },
+  {
+   "page": 4,
+   "sizes": {
+    "orig": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     6194937
+    ],
+    "nofmt": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     6194937
+    ],
+    "wid2000": [
+     200,
+     [
+      2000,
+      3141
+     ],
+     18855304
+    ],
+    "png2400": "cannot identify image file <_io.BytesIO object at 0x7b09735bae80>"
+   },
+   "used": "wid2000",
+   "psm11": "yu\"\n\nie,\n\noF\n\nsb\n\nPEŁNO\n\nST\n\nAL ZABA\n\nGB\n\n|\n\n(2 >\n\n|\n\n}\n\n?.\n\nW j\n\nc\n\nMN\n\nbf\n\n|\n\n|\n\n2\n\n| Do wyboru w cenie 24,99 zt/opak.:\n\nAx\n\n1 Wyścigówka, 300 el.\n\nbey\n\nżę\n\npuree\n\n2 Magiczny zamek, 381 el.\n\n+\\\n\n* Motocykl i wyścigowy, 250 ely *\n\n1%\n\n* Policyjny wóz operacyjny, 361 ai\n\n3\n\n24”\n\nDo wyboru w cenie 34,99 zt/opak.:\n\n~ 0D 26.1 26.10 |\n\n3\n\nOrchidea w doniczce, 164 el\n\n»\n\n4\n\nMaty kotek, 186 el\n\n..\n\nO\n\nKlocki\n\n„|\n\nSuperszybki bolid, 173 el\n\nÓ\n\nRobot z przyszłości, 202 el\n\nFunke}\n\nsmalnett\n\nA\n\nProdukcja\n\nTO)\n\ntrokówana\n\n2300801\n\nFI\n\naw\n\nA\n\nvw\n\n=\n\nu\n\n=~\n\nxy\n\nLJ\n\nNU\n\ni\n\nLJ\n\nMAMI i\n\n4\n\na ie\n\nley\n\nae '\n\n5.6\n\nU\n\nDANN\n\nUNIA\n\n%\n\n=\n\nuu (b\n\nzz:\n\noa\n\naS\n\nW,\n\n)\n\n=F\n\n«\n\nma\n\n\\\n\n1)\n\nKA\n\nNU\n\nTHUNDER, ZONE ~\n\nTHUNDER ZONE\n\nert __—\n\n—_\n\neve\n\nRAGING GAR / NYŚCIGÓWYA\n\na\n\nSy,\n\n5\n\nm\n\n|\"\n\nx\n\nad\n\n1\n\nx\n\nPY\n\n2!\n\ndy\n\nRA\n\ni:\n\nmS\n\naces\n\nee\n\n>\n\n3\n\nunk\n\neż\n\nz Kl\n\nA\n\n| 88\n\ntf\n\niy\n\nG\n\n=, jets\n\nee\n\nal |\n\nPJ ay\n\ns,\n\n70\n\nw\n\n—\n\nAGF)\n\ney\n\n(eat\n\nsoo\n\n=f\n\nLS\n\nSd.\n\nail\n\n5\n\ni\n\nW/\n\nA;\n\nSe\n\nPR\n\nGic WORLD\n\nwę\n\nat\n\nMAOIGAŁ GIC,\n\nSZ\n\n90\n\nm\n\n„Że =\n\n>\n\nis\n\nfew |\n\n= Se\n\nas >\n\n> chemi\n\nYA\n\n\"\n\nves\n\n43%\n\nOD 26.10\n\n=\n\nY\n\n=\n\n[>\n\nWS\n\na *%\n\n==\n\nSS\n\n”\n\n—\n\nDo wyboru zestawy:\n\n5 Elitarny żołnierz, 593 el\n\n6 Robotygrys, 654 el\n\nsprałność\n\n7 Wyścigówka, 544 el\n\nBiedronka\n\nwana\n\n8 Auto-robot, 819 el\n\nCodziennie niskie ceny\n\n« Oficer policji, 629 el\n\nGrafika stworzona z użyciemAl\n",
+   "psm3": "|\n\n}\n|\n\n|\n| |\n1 Do wyboru w cenie 24,99 zt/opak.:\n| 1 Wyścigówka, 300 el.\n2 Magiczny zamek, 381 el. 4 :\n* Motocykl i wyścigowy, 250 el: >>:\n. » Policyjny wóz operacyjny, 361 am\n24. Do wyboru w cenie 34,99 zt/opak.:\nOD 26.10 3 Orchidea w doniczce, 164 el.\n| Mały kotek, 186 el.\n+ Superszybki bolid, 173 el.\nRobot z przyszłości, 202 el.\n\ns\n\nKlocki* / /\n\nTHUNDER ZONE\n\nRAGING GAR / WIŚCIGÓWKA\n\n2, za\n\nLF ore\n\n59%\n\n~ 0D 26.1 26.10\n\nDo ter zestawy:\n5 Elitarny żołnierz, 593 el.\n6 Robotygrys, 654 el.\n\n7 Wyscigowka, 544 el.\n\n8 Auto-robot, 819 el.\n\nBiedronka + Oficer policji, 629 el.\n\nCodziennie niskie ceny\n\nGrafika stworzona z użyciemAl\n"
+  },
+  {
+   "page": 5,
+   "sizes": {
+    "orig": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     6194937
+    ],
+    "nofmt": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     6194937
+    ],
+    "wid2000": [
+     200,
+     [
+      2000,
+      3141
+     ],
+     18855304
+    ],
+    "png2400": "cannot identify image file <_io.BytesIO object at 0x7b0968278cc0>"
+   },
+   "used": "wid2000",
+   "psm11": "Zapraszam\n\ndo Magicznej Krainy\n\nZabawek Elefun!\n\n=)\n\nR\n\nOlga Kalicka\n\n£.\n\nLA\n\nX\n\n=\n\nme\n\n| AR\n\nm\n\nEe\n\n=i\n\nAh n\n\n| Ś\n\nKI\n\nQs.\n\nMETROR\n\nOLIS\n\n90\n\nHoc ty see\n\nTorrens\n\nPememere 4\n\nDo wyboru zestawy:\n\nlopak.\n\nBuldog francuski, 2432 el\n\nKot syja ski, 2647 el.\n\nOD 31.10\n\nKot perski, 2879 el.\n\npd\n\nKlock\n\nBorder\n\n4\n\nlie, 2921 el.\n\nDo wyboru zestawy:\n\n+ Sklep Biedronka, 500 el\n\n590\n\n+ Ciężarówka Biedronki\n\nLE\n\n523 el\n\nOD 31.10\n\nFunkcjonalność\n\nFunkcjonalność\n\np”\n\nA\n\nProdukcja\n\nkortrobówara\n\nkontrolowana\n\nicp\n\n77\n\nrów!\n\nz mie\n\n1B concosem:\n\n(i\n\ni) /\n\nal\n\nM =\n\nM\n\nDO\n\nlV\n\nz\n\nfe\n\nike\n\na5 Jl\n\nLg 8 @\n\n——\n\n+.\n\nJSUPERCENAE\n\nte\n\nR\n\nme\n\n99\n\nJopak.\n\n5-8\n\n4\n\nc b\n\nTWW\n\nA\n\n7]\n\nOD 31.10\n\n„=p \"\"ęj\n\ntg\n\nSS)\n\n| oaażżizzzzzzzz\"\n\nCiężarówka\n\n---\n\n+ dł.: ok. 40 cm\n\n+ w zestawie baterie\n\nOTWIERANA NACZEPA\n\n+ do wyboru: cysterna,\n\npojazd ciężarowy\n\n(2 wzory),\n\nSA KA SWie,\n\na\n\n&\n\n= &,\n\nciężarówka\n\nm\n\n\\\n\n(64\n\nBiedronki\n\nNN\n\nS\n\n{ at\n\niS\n\nFRENCH esien ollec lion\n\nS FRANCUSK)\n\nw\n\n——\n\n<x\n\n- ——=—=\n\na\n\n¥\n\ndą\n\nKN\n\n|\n\nA\n\n| sah\n\n28 NAPĘD FRYKCYJNY\n\nU\n\nN\n\n=\n\n~~\n\n‘Wytaymabé\n\nRmickaalność\n\n~\n\n—\n\nProdikcja.\n\n=—@\n\na\n\n$GG\n\n0060380\n\n|\n\ntylko w wybranych sklepach — GrafikastworznazużyciemAl\n\n5\n\nPAR\n",
+   "psm3": "Zapraszam\ndo Magicznej Krainy\nZabawek Elefun!\n\nluty\nlopak.\n\nrag OD 31.10\n\n+ Klocki* \"A = \\\n\nDo wyboru zestawy: ** -\n\n5990 + Sklep Biedronka, 500 el.\np= PE] » Ciężarówka Biedronki,\n\n523 el.\nOD 31.10 - 7 aa\n\n— 79%\n\nwytrzymatacć\nFuniejonanożć\nUżyteezn\nrod\nkentroónana\n\n1B concosem:\n\n0D 31.10\n\nCiezarowka*\n» dł.: ok. 40 cm\n\n* w zestawie baterie OTWIERANA NACZEPA\n\n+ do wyboru: cysterna,\n\npojazd ciężarowy Yożw\n(2 wzory), $ 6\nciężarówka 8 F \" | (67)\n\nBiedronki 2\n\nDe\nFRENCH sn ollec lion\n\nS FRANCUSK;\n\n"
+  },
+  {
+   "page": 6,
+   "sizes": {
+    "orig": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     2236034
+    ],
+    "nofmt": [
+     200,
+     [
+      1146,
+      1800
+     ],
+     2236034
+    ],
+    "wid2000": [
+     200,
+     [
+      2000,
+      3141
+     ],
+     18855304
+    ],
+    "png2400": "cannot identify image file <_io.BytesIO object at 0x7b0968278d60>"
+   },
+   "used": "wid2000",
+   "psm11": "AS\n\n+ 9%\n\nFESTIW.\n\nmb ij\n\n„ZABA\n\nDz! LZ\n\nzaa\n\n“iA\n\nW\n\nw Łe\n\nU\n\nl]\n\n©\n\nwycz\n\n|)\n\nBER a\n\ni\n\n—\n\n|;\n\nOD 26.10 4\n\ne\n\nUs»\n\nGo”\n\nGry\n\n| & =\n\n-« różne kolekcje\n\na)\n\ni licencje\n\n4\n\nDo wyboru:\n\n14”\n\nN4\n\n* gra logiczna\n\nu\n\nOD 26.10 |\n\nBing Logic Game\n\n12,99 zt/opak.\n\n'» gra planszowa\n\n©\n\nA\n\nĘ Bie zł/opak.\n\nPluszak*\n\n+ wys,: 1652\n\n4 >»\n\n* różne\n\nbój\n\nę\n\ni kol\n\nib\n\nU .3\n\n&\n\ne\n\na_©\n\nIN\n\nJĄ\n\n£y\n\n©.\n\n)\n\nM\n\nw\n\nREAG\n\n© ę\n\n~~\n\n67\n\n31\n\n4 I\n\n\\, © Trefl\n\nU\n\nA\n\ns\n\n99\n\nSŁ\n\nlopak.\n\ndotyczy puzzli\n\n„EJ\n\n50 el.\n\nOk 29.10\n\nPuzzle\n\nCHODZI,\n\nróżne kolekcje i licencje\n\nWYDAJE DŹWIĘKI\n\nDo wybor\n\ndotyczy puzzli\n\nl. i 100 el.\n\nti\n\n* puzzle 3\n\nmee\n\nr\n\n99:\n\n* puzzle 3\n\nFr\n\nOD 26.10 ~ |\n\n* puzzle, 100\n\nI TAŃCZY ©\n\nya\n\nswiezy\n\nPluszak\n\n| A\n\nTOVAhsinland\n\ninteraktywny\n\nBiedronka\n\n(EJ\n\nCodziennie niskie ceny\n\n* wys.: 26 cm\n",
+   "psm3": "|\n\nCHODZI,\nWYDAJE DŹWIĘKI\n\nI TAŃCZY ©\nW\n\nGry\n\n-« różne kolekcje\n\ni licencje\n\n\"Do wyboru:\n\na . gra logiczna\n\n12,99 zł/opak.\n\n'» gra planszowa\n\n: 19,99 zł/opak.\n\n99%\n(szt.\n5 >\nOD 26.10 *\nPluszak\n\ninteraktywny\n+ wys.: 26 cm\n\n"
+  }
+ ]
+}
