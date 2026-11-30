@@ -1,0 +1,91 @@
+{
+ "https://www.auchan.pl/pl/gazetki": {
+  "status": 200,
+  "final": "https://www.auchan.pl/pl/gazetki",
+  "len": 2032,
+  "hosts": [
+   "www.googletagmanager.com"
+  ],
+  "gazetka_links": [],
+  "pdf": [],
+  "iframes": [],
+  "gratis": [],
+  "next_data": false,
+  "nuxt": false
+ },
+ "https://www.auchan.pl/pl/gazetki-promocyjne": {
+  "status": 200,
+  "final": "https://www.auchan.pl/pl/gazetki-promocyjne",
+  "len": 2032,
+  "hosts": [
+   "www.googletagmanager.com"
+  ],
+  "gazetka_links": [],
+  "pdf": [],
+  "iframes": [],
+  "gratis": [],
+  "next_data": false,
+  "nuxt": false
+ },
+ "https://www.auchan.pl/": {
+  "status": 200,
+  "final": "https://www.auchan.pl/",
+  "len": 2032,
+  "hosts": [
+   "www.googletagmanager.com"
+  ],
+  "gazetka_links": [],
+  "pdf": [],
+  "iframes": [],
+  "gratis": [],
+  "next_data": false,
+  "nuxt": false
+ },
+ "https://zakupy.auchan.pl/": {
+  "status": 200,
+  "final": "https://zakupy.auchan.pl/",
+  "len": 632494,
+  "hosts": [
+   "4e8086612ef5.edge.captcha-sdk.awswaf.com",
+   "aristorsmi001.blob.core.windows.net",
+   "cdn.cookielaw.org",
+   "images.ctfassets.net",
+   "schema.org",
+   "www.auchan.pl",
+   "www.facebook.com",
+   "www.googletagmanager.com",
+   "www.instagram.com",
+   "www.leroymerlin.pl",
+   "www.youtube.com",
+   "www.zakupy.auchan.pl",
+   "zakupy.auchan.pl"
+  ],
+  "gazetka_links": [],
+  "pdf": [
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2025/06/Auchan_informacje-o-dostepnosci.docx.pdf",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/10/Reklamacje-w-Auchan-Polska_26102026.pdf"
+  ],
+  "iframes": [
+   "https://www.googletagmanager.com/ns.html?id=GTM-5WQGBM7K"
+  ],
+  "gratis": [
+   "buyPromotion.freeReward.rewardEqualsToOne\":\"Kup {requiredProducts} i otrzymaj 1 gratis\",\"adBanner.responsive.roundel.multibuyPromotion.offerReward\":\"Kup {requiredProd"
+  ],
+  "next_data": false,
+  "nuxt": false
+ },
+ "https://www.auchan.pl/pl/promocje": {
+  "status": 200,
+  "final": "https://www.auchan.pl/pl/promocje",
+  "len": 2032,
+  "hosts": [
+   "www.googletagmanager.com"
+  ],
+  "gazetka_links": [],
+  "pdf": [],
+  "iframes": [],
+  "gratis": [],
+  "next_data": false,
+  "nuxt": false
+ }
+}
