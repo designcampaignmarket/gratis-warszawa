@@ -35,6 +35,8 @@ def _fold(text: str) -> str:
     t = clean_text(text).lower()
     t = re.sub(r"\bgrat[i1l!|]s\b", "gratis", t)
     t = re.sub(r"\bgra7is\b", "gratis", t)
+    t = re.sub(r"\bgr[o0]tis\b", "gratis", t)
+    t = re.sub(r"najtari?szy|najtarisz", "najtańszy", t)
     return t
 
 
@@ -97,7 +99,7 @@ PATTERNS = [
                + r"\s*(?:szt\.?|opak\.?)?\s*(?:gratis|za\s+darmo)"),
 ]
 ORDINAL_RE = re.compile(
-    r"(?:(co)\s+)?(" + "|".join(ORDINALS) + r")\s+(?:produkt\s+|sztuka\s+|opakowanie\s+)?(?:gratis|za\s+darmo)\b"
+    r"(?:(co)\s+)?(" + "|".join(ORDINALS) + r")\s+(?:naj)?(?:tańszy\s+|tanszy\s+)?(?:produkt\s+|sztuka\s+|opakowanie\s+|[a-ząćęłńóśźż]{2,6}\s+[a-ząćęłńóśźż]{2,6}\s+)?(?:gratis|za\s+darmo)\b"
 )
 WORD_RE = re.compile(
     r"kup\s+(" + "|".join(WORDNUM) + r")\s*,?\s*(?:a\s+)?(?:kolejne|następne)\s+(" + "|".join(WORDNUM)

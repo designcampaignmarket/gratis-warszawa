@@ -94,11 +94,16 @@ stores:
 
   - id: auchan
     name: Auchan
-    adapter: null
-    enabled: false
+    adapter: auchan
+    enabled: true
+    publish: true
+    note: "Oferty odczytane automatycznie (OCR) z obrazów gazetki — sprawdź szczegóły w gazetce"
     url: https://www.auchan.pl/pl/gazetki
-    source_type: niezweryfikowane
-    region: ogólnopolska / lokalna
-    verification_status: unverified
-    restrictions: "Nie udało się sprawdzić struktury strony w tej wersji."
+    source_type: aplikacja JS → przeglądarka bez interfejsu (Playwright) → obrazy stron → OCR (EasyOCR)
+    region: ogólnopolska (osobne gazetki hipermarketów i supermarketów)
+    verification_status: verified
+    restrictions: "Gazetki z alkoholem za bramką 18+ — potwierdzaną za wyraźną zgodą właścicielki (30.11.2026). Typ promocji z tekstu („trzeci najtańszy produkt gratis”) albo z rachunku ceny (cena × K = cena regularna × N); „1+1 za 1 zł” odrzucane."
     last_checked: 2026-11-30
+    options:
+      max_leaflets: 3
+      time_budget_min: 40

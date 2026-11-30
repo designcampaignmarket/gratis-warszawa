@@ -355,3 +355,130 @@ def page_dates(text: str, year: int):
         except ValueError:
             pass
     return None, None
+
+
+# --------------------------------------------------------------------------
+# Auchan: OCR stron gazetki. Opis produktu (pogrubiona nazwa + gramatura + „cena za 1 szt. – X zł”)
+# stoi pod dużą ceną promocyjną. Znaczek „2+1 GRATIS” bywa nieczytelny dla OCR (pionowy napis),
+# więc typ promocji ustalamy z tekstu („trzeci najtańszy produkt gratis”) albo z RACHUNKU:
+# cena promocyjna za sztukę × K == cena regularna × N  (np. 6,65 × 3 = 9,98 × 2 → 2+1 GRATIS).
+# Dzięki temu „1+1 za 1 zł” (8,49 × 2 ≠ 15,98 × 1) NIE zostaje uznane za gratis.
+# --------------------------------------------------------------------------
+
+AU_NAME_BAD = re.compile(r"(cena|ceno|przy z|rodzaj|wybran|najni|taniej|miksuj|dowolnie|oferta|regulamin|szt\.|opak|\d+\s?(g|ml|l|kg)\b|%|zł)", re.I)
+AU_DESC_HINT = re.compile(r"(rodzaj|wybran|\d+\s?(g|ml|l|kg|szt\.?|rolek)\b|cena)", re.I)
+AU_REG = re.compile(r"c[ce]n[ao]\s*z[a0o]\s*[1l\]]\s*(?:s[z2]t|[oc]p[ao]k|[oc]puk|op)\.?[^\d]{0,8}(\d{1,3}[,.]\d{2})", re.I)
+AU_K = re.compile(r"przy\s*z[ao]ku?p[il1]e\s*(\d{1,2})", re.I)
+
+
+def _name_like(t: str) -> bool:
+    t = clean_text(t)
+    letters = [c for c in t if c.isalpha()]
+    if len(letters) < 4 or not t[:1].isalpha() or not t[:1].isupper():
+        return False
+    lower = sum(c.islower() for c in letters) / len(letters)
+    return lower >= 0.4 and not AU_NAME_BAD.search(t)
+
+
+def auchan_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float) -> list[dict]:
+    out, used = [], set()
+    good = [b for b in boxes if b.conf >= 0.2]
+    for n in good:
+        if id(n) in used or n.conf < 0.5 or not _name_like(n.text):
+            continue
+        # linie opisu wyrównane do lewej pod nazwą
+        col = sorted([o for o in good if abs(o.x0 - n.x0) <= 0.015 * page_w and n.y0 <= o.y0 <= n.y0 + 0.08 * page_h],
+                     key=lambda o: o.y0)
+        grp = [n]
+        for o in col[1:]:
+            if o.y0 - grp[-1].y0 <= 2.2 * max(grp[-1].h, 12):
+                grp.append(o)
+        name_parts = [n.text]
+        for o in grp[1:]:
+            if _name_like(o.text) and not AU_DESC_HINT.search(o.text) and len(name_parts) < 3:
+                name_parts.append(o.text)
+            else:
+                break
+        def rows(lines):
+            out_rows = []
+            for ln in lines:
+                row = [o for o in good if abs((o.y0 + o.y1) / 2 - (ln.y0 + ln.y1) / 2) <= 0.6 * max(ln.h, 12)
+                       and ln.x0 - 5 <= o.x0 <= ln.x0 + 0.35 * page_w]
+                out_rows.append(" ".join(clean_text(o.text) for o in sorted(row, key=lambda o: o.x0)))
+            return out_rows
+        desc_rows = rows(grp)
+        desc_text = " | ".join(desc_rows)
+        if not AU_DESC_HINT.search(desc_text):
+            continue
+        # etykieta nad nazwą („cena za 1 szt. przy zakupie 3 szt.”)
+        above = [o for o in good if abs(o.x0 - n.x0) <= 0.04 * page_w and n.y0 - 0.06 * page_h <= o.y0 < n.y0]
+        above_text = " | ".join(rows(sorted(above, key=lambda o: o.y0)))
+        full = above_text + " | " + desc_text
+        promo = parse_promo(" ".join(desc_rows)) or parse_promo(above_text.replace(" | ", " "))
+        regular_val = None
+        for r_ in desc_rows:
+            if re.search(r"przy", r_, re.I):
+                continue
+            mm = AU_REG.search(r_.replace("—", "-"))
+            if mm:
+                regular_val = mm.group(1).replace(".", ",")
+                break
+        cheapest = bool(re.search(r"najta|tańsz|tansz", full, re.I))
+        method = "text"
+        if not promo:
+            k = AU_K.search(full)
+            # duża cena promocyjna nad opisem: same cyfry, wysoka czcionka
+            bigs = [o for o in good if re.fullmatch(r"\d{3,4}", clean_text(o.text)) and o.h >= 0.022 * page_h
+                    and n.y0 - 0.16 * page_h <= o.y0 <= n.y0 + 0.03 * page_h and n.x0 - 0.2 * page_w <= o.x0 <= n.x0 + 0.3 * page_w]
+            if not (k and regular_val and bigs):
+                continue
+            K = int(k.group(1))
+            big = min(bigs, key=lambda o: abs(n.y0 - o.y0) + abs(n.x0 - o.x0))
+            promo_unit = int(clean_text(big.text))  # grosze
+            reg = int(regular_val.replace(",", ""))
+            found = None
+            for free in range(1, K):
+                paid = K - free
+                if abs(promo_unit * K - reg * paid) <= 2 * K:
+                    found = (paid, free)
+                    break
+            if not found or not (1 <= found[0] <= 9 and 1 <= found[1] <= 9):
+                continue
+            from .normalize import Promo
+            promo = Promo(found[0], found[1], f"rachunek: {promo_unit / 100:.2f}×{K} = {regular_val}×{found[0]}")
+            method = "price"
+        for o in grp:
+            used.add(id(o))
+        x0 = max(0, n.x0 - 0.03 * page_w)
+        y0 = max(0, n.y0 - 0.30 * page_h)
+        x1 = min(page_w, n.x0 + 0.42 * page_w)
+        y1 = min(page_h, grp[-1].y1 + 0.01 * page_h)
+        out.append({"paid": promo.paid_qty, "free": promo.free_qty, "name": " ".join(clean_text(p) for p in name_parts),
+                    "regular": regular_val if not cheapest else None, "cheapest_free": cheapest, "method": method,
+                    "evidence": f"{promo.label} | {above_text} | {desc_text}"[:400],
+                    "bbox": [int(x0), int(y0), int(x1), int(y1)], "y": n.y0, "x": n.x0})
+    return out
+
+
+AU_SECTION = re.compile(r"(\d{1,2})(?:[.,](\d{1,2}))?\s*[-–]\s*(\d{1,2})[.,](\d{1,2})")
+
+
+def auchan_section_dates(boxes: list[OBox], x: float, y: float, page_w: float, year: int):
+    """Daty sekcji („PIĄTEK-SOBOTA 27-28.11”, „PONIEDZIAŁEK-ŚRODA 30.11-2.12”) nad kafelkiem."""
+    from datetime import date as _d
+    best = None
+    for b in boxes:
+        tt = re.sub(r"(?<=[\d.])[lI|](?=[\d\-–]|$)", "1", clean_text(b.text).replace(" ", ""))
+        m = AU_SECTION.search(tt)
+        if not m or b.y0 > y or b.h < 18:
+            continue
+        if best is None or b.y0 > best[0].y0:
+            best = (b, m)
+    if not best:
+        return None, None
+    d1, m1, d2, m2 = best[1].groups()
+    m1 = m1 or m2
+    try:
+        return _d(year, int(m1), int(d1)), _d(year, int(m2), int(d2))
+    except ValueError:
+        return None, None

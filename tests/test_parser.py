@@ -291,3 +291,30 @@ def test_page_dates_range():
 def test_plausible_name(name, ok):
     from src.extract import plausible_name
     assert plausible_name(name) is ok
+
+
+# ---------------- Auchan: OCR prawdziwych stron gazetki ----------------
+
+def _auchan(page):
+    from src.extract import OBox
+    d = json.load(open(os.path.join(FX, "auchan_ocr_2026-11-30.json"), encoding="utf-8"))["pages"][page]
+    return [OBox(b[0][0], b[0][1], b[0][2], b[0][3], b[1], b[2]) for b in d["boxes"]], d["w"], d["h"]
+
+
+def test_auchan_price_rule_and_text_rule():
+    from src.extract import auchan_offers_from_boxes, auchan_section_dates
+    boxes, w, h = _auchan("p3")
+    tiles = {t["name"]: t for t in auchan_offers_from_boxes(boxes, w, h)}
+    assert (tiles["Praliny Toffifee Storck"]["paid"], tiles["Praliny Toffifee Storck"]["free"]) == (2, 1)
+    assert tiles["Praliny Toffifee Storck"]["method"] == "price"          # 6,65 × 3 = 9,98 × 2
+    assert tiles["Ciastka Oreo"]["method"] == "text" and tiles["Ciastka Oreo"]["cheapest_free"]
+    assert not any("Heinz" in n for n in tiles)                            # „1+1 za 1 zł” odrzucone
+    oreo = tiles["Ciastka Oreo"]
+    assert auchan_section_dates(boxes, oreo["x"], oreo["y"], w, 2026) == (date(2026, 11, 30), date(2026, 12, 2))
+
+
+def test_auchan_page6():
+    from src.extract import auchan_offers_from_boxes
+    boxes, w, h = _auchan("p6")
+    names = {t["name"] for t in auchan_offers_from_boxes(boxes, w, h)}
+    assert {"Woda Żywiec Zdrój", "Makarony", "Produkty kuchni azjatyckiej"} <= names
