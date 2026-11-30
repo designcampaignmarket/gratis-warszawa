@@ -110,13 +110,16 @@ i „+25% gratis” (większa pojemność) **nie** są traktowane jako darmowy p
 
 ## Stan wdrożenia (30.11.2026)
 
-**Adaptery wdrożone i sprawdzone na prawdziwych danych:** Kaufland, Aldi, Netto
-(ręcznie w przeglądarce 30.11.2026; fixtures w testach pochodzą z tych stron).
-**Tryb weryfikacji (nie publikują ofert):** Lidl (PDF), Biedronka (OCR).
+**Adaptery wdrożone i sprawdzone na prawdziwych danych:** Kaufland, Aldi, Netto (dane
+strukturalne), Lidl (tekst z PDF gazetki), Biedronka (OCR obrazów gazetki — EasyOCR, pol+eng).
+Oferty Lidla i Biedronki są oznaczone na stronie jako „Odczyt automatyczny — sprawdź w gazetce”
+i prowadzą do konkretnej strony gazetki. Pozycje bez pewnej nazwy lub terminu trafiają do
+`site/data/review.json`, a nie na stronę. Pierwszy odczyt Biedronki trwa do ~45 min (limit czasu);
+każda strona jest czytana tylko raz (cache), więc kolejne przebiegi są szybkie.
 **Nieobsługiwane:** Carrefour (brak źródła danych), Auchan (niezweryfikowany).
 Kolejny etap: Dino, Stokrotka, Żabka, Rossmann, Hebe.
 
-**Wykonane testy:** `pytest` — 59 testów (wszystkie typy N+N, synonimy, brak „gratis”,
+**Wykonane testy:** `pytest` — 66 testów (w tym odczyt kafelków Biedronki z OCR prawdziwych stron i bloków PDF Lidla) (wszystkie typy N+N, synonimy, brak „gratis”,
 fałszywe dopasowania z prawdziwych stron, rabat na drugi produkt, obliczenia i przykład
 2+2 × 6,99 zł, nieznana cena, cena już po rabacie, karta/kupon/limit, granice dat
 w Europe/Warsaw, oferty przyszłe/wygasłe, duplikaty, różne smaki, awaria jednej sieci,
@@ -124,7 +127,7 @@ pełna awaria, pusty wynik, niepoprawny JSON, walidacja schematu, region).
 
 **Ograniczenia:** strony sieci mogą zmienić strukturę bez uprzedzenia; zakres to
 promocje ogólnopolskie (bez lokalnych ofert konkretnych sklepów); Lidl i Biedronka wymagają
-dopracowania odczytu PDF/OCR; zdjęcia produktów wyłączone; GitHub może opóźniać harmonogram.
+OCR Biedronki może pominąć część kafelków lub przekłamać nazwę/cenę; zdjęcia produktów wyłączone; GitHub może opóźniać harmonogram.
 
 **Koszty:** 0 zł — publiczne repozytorium, GitHub Actions (darmowy limit minut dla
 repozytoriów publicznych), GitHub Pages. Brak płatnych API.

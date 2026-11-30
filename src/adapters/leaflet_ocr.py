@@ -179,6 +179,8 @@ class BiedronkaAdapter(Adapter):
         keep = set()
         done = 0
         pending_pages = 0
+        ocr_errors = 0
+        first_error = None
         for p in presses:
             if done >= max_leaflets:
                 break
@@ -217,7 +219,14 @@ class BiedronkaAdapter(Adapter):
                     try:
                         boxes, w, h, rb = self._ocr(self.session.get(img_url).content)
                     except Exception as e:  # pojedyncza strona nie psuje całej gazetki
-                        res.error_summary = f"OCR strony {i}: {type(e).__name__}"
+                        import logging, traceback
+                        ocr_errors += 1
+                        if ocr_errors == 1:
+                            logging.getLogger("gratis").error("Biedronka OCR strona %s:\n%s", i, traceback.format_exc())
+                            first_error = f"{type(e).__name__}: {e}"[:200]
+                        res.error_summary = f"Błędy OCR na {ocr_errors} stronach (pierwszy: {first_error})"
+                        if ocr_errors >= 5 and not res.offers and not pages_data:
+                            raise
                         continue
                     text = " ".join(b.text for b in sorted(boxes, key=lambda o: (o.y0, o.x0)))
                     pf, pt = page_dates(text, start.year)

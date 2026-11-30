@@ -256,7 +256,7 @@ def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float,
         # nazwa pod znaczkiem
         below = [o for o in good if o.y0 > g.y1 - 2 and o.x0 <= g.x0 + 0.06 * page_w
                  and (_is_upper_name(o.text) or re.fullmatch(r"\s*\d+\s?(ML|G|L|KG|SZT\.?)\s*", o.text, re.I))
-                 and not STOP_WORDS.search(o.text) and not re.search(r"rodzaj", o.text, re.I)]
+                 and not STOP_WORDS.search(o.text) and not re.search(r"rodzaj|\b(od|do)\b\s*\d", o.text, re.I)]
         name_parts = [clean_text(o.text) for o in _aligned_group(below)]
         if len(name_parts) == 1 and len(name_parts[0]) <= 5:
             name_parts = []  # pojedynczy krótki wyraz to zwykle przekłamanie logo
@@ -264,7 +264,7 @@ def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float,
         right = [o for o in good if o.x0 > g.x1 - 10 and top - 0.035 * page_h <= o.y0 <= g.y1
                  and _is_upper_name(o.text) and not STOP_WORDS.search(o.text)]
         header = [clean_text(o.text) for o in _aligned_group(right)]
-        if header and header[0].upper().startswith("WSZYST"):
+        if header and header[0].upper().startswith("WSZYST") and len(" ".join(header).split()) >= 2:
             name = " ".join(header)
         elif name_parts:
             name = " ".join(name_parts)
@@ -275,7 +275,8 @@ def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float,
         cell_text = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: (round(o.y0 / 12), o.x0)))
         lim_box = next((o for o in cell if re.search(r"limit", o.text, re.I) and o.y0 > g.y1), None)
         y_lim = lim_box.y0 if lim_box else y_end
-        prices = [o for o in cell if PRICE_RE.search(o.text) and g.y1 < o.y0 < y_lim + 5 and o.x0 <= g.x0 + 0.2 * page_w
+        prices = [o for o in cell if PRICE_RE.search(o.text) and g.y1 < o.y0 < y_lim + 5
+                  and not re.search(r"\b(od|do)\b|\d[.,]\d{1,2}\s*[-–]", o.text, re.I) and o.x0 <= g.x0 + 0.2 * page_w
                   and o.h < 0.03 * page_h]
         regular = PRICE_RE.search(min(prices, key=lambda o: o.y0).text).group(1).replace(".", ",") if prices else None
         after = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: o.y0) if o.y0 > g.y0)
