@@ -1,0 +1,102 @@
+{
+ "srcs": [
+  "https://www.auchan.pl/assets/js/chunk-vendors.21a25b64.js",
+  "https://www.auchan.pl/assets/js/app.06b0243f.js",
+  "https://www.auchan.pl/assets/js/chunk-vendors-legacy.8ffba91c.js",
+  "https://www.auchan.pl/assets/js/app-legacy.31c58c3d.js",
+  "https://www.auchan.pl/assets/js/app.06b0243f.js",
+  "https://www.auchan.pl/assets/js/chunk-vendors.21a25b64.js"
+ ],
+ "found": {
+  "https://www.auchan.pl/assets/js/chunk-vendors.21a25b64.js": {
+   "len": 3271432,
+   "urls": [
+    "http://jspdf.default.namespaceuri/",
+    "http://www.w3.org/1998/Math/MathML",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "http://www.w3.org/1999/xhtml",
+    "http://www.w3.org/1999/xlink",
+    "http://www.w3.org/2000/svg",
+    "http://www.w3.org/XML/1998/namespace",
+    "https://github.com/zloirock/core-js",
+    "https://github.com/zloirock/core-js/blob/v3.31.0/LICENSE",
+    "https://recaptcha.net/recaptcha/api.js",
+    "https://recaptcha.net/recaptcha/enterprise.js",
+    "https://www.google.com/recaptcha/api.js",
+    "https://www.google.com/recaptcha/enterprise.js",
+    "https://www.googletagmanager.com/gtm.js?"
+   ],
+   "paths": [],
+   "ctx": [
+    "ill=\"#02182B\"/>\\n</svg>',ea={save:o,star_half:a,range:s,range_down:l,range_up:c,smartphone:A,mail_sms:d,screen:h,hour:u,leaflet:p,leaflet_full:f,digital_leaflet:C,photo:g,image:m,alert:v,arrow_down:b,arrow_left:y,arrow_right:w,arrow_up:x,check:B,clear_full:k,clear:I,close:E,eye:L,eye_di",
+    "mment_lines:vr,edition:br,file_download:yr,file_spreadsheet:wr,flag:xr,flag_check:Br,font_case:kr,globe:Ir,handshake:Er,newspaper:Lr,puzzle:_r,quote_left:Sr,quote_right:Or,rss:Fr,rss_full:Mr,spin:Hr,step_backward:Tr,step_forward:$r,text:Dr,text_size:Pr,frozen:Vr,salad:Ur,user_lock:Qr,user"
+   ]
+  },
+  "https://www.auchan.pl/assets/js/app.06b0243f.js": {
+   "len": 1069375,
+   "urls": [
+    "https://api.whatsapp.com/send?text=",
+    "https://cdn.cookielaw.org/consent/${t}/OtAutoBlock.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "https://cdn.onesignal.com/sdks/OneSignalSDK.js",
+    "https://schema.org",
+    "https://twitter.com/intent/tweet?url=",
+    "https://www.facebook.com/sharer/sharer.php?u=",
+    "https://www.linkedin.com/shareArticle?mini=true&url="
+   ],
+   "paths": [],
+   "ctx": [
+    "}],\"markers\":[]}')},8965:function(t){t.exports=JSON.parse('{\"v\":\"5.7.1\",\"fr\":25,\"ip\":0,\"op\":150,\"w\":1200,\"h\":1200,\"nm\":\"leaflets\",\"ddd\":0,\"assets\":[{\"id\":\"comp_0\",\"layers\":[{\"ddd\":0,\"ind\":1,\"ty\":0,\"nm\":\"anime-leaflets\",\"refId\":\"comp_1\",\"sr\":1,\"ks\":{\"o\":{\"a\":0,\"k\":100,\"ix\":11},\"r\":{\"a\":0",
+    ",\"k\":[83,83,100],\"ix\":6}},\"ao\":0,\"w\":1200,\"h\":1200,\"ip\":75,\"op\":150,\"st\":75,\"bm\":0},{\"ddd\":0,\"ind\":2,\"ty\":0,\"nm\":\"anime-leaflets\",\"refId\":\"comp_1\",\"sr\":1,\"ks\":{\"o\":{\"a\":0,\"k\":100,\"ix\":11},\"r\":{\"a\":0,\"k\":0,\"ix\":10},\"p\":{\"a\":0,\"k\":[600,568,0],\"ix\":2},\"a\":{\"a\":0,\"k\":[600,600,0],\"ix\":1},\"s\"",
+    "ing:t.clickEvent,small:\"\",ripple:!1,text:\"\",\"aria-label\":t.$t(\"TRACTS\")}},[a(\"Icon\",{staticClass:\"mx-auto\",attrs:{name:\"leaflet\",size:\"26\",color:\"var(--basic-light-100)\",\"aria-hidden\":\"true\"}}),a(\"span\",{staticClass:\"\\n      text\\n      c1-caption\\n      basic-light-100\\n      light\\n  ",
+    "\"aria-label\":t.$t(\"TRACTS\")}},[a(\"div\",{staticClass:\"d-flex flex-column\"},[a(\"Icon\",{staticClass:\"mx-auto\",attrs:{name:\"leaflet\",size:\"32\",color:\"var(--basic-light-900)\",\"aria-hidden\":\"true\"}}),a(\"span\",{staticClass:\"text hidden-sm-and-down s2-subtitle basic-light-900 light\"},[t._v(\" \"+",
+    "ACKING_EVENT_NAME,category:null===(t=this.$route.meta)||void 0===t?void 0:t.gtm,action:\"Header Tracts Btn\",button_name:\"leaflet_icon\"}}};Dt=Object(n[\"a\"])([Object(x[\"a\"])({components:{AuchanLinkButton:d[\"a\"],ImageResponsive:U[\"a\"]}})],Dt);var Nt=Dt,Bt=Nt,Ft=(a(\"8e40\"),Object(k[\"a\"])(Bt,"
+   ]
+  },
+  "https://www.auchan.pl/assets/js/chunk-vendors-legacy.8ffba91c.js": {
+   "len": 3487370,
+   "urls": [
+    "http://jspdf.default.namespaceuri/",
+    "http://www.w3.org/1998/Math/MathML",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "http://www.w3.org/1999/xhtml",
+    "http://www.w3.org/1999/xlink",
+    "http://www.w3.org/2000/svg",
+    "http://www.w3.org/XML/1998/namespace",
+    "https://github.com/zloirock/core-js",
+    "https://github.com/zloirock/core-js/blob/v3.31.0/LICENSE",
+    "https://recaptcha.net/recaptcha/api.js",
+    "https://recaptcha.net/recaptcha/enterprise.js",
+    "https://www.google.com/recaptcha/api.js",
+    "https://www.google.com/recaptcha/enterprise.js",
+    "https://www.googletagmanager.com/gtm.js?"
+   ],
+   "paths": [],
+   "ctx": [
+    "82B\"/>\\n</svg>',Es={save:Ct,star_half:bt,range:vt,range_down:Bt,range_up:kt,smartphone:It,mail_sms:Et,screen:Lt,hour:St,leaflet:Ft,leaflet_full:Tt,digital_leaflet:Ot,photo:Mt,image:Ht,alert:Pt,arrow_down:Dt,arrow_left:Vt,arrow_right:Ut,arrow_up:Qt,check:jt,clear_full:Rt,clear:Nt,close:Z",
+    "mment_lines:ji,edition:Ri,file_download:Ni,file_spreadsheet:Zi,flag:zi,flag_check:Gi,font_case:Ki,globe:Wi,handshake:qi,newspaper:Yi,puzzle:Xi,quote_left:Ji,quote_right:eo,rss:ro,rss_full:io,spin:oo,step_backward:ao,step_forward:so,text:lo,text_size:co,frozen:Ao,salad:ho,user_lock:uo,user"
+   ]
+  },
+  "https://www.auchan.pl/assets/js/app-legacy.31c58c3d.js": {
+   "len": 1078644,
+   "urls": [
+    "https://api.whatsapp.com/send?text=",
+    "https://cdn.cookielaw.org/consent/${t}/OtAutoBlock.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "https://cdn.onesignal.com/sdks/OneSignalSDK.js",
+    "https://schema.org",
+    "https://twitter.com/intent/tweet?url=",
+    "https://www.facebook.com/sharer/sharer.php?u=",
+    "https://www.linkedin.com/shareArticle?mini=true&url="
+   ],
+   "paths": [],
+   "ctx": [
+    "}],\"markers\":[]}')},8965:function(t){t.exports=JSON.parse('{\"v\":\"5.7.1\",\"fr\":25,\"ip\":0,\"op\":150,\"w\":1200,\"h\":1200,\"nm\":\"leaflets\",\"ddd\":0,\"assets\":[{\"id\":\"comp_0\",\"layers\":[{\"ddd\":0,\"ind\":1,\"ty\":0,\"nm\":\"anime-leaflets\",\"refId\":\"comp_1\",\"sr\":1,\"ks\":{\"o\":{\"a\":0,\"k\":100,\"ix\":11},\"r\":{\"a\":0",
+    ",\"k\":[83,83,100],\"ix\":6}},\"ao\":0,\"w\":1200,\"h\":1200,\"ip\":75,\"op\":150,\"st\":75,\"bm\":0},{\"ddd\":0,\"ind\":2,\"ty\":0,\"nm\":\"anime-leaflets\",\"refId\":\"comp_1\",\"sr\":1,\"ks\":{\"o\":{\"a\":0,\"k\":100,\"ix\":11},\"r\":{\"a\":0,\"k\":0,\"ix\":10},\"p\":{\"a\":0,\"k\":[600,568,0],\"ix\":2},\"a\":{\"a\":0,\"k\":[600,600,0],\"ix\":1},\"s\"",
+    "ing:t.clickEvent,small:\"\",ripple:!1,text:\"\",\"aria-label\":t.$t(\"TRACTS\")}},[a(\"Icon\",{staticClass:\"mx-auto\",attrs:{name:\"leaflet\",size:\"26\",color:\"var(--basic-light-100)\",\"aria-hidden\":\"true\"}}),a(\"span\",{staticClass:\"\\n      text\\n      c1-caption\\n      basic-light-100\\n      light\\n  ",
+    "\"aria-label\":t.$t(\"TRACTS\")}},[a(\"div\",{staticClass:\"d-flex flex-column\"},[a(\"Icon\",{staticClass:\"mx-auto\",attrs:{name:\"leaflet\",size:\"32\",color:\"var(--basic-light-900)\",\"aria-hidden\":\"true\"}}),a(\"span\",{staticClass:\"text hidden-sm-and-down s2-subtitle basic-light-900 light\"},[t._v(\" \"+",
+    "ACKING_EVENT_NAME,category:null===(t=this.$route.meta)||void 0===t?void 0:t.gtm,action:\"Header Tracts Btn\",button_name:\"leaflet_icon\"}}};Et=Object(r[\"a\"])([Object(m[\"a\"])({components:{AuchanLinkButton:c[\"a\"],ImageResponsive:B[\"a\"]}})],Et);var At=Et,St=At,jt=(a(\"8e40\"),Object(f[\"a\"])(St,"
+   ]
+  }
+ }
+}
