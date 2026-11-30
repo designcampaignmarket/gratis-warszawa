@@ -35,6 +35,29 @@ BIED_LIST = "https://www.biedronka.pl/pl/gazetki"
 BIED_API = "https://leaflet-api.prod.biedronka.cloud/api/leaflets/{uuid}?ctx=web"
 
 
+IMG_DIR = os.environ.get("GRATIS_IMG_DIR", os.path.join("site", "img"))
+
+
+def save_crop(store: str, key: str, pil_image) -> str:
+    """Zapisuje wycinek gazetki (JPEG, maks. 480 px szerokości) i zwraca ścieżkę względną dla strony."""
+    from PIL import Image
+    folder = os.path.join(IMG_DIR, store)
+    os.makedirs(folder, exist_ok=True)
+    name = hashlib.sha1(key.encode()).hexdigest()[:16] + ".jpg"
+    path = os.path.join(folder, name)
+    if not os.path.exists(path):
+        im = pil_image.convert("RGB")
+        if im.width > 480:
+            im = im.resize((480, int(im.height * 480 / im.width)), Image.LANCZOS)
+        im.save(path, "JPEG", quality=72, optimize=True)
+    return f"img/{store}/{name}"
+
+
+def crop_exists(store: str, key: str) -> str | None:
+    name = hashlib.sha1(key.encode()).hexdigest()[:16] + ".jpg"
+    return f"img/{store}/{name}" if os.path.exists(os.path.join(IMG_DIR, store, name)) else None
+
+
 class _Cache:
     """Prosty cache przetworzonych stron (hash treści -> wynik)."""
 
@@ -78,6 +101,25 @@ def _review_items(store, clusters, url, leaflet_id, page, vf, vt):
 class LidlAdapter(Adapter):
     store_id = "lidl"
     store_name = "Lidl"
+    _doc_cache: dict = {}
+
+    def _crop_pdf(self, pdf: bytes, page_no: int, bbox, key: str) -> str:
+        """Wycinek strony PDF wokół ceny i opisu (zdjęcie produktu jest zwykle nad ceną)."""
+        import pymupdf
+        from PIL import Image
+        doc = self._doc_cache.get(id(pdf))
+        if doc is None:
+            self._doc_cache.clear()
+            doc = pymupdf.open(stream=pdf, filetype="pdf")
+            self._doc_cache[id(pdf)] = doc
+        page = doc[page_no - 1]
+        r = page.rect
+        x0, y0, x1, y1 = bbox
+        w = max(x1 - x0, 120)
+        clip = pymupdf.Rect(max(r.x0, x0 - 0.35 * w), max(r.y0, y0 - 1.3 * w), min(r.x1, x1 + 0.35 * w), min(r.y1, y1 + 20))
+        pix = page.get_pixmap(clip=clip, dpi=110)
+        im = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+        return save_crop("lidl", key, im)
 
     def fetch(self) -> AdapterResult:
         res = AdapterResult(store=self.store_name, status="ok")
@@ -98,7 +140,7 @@ class LidlAdapter(Adapter):
             if vt and vt < today:
                 continue
             pdf_url = data.get("pdfUrl")
-            key = f"v2:{fid}:{data.get('fileSize')}:{data.get('id')}"
+            key = f"v3:{fid}:{data.get('fileSize')}:{data.get('id')}"
             keep.add(key)
             cached = cache.get(key)
             if cached is None:
@@ -107,10 +149,17 @@ class LidlAdapter(Adapter):
                     pdf = self.session.get(pdf_url).content
                     pages = pdf_page_blocks(pdf)
                     cached["no_text"] = not any(pages)
+                    doc = None
                     for i, blocks in enumerate(pages, start=1):
                         for f in lidl_offers_from_blocks(blocks, radius=self.config.get("cluster_radius_pt", 260)):
+                            img = None
+                            if f.get("bbox") and f["name"]:
+                                try:
+                                    img = self._crop_pdf(pdf, i, f["bbox"], f"{key}:{i}:{f['bbox']}")
+                                except Exception:
+                                    img = None
                             cached["found"].append({"page": i, "paid": f["promo"].paid_qty, "free": f["promo"].free_qty,
-                                                    "name": f["name"], "regular": f["regular"],
+                                                    "name": f["name"], "regular": f["regular"], "img": img,
                                                     "dates_text": f["dates_text"], "evidence": f["evidence"][:400]})
                 cache.set(key, cached)
             if cached.get("no_text"):
@@ -126,7 +175,7 @@ class LidlAdapter(Adapter):
                         source_url=viewer, evidence_text=f["evidence"], source_type="official_pdf",
                         confidence=0.8, category=guess_category(f["name"]),
                         regular_unit_grosz=to_grosz(f["regular"]), leaflet_id=fid, page_number=f["page"],
-                        region="PL (gazetka ogólnopolska)"))
+                        image_url=f.get("img"), region="PL (gazetka ogólnopolska)"))
                 else:
                     res.review.append({"store": "Lidl", "status": "needs_review", "reason": "nie rozpoznano opisu produktu",
                                        "promo_label": promo.label, "page_number": f["page"], "source_url": viewer,
@@ -282,6 +331,7 @@ class BiedronkaAdapter(Adapter):
             # termin gazetki: najczęstszy zakres wielodniowy znaleziony na stronach
             ranges = [tuple(c["dates"]) for _, c in pages_data if c["dates"][0] and c["dates"][1] and c["dates"][0] != c["dates"][1]]
             leaflet_range = max(set(ranges), key=ranges.count) if ranges else (None, None)
+            page_imgs = {}
             for i, c in pages_data:
                 vf, vt = c["dates"]
                 if not vt:
@@ -295,6 +345,18 @@ class BiedronkaAdapter(Adapter):
                                            "promo_label": promo.label, "page_number": i, "source_url": page_url,
                                            "evidence_text": t["evidence"], "valid_from": vf, "valid_to": vt})
                         continue
+                    img_rel = None
+                    if t.get("bbox"):
+                        ckey = f"{imgs[i - 1]}|{t['bbox']}"
+                        img_rel = crop_exists("biedronka", ckey)
+                        if img_rel is None:
+                            try:
+                                if i not in page_imgs:
+                                    from PIL import Image
+                                    page_imgs[i] = Image.open(io.BytesIO(self.session.get(imgs[i - 1]).content)).convert("RGB")
+                                img_rel = save_crop("biedronka", ckey, page_imgs[i].crop(tuple(t["bbox"])))
+                            except Exception:
+                                img_rel = None
                     extra = []
                     if t["cheapest_free"]:
                         extra.append("najtańszy produkt gratis")
@@ -307,7 +369,7 @@ class BiedronkaAdapter(Adapter):
                         valid_to=date.fromisoformat(vt), source_url=page_url, evidence_text=t["evidence"],
                         source_type="official_ocr", confidence=0.65, category=guess_category(name),
                         regular_unit_grosz=to_grosz(t["regular"]) if t["regular"] and not t["cheapest_free"] else None,
-                        leaflet_id=uuid, page_number=i, region="PL (gazetka ogólnopolska)",
+                        leaflet_id=uuid, page_number=i, region="PL (gazetka ogólnopolska)", image_url=img_rel,
                         extra_conditions="; ".join(extra),
                         loyalty_required=True if re.search(r"kart[ęe]\s*mb|apk", t["evidence"], re.I) else None))
         if pending_pages:

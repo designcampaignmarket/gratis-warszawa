@@ -94,7 +94,7 @@ def offer_to_raw(obj: dict, source_url: str) -> RawOffer | None:
         regular_unit_grosz=regular if regular is not None else None,
         bundle_grosz=bundle,
         leaflet_id=f"kaufland-{obj.get('dateFrom')}",
-        image_url=obj.get("listImage"),
+        image_url=(obj["listImage"] + "?wid=400") if str(obj.get("listImage", "")).startswith("https://") else None,
         region="PL (oferta ogólnopolska)",
         loyalty_required=loyalty or None,
     )

@@ -137,6 +137,21 @@ def build_document(store_runs: list[tuple[dict, AdapterResult | None, str | None
     return doc, review
 
 
+def prune_images(doc: dict, img_dir: str) -> int:
+    """Usuwa wycinki gazetek, do których nie odwołuje się żadna oferta (ograniczenie rozrostu repozytorium)."""
+    used = {o["image_url"] for o in doc["offers"] if (o.get("image_url") or "").startswith("img/")}
+    removed = 0
+    if not os.path.isdir(img_dir):
+        return 0
+    for root, _, files in os.walk(img_dir):
+        for f in files:
+            rel = "img/" + os.path.relpath(os.path.join(root, f), img_dir).replace(os.sep, "/")
+            if f.endswith(".jpg") and rel not in used:
+                os.remove(os.path.join(root, f))
+                removed += 1
+    return removed
+
+
 def write_json_atomic(path: str, data) -> None:
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=os.path.dirname(os.path.abspath(path)), suffix=".tmp")
@@ -207,6 +222,8 @@ def run(argv: list[str] | None = None) -> int:
                      o["valid_from"], o["valid_to"])
         return 0
     write_json_atomic(args.output, doc)
+    img_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(args.output))), "img")
+    log.info("Usunięto nieużywanych wycinków: %d", prune_images(doc, img_dir))
     review_path = args.review_output or os.path.join(os.path.dirname(args.output), "review.json")
     write_json_atomic(review_path, {"generated_at": doc["generated_at"], "items": review})
     return 0

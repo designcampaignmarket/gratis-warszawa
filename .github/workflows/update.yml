@@ -68,7 +68,7 @@ jobs:
         run: |
           git config user.name "gratis-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/offers.json site/data/review.json
+          git add -A site/data/offers.json site/data/review.json site/img
           if git diff --cached --quiet; then
             echo "Brak zmian w danych."
           else

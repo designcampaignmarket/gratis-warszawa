@@ -155,7 +155,8 @@ def lidl_offers_from_blocks(blocks: list[Block], radius: float = 260) -> list[di
         name = re.sub(r"\*.*$", "", name).strip(" ,.-|")
         out.append({"promo": promo, "name": name or None, "regular": m.group(1), "unit": m.group(2),
                     "dates_text": dates, "anchor": a.text, "desc": d.text,
-                    "evidence": f"{a.text} | {d.text}"})
+                    "evidence": f"{a.text} | {d.text}",
+                    "bbox": [min(a.x0, d.x0), min(a.y0, d.y0), max(a.x1, d.x1), max(a.y1, d.y1)]})
     return out
 
 
@@ -227,6 +228,26 @@ def plausible_name(name: str) -> bool:
     if words[0].upper() == "WSZYSTKIE" and len(words) < 3 and len(words[-1]) < 4:
         return False
     return True
+
+
+def _tile_bbox(boxes, g, top, y_end, lim_box, page_w, page_h):
+    """Prostokąt kafelka do wycinka: od znaczka do linii „Limit…”, w prawo do sąsiedniego znaczka."""
+    big = 0.025 * page_h
+    x0 = max(0, g.x0 - 0.04 * page_w)
+    x1 = g.x0 + 0.42 * page_w
+    y0 = max(0, top - 0.035 * page_h)
+    # dół
+    if lim_box is not None:
+        y1 = lim_box.y1 + 0.012 * page_h
+    else:
+        below = [o for o in boxes if o.h >= big and o.y0 > g.y1 + 0.05 * page_h and o.x1 > x0 and o.x0 < x1 and o is not g]
+        y1 = min([o.y0 - 0.06 * page_h for o in below], default=y_end + 0.03 * page_h)
+        y1 = min(y1, g.y1 + 0.22 * page_h)
+    # prawo: najbliższy duży element (znaczek innej promocji) obok
+    right = [o for o in boxes if o.h >= big and o.x0 > g.x1 + 0.08 * page_w and o.y1 > y0 and o.y0 < y1 and o is not g]
+    if right:
+        x1 = min(x1, min(o.x0 for o in right) - 0.015 * page_w)
+    return [int(max(0, x0)), int(max(0, y0)), int(min(page_w, max(x1, g.x1 + 0.1 * page_w))), int(min(page_h, max(y1, g.y1 + 0.05 * page_h)))]
 
 
 def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float, read_badge=None) -> list[dict]:
@@ -303,6 +324,7 @@ def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float,
             "limit": f"{lim.group(1)} {lim.group(2)}. dziennie" if lim else None,
             "cheapest_free": bool(re.search(r"najta|tańsz|tansz", after, re.I)),
             "evidence": f"{paid}+{free} GRATIS | " + cell_text[:350],
+            "bbox": _tile_bbox(boxes, g, top, y_end, lim_box, page_w, page_h),
         })
     return out
 

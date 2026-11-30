@@ -5,7 +5,7 @@
 
 region: Warszawa
 timezone: Europe/Warsaw
-allow_images: false     # zdjęcia produktów tylko za zgodą sieci; domyślnie placeholder + link
+allow_images: true      # decyzja właścicielki (30.11.2026): zdjęcia ze stron sieci + wycinki gazetek Biedronka/Lidl
 
 stores:
   - id: kaufland

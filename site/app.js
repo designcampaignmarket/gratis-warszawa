@@ -129,13 +129,13 @@
     q(".pack").textContent = o.pack_size || "";
     if (!o.pack_size) q(".pack").remove();
 
-    const img = safeUrl(o.image_url);
+    const img = (typeof o.image_url === "string" && /^img\/[a-z]+\/[0-9a-f]{16}\.jpg$/.test(o.image_url)) ? o.image_url : safeUrl(o.image_url);
     const ph = q(".ph");
     if (img) {
       const i = document.createElement("img");
       i.src = img; i.alt = o.product_name_pl; i.loading = "lazy"; i.decoding = "async"; i.referrerPolicy = "no-referrer";
       i.addEventListener("error", () => { i.remove(); const s = document.createElement("span"); s.textContent = o.promo_type; ph.appendChild(s); });
-      ph.replaceChildren(i); ph.removeAttribute("aria-hidden");
+      ph.replaceChildren(i); ph.classList.add("ph--img"); ph.removeAttribute("aria-hidden");
     } else {
       q(".ph span").textContent = o.promo_type;
     }

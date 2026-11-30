@@ -129,3 +129,25 @@ def test_atomic_write(tmp_path):
     p = tmp_path / "a" / "x.json"
     write_json_atomic(str(p), {"a": 1})
     assert json.loads(p.read_text()) == {"a": 1}
+
+
+def test_prune_images(tmp_path):
+    from src.pipeline import prune_images
+    d = tmp_path / "img" / "biedronka"
+    d.mkdir(parents=True)
+    (d / "aaaaaaaaaaaaaaaa.jpg").write_bytes(b"x")
+    (d / "bbbbbbbbbbbbbbbb.jpg").write_bytes(b"x")
+    doc = {"offers": [{"image_url": "img/biedronka/aaaaaaaaaaaaaaaa.jpg"}, {"image_url": None}]}
+    assert prune_images(doc, str(tmp_path / "img")) == 1
+    assert (d / "aaaaaaaaaaaaaaaa.jpg").exists() and not (d / "bbbbbbbbbbbbbbbb.jpg").exists()
+
+
+def test_image_paths_in_schema():
+    doc, _ = build_document([(ALDI, result("Aldi", [raw()]), None)], None, NOW, allow_images=True)
+    ok = json.loads(json.dumps(doc))
+    ok["offers"][0]["image_url"] = "img/biedronka/0123456789abcdef.jpg"
+    validate_document(ok)
+    bad = json.loads(json.dumps(doc))
+    bad["offers"][0]["image_url"] = "img/../../etc.jpg"
+    with pytest.raises(ValidationFailed):
+        validate_document(bad)

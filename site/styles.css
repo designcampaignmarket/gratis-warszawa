@@ -69,6 +69,7 @@ input[type="search"], select { width: 100%; min-height: 44px; padding: 0 12px; b
 .ph { aspect-ratio: 16 / 9; border-radius: 10px; background: var(--soft); display: grid; place-items: center; overflow: hidden; }
 .ph span { font-weight: 800; font-size: 1.6rem; color: #b7c9bd; }
 .ph img { width: 100%; height: 100%; object-fit: contain; background: #fff; }
+.ph--img { aspect-ratio: 1 / 1; }
 .name { margin: 0; font-size: .98rem; line-height: 1.25; overflow-wrap: anywhere; }
 .pack { margin: 0; font-size: .82rem; color: var(--muted); overflow-wrap: anywhere; }
 .price { background: var(--green-soft); border-radius: 10px; padding: 6px 8px; }
