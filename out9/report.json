@@ -1,7 +1,7 @@
 {
  "cookie": "button:has-text(\"Kontynuuj bez akceptacji\")",
- "click_err": "Locator.click: Timeout 10000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"^\\s*TAK\\s*$\", re.IGNORECASE)).first\n    - locator resolved to <button type=\"button\" data-v-26d976ce=\"\" data-v-72ba0055=\"\" data-v-3b63f768=\"\" class=\"adult-button ml-4 button light large primary\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"v-overlay__scrim\"></div> from <div class=\"v-overlay v-overlay--active theme--dark\">…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"v-overlay__scrim\"></div> from <div class=\"v-overlay v-overlay--active theme--dark\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    19 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"v-overlay__scrim\"></div> from <div class=\"v-overlay v-overlay--active theme--dark\">…</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
- "text": "Przejdź do treści głównej\nLogowanie\nMenu\nSklepy\nFranczyza\n(otwiera się w nowej karcie)\nGazetki\nAplikacja\nZakupy online\n(otwiera się w nowej karcie)\nGazetki\nGazetka 4 tygodnie i mamy Święta? Na Spokojnie! Hipermarket Auchan\nGazetka przeznaczona dla osób pełnoletnich.\nCzy masz ukończone 18 lat?\nNIE\nTAK\nChcesz otrzymywać nowości?\nBądź na bieżąco, zapisz się do newslettera\nZAPISZ SIĘ DO NEWSLETTERA\nZaplanuj zakupy\nZakupy on-line\n(otwiera się w nowej karcie)\nNasze gazetki\nNasze sklepy\nProgram Skarbonka\nO Auchan\nPress room\n(otwiera się w nowej karcie)\nOferty Pracy\nStaże\nFranczyza\nMapa Witryny\nRecyklomaty\n(otwiera się w nowej karcie)\nInformacje prawne\nPolityka prywatności\nRegulaminy\nRegulaminy akcji promocyjnych\nInformacja o dostępności usług handlu elektronicznego Auchan Polska\n(otwiera się w nowej karcie)\nReklamacje\nWycofane produkty\n(otwiera się w nowej karcie)\nStrategie podatkowe\n(otwiera się w nowej karcie)\nPomoc\nKontakt\nFormularz kontaktowy\nFAQ\nZadzwoń: 22 444 02 22\nNapisz: kontakt@auchan.pl\nZgłoś naruszenie\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\nAuchan Retail International 2026 - Wszelkie prawa zastrzeżone\n(otwiera się w nowej karcie)",
+ "popin": "Locator.click: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\".v-dialog--active button[aria-label=\\\"Zamknij\\\"], .v-dialog--active .close-",
+ "text": "Przejdź do treści głównej\nLogowanie\nMenu\nSklepy\nFranczyza\n(otwiera się w nowej karcie)\nGazetki\nAplikacja\nZakupy online\n(otwiera się w nowej karcie)\nGazetki\nGazetka 4 tygodnie i mamy Święta? Na Spokojnie! Hipermarket Auchan\n1 / 45\nChcesz otrzymywać nowości?\nBądź na bieżąco, zapisz się do newslettera\nZAPISZ SIĘ DO NEWSLETTERA\nZaplanuj zakupy\nZakupy on-line\n(otwiera się w nowej karcie)\nNasze gazetki\nNasze sklepy\nProgram Skarbonka\nO Auchan\nPress room\n(otwiera się w nowej karcie)\nOferty Pracy\nStaże\nFranczyza\nMapa Witryny\nRecyklomaty\n(otwiera się w nowej karcie)\nInformacje prawne\nPolityka prywatności\nRegulaminy\nRegulaminy akcji promocyjnych\nInformacja o dostępności usług handlu elektronicznego Auchan Polska\n(otwiera się w nowej karcie)\nReklamacje\nWycofane produkty\n(otwiera się w nowej karcie)\nStrategie podatkowe\n(otwiera się w nowej karcie)\nPomoc\nKontakt\nFormularz kontaktowy\nFAQ\nZadzwoń: 22 444 02 22\nNapisz: kontakt@auchan.pl\nZgłoś naruszenie\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\n(otwiera się w nowej karcie)\nAuchan Retail International 2026 - Wszelkie prawa zastrzeżone",
  "imgs_dom": [
   [
    150,
@@ -114,11 +114,6 @@
    "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2019/11/appstore-1.1647872310.webp"
   ],
   [
-   750,
-   420,
-   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/MOSSO-banner-Auchan-750x420-1.1795549633.webp"
-  ],
-  [
    913,
    579,
    "https://cdn.cookielaw.org/logos/7d602cee-6d93-4ccc-a4a6-a72226529c3c/595c64b3-273e-47bc-bc4b-7b7652e8e09b/c6026259-6340-4e7f-a2be-4d373eacca73/onetrust-cookies.png"
@@ -132,7 +127,6 @@
  "iframes": [
   ""
  ],
- "nav_err": "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Następny obraz\").first\n",
  "imgs_after_nav": [
   [
    1896,
@@ -145,6 +139,86 @@
    "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0001.jpg"
   ],
   [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0002.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0002.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0003.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0003.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0004.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0004.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0005.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0005.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0006.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0006.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0007.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0007.jpg"
+  ],
+  [
+   910,
+   1390,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/08_INT.jpg"
+  ],
+  [
+   910,
+   1390,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/08_INT.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0009.jpg"
+  ],
+  [
+   1896,
+   2896,
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0009.jpg"
+  ],
+  [
    913,
    579,
    "https://cdn.cookielaw.org/logos/7d602cee-6d93-4ccc-a4a6-a72226529c3c/595c64b3-273e-47bc-bc4b-7b7652e8e09b/c6026259-6340-4e7f-a2be-4d373eacca73/onetrust-cookies.png"
@@ -154,10 +228,9 @@
   "Powrót",
   "Logowanie",
   "Menu",
-  "TAK",
+  "Poprzedni obraz",
   "Następny obraz",
   "ZAPISZ SIĘ DO NEWSLETTERA",
-  "Zamknij",
   "Lista naszych partnerów",
   "Akceptuję wszystkie",
   "Ustawienia plików cookie, otwiera okno d",
@@ -207,13 +280,13 @@
   [
    200,
    "xhr",
-   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/store-services",
+   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/store-types",
    "application/json; charset=UTF-8"
   ],
   [
    200,
    "xhr",
-   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/store-types",
+   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/store-services",
    "application/json; charset=UTF-8"
   ],
   [
@@ -225,25 +298,25 @@
   [
    200,
    "xhr",
-   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/footer",
-   "application/json; charset=UTF-8"
-  ],
-  [
-   200,
-   "xhr",
    "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/header",
    "application/json; charset=UTF-8"
   ],
   [
    200,
    "xhr",
-   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/newsletter-banner",
+   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/footer",
    "application/json; charset=UTF-8"
   ],
   [
    200,
    "xhr",
    "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/tooltip",
+   "application/json; charset=UTF-8"
+  ],
+  [
+   200,
+   "xhr",
+   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/newsletter-banner",
    "application/json; charset=UTF-8"
   ],
   [
@@ -266,8 +339,14 @@
   ],
   [
    200,
+   "xhr",
+   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/tracts/144332",
+   "application/json; charset=UTF-8"
+  ],
+  [
+   200,
    "image",
-   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2019/11/Pobierz-z-Google-Play.1647872310.webp",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2019/11/appstore-1.1647872310.webp",
    "image/webp"
   ],
   [
@@ -279,7 +358,7 @@
   [
    200,
    "image",
-   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2019/11/appstore-1.1647872310.webp",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2019/11/Pobierz-z-Google-Play.1647872310.webp",
    "image/webp"
   ],
   [
@@ -287,12 +366,6 @@
    "image",
    "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/MOSSO-banner-Auchan-750x420-1.1795549633.webp",
    "image/webp"
-  ],
-  [
-   200,
-   "xhr",
-   "https://api.ari.auchan.com/ari/digit/portal-cms/pl/template/tracts/144332",
-   "application/json; charset=UTF-8"
   ],
   [
    200,
@@ -311,6 +384,78 @@
    "image",
    "https://test.auchanpromocje.pl/img/search/search-icon.png",
    "image/png"
+  ],
+  [
+   200,
+   "image",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0003.jpg",
+   "image/jpeg"
+  ],
+  [
+   200,
+   "image",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0002.jpg",
+   "image/jpeg"
+  ],
+  [
+   200,
+   "xhr",
+   "https://ocado.auchanpromocje.pl/api/script_match",
+   "application/json"
+  ],
+  [
+   200,
+   "image",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0005.jpg",
+   "image/jpeg"
+  ],
+  [
+   200,
+   "image",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0004.jpg",
+   "image/jpeg"
+  ],
+  [
+   200,
+   "xhr",
+   "https://ocado.auchanpromocje.pl/api/script_match",
+   "application/json"
+  ],
+  [
+   200,
+   "image",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0007.jpg",
+   "image/jpeg"
+  ],
+  [
+   200,
+   "image",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0006.jpg",
+   "image/jpeg"
+  ],
+  [
+   200,
+   "xhr",
+   "https://ocado.auchanpromocje.pl/api/script_match",
+   "application/json"
+  ],
+  [
+   200,
+   "image",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/08_INT.jpg",
+   "image/jpeg"
+  ],
+  [
+   200,
+   "image",
+   "https://aristorsmi001.blob.core.windows.net/cms-content/pl/2026/11/2603_INT_-1795526403-0009.jpg",
+   "image/jpeg"
+  ],
+  [
+   200,
+   "xhr",
+   "https://ocado.auchanpromocje.pl/api/script_match",
+   "application/json"
   ]
  ]
 }
