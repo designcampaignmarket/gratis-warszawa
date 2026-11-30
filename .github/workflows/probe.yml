@@ -17,4 +17,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
           git config user.name probe; git config user.email probe@users.noreply.github.com
-          git pull -q --rebase origin probe || true; git add -f out2; git commit -m "probe results" && git push
+          git pull -q --rebase origin probe || true; git add -f out3; git commit -m "probe results" && git push
