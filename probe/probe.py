@@ -10,7 +10,7 @@ async def main():
         await pg.goto('https://www.auchan.pl/pl/gazetka/gazetka-30-lat-hipermarket-auchan-2611', wait_until='networkidle', timeout=90000)
         await pg.wait_for_timeout(3000)
         # baner cookies: wybór najbardziej prywatnej opcji (odrzucenie niekoniecznych)
-        for sel in ['#onetrust-reject-all-handler', 'button.ot-pc-refuse-all-handler', 'button:has-text("Odrzuć")', 'button:has-text("Tylko niezbędne")']:
+        for sel in ['button:has-text("Kontynuuj bez akceptacji")', 'button:has-text("Odrzucam wszystkie")', '#onetrust-reject-all-handler']:
             try:
                 await pg.locator(sel).first.click(timeout=3000); rep['cookie']=sel; break
             except Exception: pass
@@ -26,8 +26,8 @@ async def main():
         # przewiń/przejdź kilka stron, by zobaczyć adresy kolejnych obrazów
         for _ in range(4):
             try:
-                await pg.keyboard.press('ArrowRight'); await pg.wait_for_timeout(1500)
-            except Exception: pass
+                await pg.get_by_role('button', name='Następny obraz').first.click(timeout=5000); await pg.wait_for_timeout(2000)
+            except Exception as e: rep['nav_err']=str(e)[:200]
         rep['imgs_after_nav']=(await pg.eval_on_selector_all('img','els=>els.map(e=>[e.naturalWidth,e.naturalHeight,(e.currentSrc||e.src).split("?")[0]]).filter(x=>x[0]>800)'))[:80]
         rep['buttons']=(await pg.eval_on_selector_all('button','els=>els.map(e=>(e.getAttribute("aria-label")||e.innerText||"").trim().slice(0,40)).filter(Boolean)'))[:60]
         rep['reqs']=[r for r in reqs if r[1] in ('xhr','fetch','image','document') and not re.search(r'google|cookielaw|linkedin|onetrust|facebook|doubleclick|\.svg$|logo',r[2])][:150]
