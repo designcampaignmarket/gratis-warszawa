@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-11-30T13:21:57+01:00",
- "last_success_at": "2026-11-30T13:21:57+01:00",
+ "generated_at": "2026-11-30T13:26:39+01:00",
+ "last_success_at": "2026-11-30T13:26:39+01:00",
  "offers": [
   {
    "id": "bb283c32659f7944",
@@ -35,7 +35,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "389677913eb1c2eb",
@@ -69,7 +69,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "9b625e8f6a69bfae",
@@ -103,7 +103,7 @@
    "image_url": null,
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "b268b0cc26685502",
@@ -137,7 +137,7 @@
    "image_url": null,
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "c1fac62b14a63d56",
@@ -171,7 +171,7 @@
    "image_url": null,
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "696115e726d516d4",
@@ -205,7 +205,7 @@
    "image_url": null,
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "0c4f1a639917896c",
@@ -239,7 +239,7 @@
    "image_url": null,
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "cda0b21b683b871c",
@@ -273,7 +273,7 @@
    "image_url": null,
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "fb4ef844f0cb4585",
@@ -307,7 +307,7 @@
    "image_url": null,
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "7af4374b369590e0",
@@ -341,7 +341,7 @@
    "image_url": null,
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "dcfcfbb36b10a8f5",
@@ -375,7 +375,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "ad6ce0af50487c85",
@@ -409,7 +409,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "5c56e431199e7082",
@@ -443,7 +443,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "3a8b7fd9c01d10e0",
@@ -477,7 +477,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "6cbef3a64453ac95",
@@ -511,7 +511,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "d4f0059c8649aea1",
@@ -545,7 +545,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "9458bec092174a93",
@@ -579,7 +579,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "63fc94105e59f831",
@@ -613,7 +613,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "1ee40021b2450826",
@@ -647,7 +647,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "89615ed0536fdcc3",
@@ -681,7 +681,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "6d132147066841a9",
@@ -715,7 +715,7 @@
    "image_url": null,
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "34dce75a9ae2f643",
@@ -749,7 +749,7 @@
    "image_url": null,
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   },
   {
    "id": "03d30752a65dee15",
@@ -783,15 +783,15 @@
    "image_url": null,
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-11-30T13:21:57+01:00"
+   "last_seen_at": "2026-11-30T13:26:39+01:00"
   }
  ],
  "sources": [
   {
    "store": "Kaufland",
    "status": "ok",
-   "last_success_at": "2026-11-30T13:21:57+01:00",
-   "checked_at": "2026-11-30T13:15:45+01:00",
+   "last_success_at": "2026-11-30T13:26:39+01:00",
+   "checked_at": "2026-11-30T13:26:11+01:00",
    "error_summary": null,
    "offer_count": 2,
    "review_count": 0,
@@ -801,8 +801,8 @@
   {
    "store": "Aldi",
    "status": "ok",
-   "last_success_at": "2026-11-30T13:21:57+01:00",
-   "checked_at": "2026-11-30T13:15:48+01:00",
+   "last_success_at": "2026-11-30T13:26:39+01:00",
+   "checked_at": "2026-11-30T13:26:13+01:00",
    "error_summary": null,
    "offer_count": 8,
    "review_count": 0,
@@ -812,8 +812,8 @@
   {
    "store": "Netto",
    "status": "ok",
-   "last_success_at": "2026-11-30T13:21:57+01:00",
-   "checked_at": "2026-11-30T13:15:50+01:00",
+   "last_success_at": "2026-11-30T13:26:39+01:00",
+   "checked_at": "2026-11-30T13:26:15+01:00",
    "error_summary": null,
    "offer_count": 3,
    "review_count": 0,
@@ -823,8 +823,8 @@
   {
    "store": "Lidl",
    "status": "ok",
-   "last_success_at": "2026-11-30T13:21:57+01:00",
-   "checked_at": "2026-11-30T13:15:58+01:00",
+   "last_success_at": "2026-11-30T13:26:39+01:00",
+   "checked_at": "2026-11-30T13:26:23+01:00",
    "error_summary": null,
    "offer_count": 10,
    "review_count": 2,
@@ -833,14 +833,14 @@
   },
   {
    "store": "Biedronka",
-   "status": "ok",
+   "status": "error",
    "last_success_at": "2026-11-30T13:21:57+01:00",
-   "checked_at": "2026-11-30T13:16:08+01:00",
-   "error_summary": "OCR strony 58: RuntimeError",
+   "checked_at": "2026-11-30T13:26:39+01:00",
+   "error_summary": "RuntimeError: operator torchvision::nms does not exist",
    "offer_count": 0,
    "review_count": 0,
    "source_url": "https://www.biedronka.pl/pl/gazetki",
-   "note": "Oferty odczytane automatycznie (OCR) z obrazów gazetki — sprawdź szczegóły w gazetce"
+   "note": null
   },
   {
    "store": "Carrefour",
