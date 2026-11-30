@@ -103,3 +103,215 @@ def promo_clusters(blocks: list[Block], radius: float) -> list[dict]:
         out.append({"promo": promo, "anchor": b.text, "context": text[:600], "prices": prices,
                     "bbox": [round(b.x0), round(b.y0), round(b.x1), round(b.y1)]})
     return out
+
+
+# --------------------------------------------------------------------------
+# Lidl: blok opisu produktu ma stały format
+#   „<Nazwa> <gramatura> Cena poza promocją: 4,99/opak. Cena za 1 opak. przy zakupie 2 opak.: 2,49/opak.”
+# --------------------------------------------------------------------------
+
+LIDL_DESC = re.compile(r"cena poza promocją\s*:\s*(\d{1,4},\d{2})\s*/\s*(opak|szt|pusz|but|kg|zestaw)", re.I)
+LIDL_DATES = re.compile(r"od\s+(?:pon|wt|śr|czw|pt|sob|ndz)\.?,?\s*\d{1,2}\.\d{1,2}.{0,25}?do\s+(?:pon|wt|śr|czw|pt|sob|ndz)\.?,?\s*\d{1,2}\.\d{1,2}(?:\.\d{4})?", re.I)
+
+
+def _dist(a: Block, b: Block) -> float:
+    return ((a.cx - b.cx) ** 2 + (a.cy - b.cy) ** 2) ** 0.5
+
+
+def lidl_offers_from_blocks(blocks: list[Block], radius: float = 260) -> list[dict]:
+    """Zwraca dopasowania {promo, name, regular, dates_text, anchor, desc, evidence}.
+    Opis wybierany jest jako NAJBLIŻSZY blok z „Cena poza promocją:”; odrzucamy opisy
+    zwykłych obniżek („cena przed obniżką”) i niespójne („przy zakupie K” ≠ N+M).
+    Brak pewnego opisu -> pozycja bez nazwy (trafia do weryfikacji)."""
+    out = []
+    for a in blocks:
+        promo = parse_promo(a.text)
+        if not promo:
+            continue
+        cands = []
+        for b in blocks:
+            if b is a or _dist(a, b) > radius:
+                continue
+            m = LIDL_DESC.search(b.text)
+            if not m or re.search(r"cena przed obniżką", b.text, re.I):
+                continue
+            k = re.search(r"przy zakupie\s+(\d+)", b.text, re.I)
+            if k and int(k.group(1)) != promo.paid_qty + promo.free_qty:
+                continue
+            cands.append((_dist(a, b), b, m))
+        dates = None
+        dcands = [(_dist(a, b), b) for b in blocks if LIDL_DATES.search(b.text) and _dist(a, b) <= radius * 1.5]
+        if LIDL_DATES.search(a.text):
+            dates = LIDL_DATES.search(a.text).group(0)
+        elif dcands:
+            dates = LIDL_DATES.search(min(dcands, key=lambda x: x[0])[1].text).group(0)
+        if not cands:
+            out.append({"promo": promo, "name": None, "regular": None, "dates_text": dates, "anchor": a.text,
+                        "desc": None, "evidence": a.text})
+            continue
+        _, d, m = min(cands, key=lambda x: x[0])
+        name = clean_text(d.text[: m.start()])
+        name = re.sub(r"^(supercena|nowość|tylko w lidlu)\s*", "", name, flags=re.I)
+        name = re.sub(r"\*.*$", "", name).strip(" ,.-|")
+        out.append({"promo": promo, "name": name or None, "regular": m.group(1), "unit": m.group(2),
+                    "dates_text": dates, "anchor": a.text, "desc": d.text,
+                    "evidence": f"{a.text} | {d.text}"})
+    return out
+
+
+# --------------------------------------------------------------------------
+# Biedronka: OCR (EasyOCR) stron gazetki -> kafelki „N+N GRATIS”
+# Układ kafelka: żółty znaczek „N+N” + „GRATIS”; nazwa pod znaczkiem (WIELKIMI
+# LITERAMI) albo nagłówek „WSZYSTKIE …” na prawo od znaczka; niżej
+# „Cena za 1 szt. poza promocją: X,XX”, „Limit dzienny N szt. gratis na kartę MB”.
+# --------------------------------------------------------------------------
+
+BADGE_RE = re.compile(r"^\s*(\d{1,2})\s*[+]\s*(\d{1,2}|[\]|lI])\s*\*?\s*$")
+BADGE_INLINE_RE = re.compile(r"(\d{1,2})\s*\+\s*(\d{1,2})\s*\*?\s*grat", re.I)
+PRICE_RE = re.compile(r"(?<![\d,])(\d{1,3}[,.]\d{2})(?![\d])")
+STOP_WORDS = re.compile(r"(cena|limit|oferta|rabat|miesz|dowoln|najta|tańsz|tansz|produkt|gratis|grat|z karta|z kartą|apk|moja|"
+                        r"rabat|każd|kazd|poza|promoc|przed obni|szt\.|^\W*$)", re.I)
+
+
+@dataclass
+class OBox:
+    x0: float
+    y0: float
+    x1: float
+    y1: float
+    text: str
+    conf: float = 1.0
+
+    @property
+    def h(self):
+        return self.y1 - self.y0
+
+
+def _fix_badge(t: str) -> str:
+    t = t.replace("]", "1").replace("|", "1").replace("I", "1").replace("l", "1").replace(" ", "")
+    return t
+
+
+def _is_upper_name(t: str) -> bool:
+    letters = [c for c in t if c.isalpha()]
+    return len(letters) >= 3 and sum(c.isupper() for c in letters) / len(letters) >= 0.7
+
+
+def _aligned_group(cands: list[OBox], max_gap_factor: float = 1.8) -> list[OBox]:
+    """Pierwszy blok linii wyrównanych do lewej, idących jedna pod drugą."""
+    if not cands:
+        return []
+    cands = sorted(cands, key=lambda o: o.y0)
+    grp = [cands[0]]
+    for o in cands[1:]:
+        last = grp[-1]
+        if abs(o.x0 - grp[0].x0) <= 22 and 0 <= o.y0 - last.y0 <= max_gap_factor * max(last.h, 14):
+            grp.append(o)
+        elif o.y0 - last.y0 > max_gap_factor * max(last.h, 14):
+            break
+    return grp
+
+
+def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float, read_badge=None) -> list[dict]:
+    """Kafelki „N+M GRATIS” ze strony Biedronki.
+
+    Kotwicą jest DUŻE słowo „GRATIS” ze znaczka. Liczby N+M odczytujemy z pola nad nim
+    (`read_badge(x0, y0, x1, y1)` — ponowny OCR wycinka z listą znaków 0-9+), a gdy go
+    nie ma — z rozpoznanego tekstu. Zwraca {paid, free, name, regular, limit, cheapest_free, evidence}.
+    """
+    out = []
+    min_h = 0.017 * page_h
+    for g in boxes:
+        if not re.search(r"gr?at[i1l]s", g.text, re.I) or g.h < min_h:
+            continue
+        bw = g.x1 - g.x0
+        bx0, by0, bx1, by1 = g.x0 - 0.1 * bw, g.y0 - 1.6 * g.h, g.x1 + 0.1 * bw, g.y0 + 0.1 * g.h
+        badge_txt = None
+        m = BADGE_INLINE_RE.search(g.text)
+        if m:
+            badge_txt = f"{m.group(1)}+{m.group(2)}"
+        if badge_txt is None and read_badge is not None:
+            badge_txt = read_badge(int(bx0), int(by0), int(bx1), int(by1))
+        if badge_txt is None or not BADGE_RE.match(_fix_badge(badge_txt or "")):
+            above = [o for o in boxes if o is not g and o.y1 <= g.y0 + 0.3 * g.h and o.y0 >= by0 - g.h * 0.3
+                     and o.x0 <= g.x1 and o.x1 >= g.x0]
+            badge_txt = next((clean_text(o.text) for o in above if BADGE_RE.match(_fix_badge(clean_text(o.text)))), None)
+        m = BADGE_RE.match(_fix_badge(badge_txt or ""))
+        if not m or not m.group(2).isdigit():
+            continue
+        paid, free = int(m.group(1)), int(m.group(2))
+        if not (1 <= paid <= 9 and 1 <= free <= 9):
+            continue
+        top = by0
+        # granice kafelka: kolumna znaczka; dół = następny znaczek „GRATIS” poniżej albo +30% strony
+        x_lo, x_hi = g.x0 - 0.04 * page_w, g.x0 + 0.33 * page_w
+        y_end = g.y1 + 0.28 * page_h
+        for o in boxes:
+            if o is not g and re.search(r"gr?at[i1l]s", o.text, re.I) and o.h >= min_h and abs(o.x0 - g.x0) < 0.1 * page_w \
+                    and g.y1 < o.y0 < y_end + 0.2 * page_h:
+                y_end = min(y_end, o.y0 - 2.2 * o.h)
+        cell = [o for o in boxes if x_lo <= o.x0 <= x_hi and top - 0.035 * page_h <= o.y0 <= y_end
+                and (o.x1 - o.x0) < 0.45 * page_w]
+        good = [o for o in cell if o.conf >= 0.3]
+        # nazwa pod znaczkiem
+        below = [o for o in good if o.y0 > g.y1 - 2 and o.x0 <= g.x0 + 0.06 * page_w
+                 and (_is_upper_name(o.text) or re.fullmatch(r"\s*\d+\s?(ML|G|L|KG|SZT\.?)\s*", o.text, re.I))
+                 and not STOP_WORDS.search(o.text) and not re.search(r"rodzaj", o.text, re.I)]
+        name_parts = [clean_text(o.text) for o in _aligned_group(below)]
+        if len(name_parts) == 1 and len(name_parts[0]) <= 5:
+            name_parts = []  # pojedynczy krótki wyraz to zwykle przekłamanie logo
+        # nagłówek na prawo od znaczka („WSZYSTKIE …”)
+        right = [o for o in good if o.x0 > g.x1 - 10 and top - 0.035 * page_h <= o.y0 <= g.y1
+                 and _is_upper_name(o.text) and not STOP_WORDS.search(o.text)]
+        header = [clean_text(o.text) for o in _aligned_group(right)]
+        if header and header[0].upper().startswith("WSZYST"):
+            name = " ".join(header)
+        elif name_parts:
+            name = " ".join(name_parts)
+        else:
+            name = None  # nagłówek bez „WSZYSTKIE” bywa elementem dekoracji — nie zgadujemy
+        if name and len(re.sub(r"[^A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]", "", name)) < 4:
+            name = None
+        cell_text = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: (round(o.y0 / 12), o.x0)))
+        lim_box = next((o for o in cell if re.search(r"limit", o.text, re.I) and o.y0 > g.y1), None)
+        y_lim = lim_box.y0 if lim_box else y_end
+        prices = [o for o in cell if PRICE_RE.search(o.text) and g.y1 < o.y0 < y_lim + 5 and o.x0 <= g.x0 + 0.2 * page_w
+                  and o.h < 0.03 * page_h]
+        regular = PRICE_RE.search(min(prices, key=lambda o: o.y0).text).group(1).replace(".", ",") if prices else None
+        after = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: o.y0) if o.y0 > g.y0)
+        lim = re.search(r"limit\s*dzienny\s*(\d+)\s*(szt|opak)", after, re.I)
+        out.append({
+            "paid": paid, "free": free, "name": name, "regular": regular,
+            "limit": f"{lim.group(1)} {lim.group(2)}. dziennie" if lim else None,
+            "cheapest_free": bool(re.search(r"najta|tańsz|tansz", after, re.I)),
+            "evidence": f"{paid}+{free} GRATIS | " + cell_text[:350],
+        })
+    return out
+
+
+PAGE_DATE_PATTERNS = [
+    (re.compile(r"tylko\s+w?\s*(?:poniedzia\w*|wtor\w*|środ\w*|czwart\w*|piąt\w*|sobot\w*|niedziel\w*)?\s*(\d{1,2})[.,](\d{1,2})(?![.,\-–]\s*\d)", re.I), "single"),
+    (re.compile(r"(\d{1,2})[.,](\d{1,2})\s*[-–]\s*(\d{1,2})[.,](\d{1,2})"), "range"),
+]
+
+
+def page_dates(text: str, year: int):
+    """Daty z nagłówka strony Biedronki: „TYLKO W PONIEDZIAŁEK 30.11”, „30.11-2.12”."""
+    from datetime import date as _d
+    t = clean_text(text)
+    m = PAGE_DATE_PATTERNS[1][0].search(t)
+    if m:
+        d1, m1, d2, m2 = map(int, m.groups())
+        try:
+            y1 = year - 1 if m1 == 12 and m2 == 1 else year
+            return _d(y1, m1, d1), _d(year if not (m1 == 12 and m2 == 1) else year, m2, d2)
+        except ValueError:
+            pass
+    m = PAGE_DATE_PATTERNS[0][0].search(t)
+    if m:
+        try:
+            d = _d(year, int(m.group(2)), int(m.group(1)))
+            return d, d
+        except ValueError:
+            pass
+    return None, None

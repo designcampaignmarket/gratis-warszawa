@@ -202,7 +202,7 @@ def fmt_pln(grosz: int | None) -> str | None:
 def detect_conditions(text: str) -> dict:
     t = _fold(text)
     loyalty = None
-    if re.search(r"z\s+kart[ąa]|kart[ąa]\s+(moja\s+biedronka|kaufland|lidl)|lidl\s*plus|z\s+aplikacj[ąa]|w\s+aplikacji|kaufland\s+card|moja\s+biedronka", t):
+    if re.search(r"z\s+kart[ąa]|kart[ąa]\s+(moja\s+biedronka|kaufland|lidl)|lidl\s*plus|z\s+aplikacj[ąa]|w\s+aplikacji|zeskanuj\s+aplikacj|kaufland\s+card|moja\s+biedronka|kart[ęe]\s*mb|z\s+kart[ąa]\s+lub\s+apk", t):
         loyalty = True
     coupon = None
     if re.search(r"\bkupon\w*", t):
@@ -243,6 +243,7 @@ def iso_to_warsaw_date(value: str | None) -> date | None:
 def parse_pl_range(text: str, year_hint: int) -> tuple[date | None, date | None]:
     """'od 30.11 do 5.12.2026', '30-11-6-12', '30.11 - 06.12.2026'."""
     t = clean_text(text)
+    t = re.sub(r"\b(pon|wt|śr|czw|pt|sob|ndz|niedz)\.?,?\s*", "", t, flags=re.I)
     m = re.search(r"(\d{1,2})[.\-](\d{1,2})(?:[.\-](\d{4}))?\s*(?:r\.)?\s*(?:-+|–|do)\s*(\d{1,2})[.\-](\d{1,2})(?:[.\-](\d{4}))?", t)
     if not m:
         return None, None

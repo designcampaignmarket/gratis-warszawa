@@ -17,14 +17,17 @@ i nie ustawi `publish: true` w config/sources.yaml.
 from __future__ import annotations
 
 import hashlib
+import io
 import json
 import os
 import re
-from datetime import date
+import time
+from datetime import date, timedelta
 
-from .base import Adapter, AdapterResult
-from ..extract import ocr_blocks, pdf_page_blocks, promo_clusters
-from ..normalize import iso_to_warsaw_date, today_warsaw
+from .base import Adapter, AdapterResult, RawOffer
+from ..extract import lidl_offers_from_blocks, ocr_blocks, pdf_page_blocks, promo_clusters
+from ..normalize import (Promo, guess_category, iso_to_warsaw_date, parse_pl_range, to_grosz,
+                         today_warsaw)
 
 LIDL_LIST = "https://www.lidl.pl/c/nasze-gazetki/s10008614"
 LIDL_API = "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier={fid}&region_id=0&region_code=0"
@@ -77,7 +80,7 @@ class LidlAdapter(Adapter):
     store_name = "Lidl"
 
     def fetch(self) -> AdapterResult:
-        res = AdapterResult(store=self.store_name, status="partial")
+        res = AdapterResult(store=self.store_name, status="ok")
         today = today_warsaw()
         html = self.session.get(LIDL_LIST).text
         fids = list(dict.fromkeys(re.findall(r"/gazetki/([a-z0-9-]+)/ar/\d", html)))
@@ -95,52 +98,100 @@ class LidlAdapter(Adapter):
             if vt and vt < today:
                 continue
             pdf_url = data.get("pdfUrl")
-            key = f"{fid}:{data.get('fileSize')}:{data.get('id')}"
+            key = f"v2:{fid}:{data.get('fileSize')}:{data.get('id')}"
             keep.add(key)
             cached = cache.get(key)
             if cached is None:
-                cached = []
+                cached = {"found": [], "no_text": False}
                 if pdf_url and pdf_url.startswith("https://"):
                     pdf = self.session.get(pdf_url).content
                     pages = pdf_page_blocks(pdf)
+                    cached["no_text"] = not any(pages)
                     for i, blocks in enumerate(pages, start=1):
-                        if not blocks:
-                            continue
-                        clusters = promo_clusters(blocks, radius=self.config.get("cluster_radius_pt", 120))
-                        cached += _review_items("Lidl", clusters, viewer, fid, i, vf, vt)
-                    if not any(pages):
-                        res.error_summary = "PDF bez warstwy tekstu — wymagany OCR (nie uruchomiono)."
+                        for f in lidl_offers_from_blocks(blocks, radius=self.config.get("cluster_radius_pt", 260)):
+                            cached["found"].append({"page": i, "paid": f["promo"].paid_qty, "free": f["promo"].free_qty,
+                                                    "name": f["name"], "regular": f["regular"],
+                                                    "dates_text": f["dates_text"], "evidence": f["evidence"][:400]})
                 cache.set(key, cached)
-            res.review += cached
+            if cached.get("no_text"):
+                res.error_summary = "PDF bez warstwy tekstu — wymagany OCR."
+            year = (vt or today).year
+            for f in cached["found"]:
+                promo = Promo(f["paid"], f["free"], f["evidence"][:60])
+                ofrom, oto = parse_pl_range(f["dates_text"] or "", year)
+                ofrom, oto = (ofrom or vf), (oto or vt)
+                if f["name"] and f["regular"] and oto:
+                    res.offers.append(RawOffer(
+                        store="Lidl", product_name_pl=f["name"], promo=promo, valid_from=ofrom, valid_to=oto,
+                        source_url=viewer, evidence_text=f["evidence"], source_type="official_pdf",
+                        confidence=0.8, category=guess_category(f["name"]),
+                        regular_unit_grosz=to_grosz(f["regular"]), leaflet_id=fid, page_number=f["page"],
+                        region="PL (gazetka ogólnopolska)"))
+                else:
+                    res.review.append({"store": "Lidl", "status": "needs_review", "reason": "nie rozpoznano opisu produktu",
+                                       "promo_label": promo.label, "page_number": f["page"], "source_url": viewer,
+                                       "evidence_text": f["evidence"], "valid_from": str(ofrom), "valid_to": str(oto)})
         cache.save(keep)
         return res
 
 
 class BiedronkaAdapter(Adapter):
+    """Biedronka: obrazy stron -> EasyOCR (pol+eng) -> kafelki „N+M GRATIS”.
+    Wyniki per strona są zapisywane w cache, więc każda strona jest czytana tylko raz.
+    Limit czasu (`time_budget_min`) gwarantuje, że przebieg się zakończy i cache zostanie zapisany;
+    nieprzeczytane strony zostaną dokończone w kolejnym przebiegu."""
     store_id = "biedronka"
     store_name = "Biedronka"
+    _reader = None
+
+    def _ocr(self, img_bytes: bytes):
+        import numpy as np
+        from PIL import Image
+        from ..extract import OBox
+        if BiedronkaAdapter._reader is None:
+            import easyocr
+            BiedronkaAdapter._reader = easyocr.Reader(["pl", "en"], gpu=False, verbose=False)
+        reader = BiedronkaAdapter._reader
+        im = Image.open(io.BytesIO(img_bytes)).convert("RGB")
+        res = reader.readtext(np.array(im))
+        boxes = [OBox(float(b[0][0]), float(b[0][1]), float(b[2][0]), float(b[2][1]), t, float(c)) for b, t, c in res]
+
+        def read_badge(x0, y0, x1, y1):
+            c = im.crop((max(0, x0), max(0, y0), min(im.width, x1), min(im.height, y1)))
+            if c.width < 5 or c.height < 5:
+                return None
+            c = c.resize((c.width * 2, c.height * 2))
+            r = reader.readtext(np.array(c), allowlist="0123456789+", detail=0)
+            return "".join(r) or None
+        return boxes, im.width, im.height, read_badge
 
     def fetch(self) -> AdapterResult:
-        res = AdapterResult(store=self.store_name, status="partial")
+        from ..extract import biedronka_offers_from_boxes, page_dates
+        res = AdapterResult(store=self.store_name, status="ok")
         today = today_warsaw()
+        started = time.monotonic()
+        budget = float(self.config.get("time_budget_min", 45)) * 60
         html = self.session.get(BIED_LIST).text
-        presses = list(dict.fromkeys(re.findall(r"(press(?:adult)?,id,[a-z0-9]+,title,[a-z0-9-]+)", html)))
-        max_leaflets = int(self.config.get("max_leaflets", 4))
-        max_pages = int(self.config.get("max_pages", 40))
+        presses = list(dict.fromkeys(re.findall(r"(press,id,[a-z0-9]+,title,[a-z0-9-]+)", html)))
+        max_leaflets = int(self.config.get("max_leaflets", 8))
+        max_pages = int(self.config.get("max_pages", 120))
         cache = _Cache(os.path.join(self.cache_dir, "biedronka.json") if self.cache_dir else None)
         keep = set()
         done = 0
+        pending_pages = 0
         for p in presses:
             if done >= max_leaflets:
                 break
             m = re.search(r"od-(\d{1,2})-(\d{1,2})$", p)
-            if not m:
-                continue  # tylko gazetki z datą w tytule
+            if not m or "home-od" in p:
+                continue  # tylko gazetki spożywcze z datą startu w tytule
             try:
-                vf = date(today.year, int(m.group(2)), int(m.group(1)))
+                start = date(today.year, int(m.group(2)), int(m.group(1)))
             except ValueError:
                 continue
-            if (today - vf).days > 14 or (vf - today).days > 14:
+            if start - today > timedelta(days=60):
+                start = start.replace(year=start.year - 1)
+            if (today - start).days > 13 or (start - today).days > 10:
                 continue
             url = f"https://www.biedronka.pl/pl/{p}"
             page_html = self.session.get(url).text
@@ -150,20 +201,63 @@ class BiedronkaAdapter(Adapter):
             uuid = mm.group(1)
             data = self.session.get(BIED_API.format(uuid=uuid)).json()
             imgs = [x.get("image") for x in (data.get("images_mobile") or []) if x.get("image")]
-            res.leaflets.append({"id": uuid, "url": url, "valid_from": vf.isoformat(), "pages": len(imgs)})
+            res.leaflets.append({"id": uuid, "url": url, "valid_from": start.isoformat(), "pages": len(imgs)})
             done += 1
+            pages_data = []
             for i, img_url in enumerate(imgs[:max_pages], start=1):
                 if not img_url.startswith("https://"):
                     continue
-                key = hashlib.sha1(img_url.encode()).hexdigest()
+                key = "v3:" + hashlib.sha1(img_url.encode()).hexdigest()
                 keep.add(key)
                 cached = cache.get(key)
                 if cached is None:
-                    img = self.session.get(img_url).content
-                    blocks = ocr_blocks(img)
-                    clusters = promo_clusters(blocks, radius=self.config.get("cluster_radius_px", 260))
-                    cached = _review_items("Biedronka", clusters, url, uuid, i, vf, None)
+                    if time.monotonic() - started > budget:
+                        pending_pages += 1
+                        continue
+                    try:
+                        boxes, w, h, rb = self._ocr(self.session.get(img_url).content)
+                    except Exception as e:  # pojedyncza strona nie psuje całej gazetki
+                        res.error_summary = f"OCR strony {i}: {type(e).__name__}"
+                        continue
+                    text = " ".join(b.text for b in sorted(boxes, key=lambda o: (o.y0, o.x0)))
+                    pf, pt = page_dates(text, start.year)
+                    cached = {"dates": [pf.isoformat() if pf else None, pt.isoformat() if pt else None],
+                              "tiles": biedronka_offers_from_boxes(boxes, w, h, read_badge=rb)}
                     cache.set(key, cached)
-                res.review += cached
+                pages_data.append((i, cached))
+            # termin gazetki: najczęstszy zakres wielodniowy znaleziony na stronach
+            ranges = [tuple(c["dates"]) for _, c in pages_data if c["dates"][0] and c["dates"][1] and c["dates"][0] != c["dates"][1]]
+            leaflet_range = max(set(ranges), key=ranges.count) if ranges else (None, None)
+            for i, c in pages_data:
+                vf, vt = c["dates"]
+                if not vt:
+                    vf, vt = leaflet_range
+                for t in c["tiles"]:
+                    promo = Promo(t["paid"], t["free"], t["evidence"][:60])
+                    page_url = f"{url}#page={i}"
+                    if not t["name"] or not vt:
+                        res.review.append({"store": "Biedronka", "status": "needs_review",
+                                           "reason": "brak nazwy" if not t["name"] else "brak terminu",
+                                           "promo_label": promo.label, "page_number": i, "source_url": page_url,
+                                           "evidence_text": t["evidence"], "valid_from": vf, "valid_to": vt})
+                        continue
+                    extra = []
+                    if t["cheapest_free"]:
+                        extra.append("najtańszy produkt gratis")
+                    if t["limit"]:
+                        extra.append(f"Limit: {t['limit']}")
+                    name = t["name"].strip(" ,.;")
+                    res.offers.append(RawOffer(
+                        store="Biedronka", product_name_pl=name,
+                        promo=promo, valid_from=date.fromisoformat(vf) if vf else start,
+                        valid_to=date.fromisoformat(vt), source_url=page_url, evidence_text=t["evidence"],
+                        source_type="official_ocr", confidence=0.65, category=guess_category(name),
+                        regular_unit_grosz=to_grosz(t["regular"]) if t["regular"] and not t["cheapest_free"] else None,
+                        leaflet_id=uuid, page_number=i, region="PL (gazetka ogólnopolska)",
+                        extra_conditions="; ".join(extra),
+                        loyalty_required=True if re.search(r"kart[ęe]\s*mb|apk", t["evidence"], re.I) else None))
+        if pending_pages:
+            res.status = "partial"
+            res.error_summary = f"Odczytano część stron; pozostało {pending_pages} — zostaną odczytane w kolejnym przebiegu."
         cache.save(keep)
         return res

@@ -119,7 +119,7 @@ def build_document(store_runs: list[tuple[dict, AdapterResult | None, str | None
                         "offer_count": len(store_offers),
                         "review_count": sum(1 for r in review if r.get("store") == name),
                         "source_url": cfg.get("url"),
-                        "note": None if publish else "Odczyt automatyczny — wyniki czekają na weryfikację"})
+                        "note": cfg.get("note") if publish else "Odczyt automatyczny — wyniki czekają na weryfikację"})
 
     if attempted and not succeeded and previous is not None:
         return None, review  # pełna awaria: nie nadpisujemy działającego pliku

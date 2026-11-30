@@ -164,6 +164,7 @@
     if (o.coupon_required) addTag("Wymaga kuponu");
     if (o.purchase_limit) addTag(`Limit ${o.purchase_limit}`);
     if (o.conditions_pl && /łączyć/.test(o.conditions_pl)) addTag("Można łączyć rodzaje", true);
+    if (o.verification_status === "auto_extracted") addTag("Odczyt automatyczny — sprawdź w gazetce");
     if (o.verification_status === "stale") { addTag("Nieodświeżone"); node.classList.add("card--stale"); }
     if (!tags.children.length) tags.remove();
 

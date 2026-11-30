@@ -210,3 +210,73 @@ def test_ocr_cluster_combines_only_nearby_blocks():
     first = next(c for c in cl if c["promo"].label == "2+2 GRATIS")
     assert "Jogurt" in first["context"] and "Kawa" not in first["context"]
     assert first["prices"] == ["3,49"]
+
+
+# ---------------- Lidl: bloki tekstu z PDF (układ jak w gazetce z 30.11.2026) ----------------
+
+from src.extract import lidl_offers_from_blocks
+
+
+def test_parse_range_with_weekdays():
+    assert parse_pl_range("Od czw., 26.11 do śr., 9.12", 2026) == (date(2026, 11, 26), date(2026, 12, 9))
+    assert parse_pl_range("Od pon., 30.11 do ndz., 6.12", 2026) == (date(2026, 11, 30), date(2026, 12, 6))
+
+
+def test_lidl_blocks_nearest_description_and_rejections():
+    bl = [Block(0, 0, 200, 20, "Od czw., 19.11 do śr., 2.12"),
+          Block(0, 30, 200, 50, "Cena poza promocją 5 + 3 gratis"),
+          Block(0, 60, 200, 120, "Żywiec Jasne Pełne 500 ml Cena poza promocją: 4,39/pusz., 1 L = 8,78 + kaucja 0,50 zł"),
+          Block(300, 0, 500, 20, "Od pon., 30.11 do ndz., 6.12"),
+          Block(300, 30, 500, 50, "To wychodzi za opakowanie 1 + 1 gratis"),
+          Block(300, 60, 500, 120, "Polska cebula żółta 1 kg Cena poza promocją: 4,99/opak. Cena za 1 opak. przy zakupie 2 opak.: 2,49/opak."),
+          Block(0, 600, 200, 660, "Kurczak filety z piersi 1 kg * cena przed obniżką/ cena poza promocją: 1 kg = 36,99"),
+          Block(0, 670, 200, 690, "Aktywuj kupon i zeskanuj aplikację 1 + 1 gratis")]
+    got = {(o["promo"].label, o["name"], o["regular"], o["dates_text"]) for o in lidl_offers_from_blocks(bl, radius=260)}
+    assert ("5+3 GRATIS", "Żywiec Jasne Pełne 500 ml", "4,39", "Od czw., 19.11 do śr., 2.12") in got
+    assert ("1+1 GRATIS", "Polska cebula żółta 1 kg", "4,99", "Od pon., 30.11 do ndz., 6.12") in got
+    # opis zwykłej obniżki (kurczak -20%) NIE jest przypisany do kuponu 1+1
+    assert ("1+1 GRATIS", None, None, None) in got
+
+
+def test_lidl_inconsistent_quantity_rejected():
+    bl = [Block(0, 0, 200, 20, "To wychodzi za sztukę 1 + 1 gratis"),
+          Block(0, 30, 200, 80, "Gwiazda betlejemska Cena poza promocją: 5,99/szt. Cena za 1 szt. przy zakupie 4 szt.: 4,49/szt.")]
+    assert lidl_offers_from_blocks(bl)[0]["name"] is None
+
+
+def test_coupon_app_detected():
+    c = detect_conditions("Aktywuj kupon i zeskanuj aplikację 1 + 1 gratis")
+    assert c["coupon_required"] is True and c["loyalty_required"] is True
+
+
+# ---------------- Biedronka: kafelki z OCR prawdziwej gazetki ----------------
+
+from src.extract import OBox, biedronka_offers_from_boxes, page_dates
+
+
+def _bied_page(name):
+    d = json.load(open(os.path.join(FX, "biedronka_ocr_2026-11-30.json"), encoding="utf-8"))["pages"][name]
+    return [OBox(b[0][0], b[0][1], b[0][2], b[0][3], b[1], b[2]) for b in d["boxes"]], d["w"], d["h"]
+
+
+def test_biedronka_tiles_beer_page():
+    boxes, w, h = _bied_page("4c6e08c1-image.png")
+    tiles = {(t["paid"], t["free"]): t for t in biedronka_offers_from_boxes(boxes, w, h)}
+    assert tiles[(4, 4)]["name"].startswith("PIWO") and tiles[(4, 4)]["regular"] == "4,59"
+    assert tiles[(4, 4)]["limit"] == "8 szt. dziennie"
+    assert tiles[(5, 5)]["name"] == "WSZYSTKIE PIWA DESPERADOS" and tiles[(5, 5)]["cheapest_free"]
+    text = " ".join(b.text for b in sorted(boxes, key=lambda o: (o.y0, o.x0)))
+    assert page_dates(text, 2026) == (date(2026, 11, 30), date(2026, 11, 30))   # „TYLKO W PONIEDZIAŁEK 30.11”
+
+
+def test_biedronka_tiles_corega():
+    boxes, w, h = _bied_page("d6cebd0e-image.png")
+    tiles = biedronka_offers_from_boxes(boxes, w, h)
+    corega = next(t for t in tiles if t["name"] and "COREGA" in t["name"])
+    assert (corega["paid"], corega["free"], corega["regular"]) == (1, 1, "28,99")
+    assert all(not (t["paid"] == 10) for t in tiles)
+
+
+def test_page_dates_range():
+    assert page_dates("PONIEDZIAŁEK – ŚRODA 30.11-2.12", 2026) == (date(2026, 11, 30), date(2026, 12, 2))
+    assert page_dates("brak dat", 2026) == (None, None)

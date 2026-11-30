@@ -18,9 +18,11 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     permissions:
       contents: write         # zapis tylko site/data/*.json (zachowanie ostatniej udanej wersji)
+    env:
+      OMP_NUM_THREADS: "4"
     steps:
       - uses: actions/checkout@v5
 
@@ -34,8 +36,16 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-pol tesseract-ocr-eng
 
-      - name: Zależności Python
-        run: pip install -r requirements.txt
+      - name: Zależności Python (torch w wersji CPU dla OCR)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Cache modeli OCR
+        uses: actions/cache@v4
+        with:
+          path: ~/.EasyOCR
+          key: easyocr-models-pl-en-v1
 
       - name: Cache przetworzonych gazetek
         uses: actions/cache@v4
