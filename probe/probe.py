@@ -1,29 +1,22 @@
-import json, os, re, asyncio
-from playwright.async_api import async_playwright
-os.makedirs('out13',exist_ok=True); rep={}
-async def visit(ctx, url, key):
-    pg=await ctx.new_page(); reqs=[]
-    pg.on('response', lambda r: reqs.append([r.status, r.request.resource_type, r.url.split('?')[0][:160], r.headers.get('content-type','')[:40]]))
+import json, os, re, requests
+S=requests.Session(); S.headers.update({'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) GratisWarszawa-probe','Accept-Language':'pl-PL'})
+os.makedirs('out14',exist_ok=True); rep={}
+base='https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/'
+for u in ['https://gazetka.rossmann.pl/','https://www.rossmann.pl/gazetka/nowa-gazetka','https://www.rossmann.pl/gazetka', base]:
     try:
-        await pg.goto(url, wait_until='networkidle', timeout=90000); await pg.wait_for_timeout(4000)
-        for sel in ['button:has-text("Odrzuć")','button:has-text("Odrzucam")','#onetrust-reject-all-handler','button:has-text("Tylko niezbędne")']:
-            try: await pg.locator(sel).first.click(timeout=2000); break
-            except Exception: pass
-        await pg.mouse.wheel(0, 4000); await pg.wait_for_timeout(2500)
-        t=await pg.inner_text('body')
-        rep.setdefault('cards',{})[key]=(await pg.eval_on_selector_all('[class*=tile], [class*=Tile], [class*=product], article','els=>els.slice(0,6).map(e=>e.outerHTML.replace(/\\s+/g," ").slice(0,1500))'))
-        rep[key]={'url':pg.url,'title':await pg.title(),'len':len(t),
-          'gratis':[m.group(0) for m in re.finditer(r'.{0,90}(gratis|\d\s?\+\s?\d|za 1 z)',t.replace('\n',' | '),re.I)][:30],
-          'links':sorted(set(h for h in await pg.eval_on_selector_all('a','els=>els.map(e=>e.getAttribute("href"))') if h and re.search(r'promoc|gazet|oferta|produkt',h)))[:60],
-          'reqs':[r for r in reqs if r[1] in ('xhr','fetch','document')][:80], 'text':t[:1500]}
-        await pg.screenshot(path=f'out13/{key}.png')
-    except Exception as e: rep[key]={'err':str(e)}
-    await pg.close()
-async def main():
-    async with async_playwright() as p:
-        b=await p.chromium.launch(); ctx=await b.new_context(locale='pl-PL', viewport={'width':1280,'height':1800})
-        await visit(ctx,'https://www.rossmann.pl/produkty?Statuses=haveMore&PageSize=96','havemore')
-        await visit(ctx,'https://www.rossmann.pl/gazetka/nowa-gazetka','nowa')
-        await b.close()
-asyncio.run(main())
-json.dump(rep,open('out13/report.json','w'),ensure_ascii=False,indent=1)
+        r=S.get(u,timeout=30); h=r.text
+        rep[u]={'status':r.status_code,'final':r.url,'len':len(h),'slugs':sorted(set(re.findall(r'gazetka\.rossmann\.pl/([a-z0-9\-]+)/',h)))[:30],
+                'cf':'challenge' in h.lower(), 'title':(re.search(r'<title>([^<]*)',h) or [None,None])[1]}
+    except Exception as e: rep[u]={'err':str(e)}
+sp=S.get(base+'spreads.json',timeout=30).json()
+rep['spreads_type']=type(sp).__name__
+rep['spreads_sample']=json.dumps(sp)[:1500]
+hs={}
+for pg in ['1','2-3','4-5','6-7','8-9','10-11','12-13']:
+    r=S.get(base+f'page/{pg}/hotspots_data.json',timeout=30)
+    try: hs[pg]=r.json()
+    except Exception: hs[pg]={'status':r.status_code,'text':r.text[:200]}
+rep['hotspots_sample']=json.dumps(hs.get('2-3'),ensure_ascii=False)[:3000]
+alltxt=json.dumps(hs,ensure_ascii=False)
+rep['gratis']=[m.group(0) for m in re.finditer(r'.{0,150}(gratis|\d\s?\+\s?\d|za 1 z).{0,150}',alltxt,re.I)][:25]
+json.dump(rep,open('out14/report.json','w'),ensure_ascii=False,indent=1)
