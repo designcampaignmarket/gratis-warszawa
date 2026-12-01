@@ -16,7 +16,7 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 
 from .base import Adapter, AdapterResult, RawOffer
-from ..normalize import (clean_text, guess_category, parse_pl_range, parse_promo, parse_second_for, to_grosz,
+from ..normalize import (clean_text, guess_category, parse_discount, parse_pl_range, parse_promo, parse_second_for, to_grosz,
                          today_warsaw)
 
 URLS = ["https://www.aldi.pl/oferty.html"]
@@ -59,9 +59,17 @@ def parse_offers_html(html: str, page_url: str, today: date | None = None) -> tu
         unit = _txt(tile, ".tag__marker--salesunit")
         add = _txt(tile, ".tag__marker--additional-info")
         evidence = " | ".join(x for x in [brand, name, promo_txt, price, unit, add] if x)
+        cross = _txt(tile, ".tag__cross-price")
         promo = parse_promo(promo_txt) or parse_promo(add) or parse_second_for(promo_txt) or parse_second_for(add)
+        disc_price = None
         if not promo:
-            continue
+            # rabat ≥ 50% na 1 szt.: cena bieżąca vs przekreślona / „CENA REGULARNA”
+            m_old = re.search(r"CENA\s+REGULARNA\s*:?\s*([\d\s]+,\d{2})", add, re.I)
+            old_g = to_grosz(cross) or (to_grosz(m_old.group(1)) if m_old else None)
+            disc_price = to_grosz(price)
+            promo = parse_discount(" ".join([promo_txt, add]), disc_price, old_g)
+            if not promo:
+                continue
         # rok: bieżący; jeśli sekcja dotyczy stycznia, a jest grudzień — następny
         year = today.year
         vf, vt = section_dates(sec_id, year)
@@ -73,7 +81,9 @@ def parse_offers_html(html: str, page_url: str, today: date | None = None) -> tu
             url = page_url
         reg = None
         m = re.search(r"CENA\s+REGULARNA\s*:?\s*([\d\s]+,\d{2})\s*zł/szt", add, re.I)
-        if m:
+        if promo.discount_pct is not None:
+            reg = to_grosz(cross) or (to_grosz(m.group(1)) if m else None)
+        elif m:
             reg = to_grosz(m.group(1))
         elif price:
             reg = to_grosz(price)  # na kafelkach N+M GRATIS cena to cena 1 szt.
@@ -96,6 +106,7 @@ def parse_offers_html(html: str, page_url: str, today: date | None = None) -> tu
             source_type="official_structured",
             confidence=0.95 if reg else 0.8,
             regular_unit_grosz=reg,
+            bundle_grosz=disc_price if promo.discount_pct is not None else None,
             leaflet_id=f"aldi-{sec_id[:40]}" if sec_id else "aldi-oferty",
             image_url=img,
             region="PL (oferta ogólnopolska)",

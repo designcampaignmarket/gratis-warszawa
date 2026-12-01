@@ -15,7 +15,7 @@ import re
 from datetime import date
 
 from .base import Adapter, AdapterResult, RawOffer
-from ..normalize import (clean_text, guess_category, norm_name, parse_promo, parse_second_for,
+from ..normalize import (clean_text, guess_category, norm_name, parse_discount, parse_promo, parse_second_for,
                          to_grosz, today_warsaw)
 
 ROOT = "https://gazetka.rossmann.pl/"
@@ -97,11 +97,22 @@ class RossmannAdapter(Adapter):
                 pages = s.get("pages", [])
                 label = "-".join(str(p.get("number")) for p in pages)
                 text = " ".join(clean_text(p.get("text") or "") for p in pages)
-                if not PROMO_SCAN.search(text):
-                    continue  # brak haseł N+N / „drugi za 1 zł” — nie pobieramy produktów
                 hs = self.session.get(f"{base}page/{label}/hotspots_data.json").json()
                 products = [pr for h in hs if h.get("type") == "product" for pr in (h.get("products") or [])]
-                matches, ambiguous = match_promos_to_products(text, products)
+                matches, ambiguous = match_promos_to_products(text, products) if PROMO_SCAN.search(text) else ([], [])
+                matched_ids = {id(pr) for _, pr, _ in matches}
+                low = text.lower()
+                for pr in products:  # rabat ≥ 50% na pojedynczy produkt (cena vs cena promocyjna z danych gazetki)
+                    if id(pr) in matched_ids:
+                        continue
+                    first = clean_text(pr.get("title") or "").split(",")[0].lower()[:25]
+                    pos = low.find(first) if first else -1
+                    ctx = low[max(0, pos - 160): pos + 220] if pos >= 0 else ""
+                    d = parse_discount(ctx, to_grosz(pr.get("discountedPrice")), to_grosz(pr.get("price")))
+                    if d:
+                        matches.append((d, pr, f"{pr.get('price')} -> {pr.get('discountedPrice')} zł"))
+                        if "z apk" in ctx:
+                            pr["_app"] = True
                 for amb in ambiguous:
                     res.review.append({"store": "Rossmann", "status": "needs_review", "reason": "niejednoznaczne przypisanie",
                                        "source_url": f"{base}page/{pages[0].get('number')}", "evidence_text": amb[:300]})
@@ -113,7 +124,9 @@ class RossmannAdapter(Adapter):
                         valid_from=vf, valid_to=vt, source_url=url if url.startswith("https://") else base,
                         evidence_text=f"{phrase} | {pr.get('title')}", source_type="official_structured",
                         confidence=0.75, category=guess_category(pr.get("title")),
-                        regular_unit_grosz=to_grosz(pr.get("price")), leaflet_id=base.rstrip("/").rsplit("/", 1)[-1],
+                        regular_unit_grosz=to_grosz(pr.get("price")),
+                        bundle_grosz=to_grosz(pr.get("discountedPrice")) if promo.discount_pct is not None else None,
+                        loyalty_required=True if pr.get("_app") else None, leaflet_id=base.rstrip("/").rsplit("/", 1)[-1],
                         page_number=int(pages[0].get("number")) if str(pages[0].get("number", "")).isdigit() else None,
                         image_url=img if isinstance(img, str) and img.startswith("https://") else None,
                         region="PL (gazetka ogólnopolska)", extra_conditions=text if "apk" in phrase.lower() else ""))

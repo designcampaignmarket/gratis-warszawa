@@ -140,7 +140,7 @@ class LidlAdapter(Adapter):
             if vt and vt < today:
                 continue
             pdf_url = data.get("pdfUrl")
-            key = f"v5:{fid}:{data.get('fileSize')}:{data.get('id')}"
+            key = f"v6:{fid}:{data.get('fileSize')}:{data.get('id')}"
             keep.add(key)
             cached = cache.get(key)
             if cached is None:
@@ -160,6 +160,7 @@ class LidlAdapter(Adapter):
                                     img = None
                             cached["found"].append({"page": i, "paid": f["promo"].paid_qty, "free": f["promo"].free_qty,
                                                     "second": f["promo"].second_price_grosz,
+                                                    "pct": f["promo"].discount_pct,
                                                     "name": f["name"], "regular": f["regular"], "img": img,
                                                     "dates_text": f["dates_text"], "evidence": f["evidence"][:400]})
                 cache.set(key, cached)
@@ -167,7 +168,8 @@ class LidlAdapter(Adapter):
                 res.error_summary = "PDF bez warstwy tekstu — wymagany OCR."
             year = (vt or today).year
             for f in cached["found"]:
-                promo = Promo(f["paid"], f["free"], f["evidence"][:60], second_price_grosz=f.get("second"))
+                promo = Promo(f["paid"], f["free"], f["evidence"][:60], second_price_grosz=f.get("second"),
+                              discount_pct=f.get("pct"))
                 ofrom, oto = parse_pl_range(f["dates_text"] or "", year)
                 ofrom, oto = (ofrom or vf), (oto or vt)
                 if f["name"] and f["regular"] and oto:
@@ -366,7 +368,8 @@ class BiedronkaAdapter(Adapter):
                 if not vt:
                     vf, vt = leaflet_range
                 for t in c["tiles"]:
-                    promo = Promo(t["paid"], t["free"], t["evidence"][:60], second_price_grosz=t.get("second_price"))
+                    promo = Promo(t["paid"], t["free"], t["evidence"][:60], second_price_grosz=t.get("second_price"),
+                                  discount_pct=t.get("discount_pct"))
                     page_url = f"{url}#page={i}"
                     if not t["name"] or not vt:
                         res.review.append({"store": "Biedronka", "status": "needs_review",

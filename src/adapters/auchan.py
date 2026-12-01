@@ -152,7 +152,8 @@ class AuchanAdapter(Adapter):
                             img_rel = save_crop("auchan", ckey, im.crop(tuple(t["bbox"])))
                         except Exception:
                             img_rel = None
-                    promo = Promo(t["paid"], t["free"], t["evidence"][:60], second_price_grosz=t.get("second_price"))
+                    promo = Promo(t["paid"], t["free"], t["evidence"][:60], second_price_grosz=t.get("second_price"),
+                                  discount_pct=t.get("discount_pct"))
                     res.offers.append(RawOffer(
                         store="Auchan", product_name_pl=t["name"], promo=promo, valid_from=ofrom, valid_to=oto,
                         source_url=lf["url"], evidence_text=t["evidence"], source_type="official_ocr",

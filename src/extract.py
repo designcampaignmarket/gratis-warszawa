@@ -118,13 +118,57 @@ def _dist(a: Block, b: Block) -> float:
     return ((a.cx - b.cx) ** 2 + (a.cy - b.cy) ** 2) ** 0.5
 
 
+LIDL_OLD = re.compile(r"(cena przed obniżką|najniższa cena z 30 dni)[^:]{0,60}:\s*(?:1\s*(?:kg|l|szt\.?|opak\.?)\s*=\s*)?(\d{1,4},\d{2})", re.I)
+LIDL_PCT = re.compile(r"^\s*[-–]\s?(\d{2})\s?%\s*$")
+
+
+def lidl_discounts_from_blocks(blocks: list[Block], radius: float = 260) -> list[dict]:
+    """Rabat ≥ 50% na produkt: znaczek „-50%” + najbliższy opis z „cena przed obniżką: X”."""
+    from .normalize import MULTI_EXCLUDE, Promo, DISCOUNT_MIN_PCT
+    out = []
+    for a in blocks:
+        m = LIDL_PCT.match(a.text)
+        if not m or int(m.group(1)) < DISCOUNT_MIN_PCT:
+            continue
+        pct = int(m.group(1))
+        cands = []
+        for b in blocks:
+            if b is a or _dist(a, b) > radius:
+                continue
+            mo = LIDL_OLD.search(b.text)
+            if not mo:
+                continue
+            cands.append((_dist(a, b), b, mo))
+        dates = None
+        dc = [(_dist(a, b), b) for b in blocks if LIDL_DATES.search(b.text) and _dist(a, b) <= radius * 1.5]
+        if dc:
+            dates = LIDL_DATES.search(min(dc, key=lambda x: x[0])[1].text).group(0)
+        if not cands:
+            continue
+        dist, d, mo = min(cands, key=lambda x: x[0])
+        if MULTI_EXCLUDE.search(d.text):
+            continue  # najbliższy opis dotyczy zakupu wielu sztuk / drugiego produktu
+        name = clean_text(d.text[: min([i for i in (d.text.find("*"), mo.start()) if i >= 0])])
+        name = re.sub(r"^(supercena|nowość|tylko w lidlu)\s*", "", name, flags=re.I).strip(" ,.-|")
+        prev = next((o for o in out if o["desc"] is d.text), None)
+        if prev is not None:
+            if prev["_dist"] <= dist:
+                continue
+            out.remove(prev)
+        out.append({"_dist": dist, "promo": Promo(1, 0, a.text, discount_pct=pct), "name": name or None, "regular": mo.group(2),
+                    "unit": None, "dates_text": dates, "anchor": a.text, "desc": d.text,
+                    "evidence": f"{a.text} | {d.text}",
+                    "bbox": [min(a.x0, d.x0), min(a.y0, d.y0), max(a.x1, d.x1), max(a.y1, d.y1)]})
+    return out
+
+
 def lidl_offers_from_blocks(blocks: list[Block], radius: float = 260) -> list[dict]:
     """Zwraca dopasowania {promo, name, regular, dates_text, anchor, desc, evidence}.
     Opis wybierany jest jako NAJBLIŻSZY blok z „Cena poza promocją:”; odrzucamy opisy
     zwykłych obniżek („cena przed obniżką”) i niespójne („przy zakupie K” ≠ N+M).
     Brak pewnego opisu -> pozycja bez nazwy (trafia do weryfikacji)."""
     from .normalize import parse_second_for
-    out = []
+    out = lidl_discounts_from_blocks(blocks, radius)
     for a in blocks:
         promo = parse_promo(a.text) or parse_second_for(a.text)
         if not promo:
@@ -358,6 +402,22 @@ def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float,
             "limit": d["limit"], "cheapest_free": False,
             "evidence": "DRUGI ZA 1 ZŁ | " + d["cell_text"][:350], "bbox": d["bbox"],
         })
+    # rabat ≥ 50% na produkt: duży znaczek „-50%” / „60% TANIEJ”; NIE „drugi 50% taniej”
+    from .normalize import DISCOUNT_MIN_PCT, MULTI_EXCLUDE
+    for g in boxes:
+        m = re.match(r"^\s*[-–]?\s?(\d{2})\s?%(\s*taniej)?\s*$", clean_text(g.text), re.I)
+        if not m or g.h < min_h or int(m.group(1)) < DISCOUNT_MIN_PCT or int(m.group(1)) > 95:
+            continue
+        d = _bied_tile(boxes, g, g.y0, page_w, page_h, min_h)
+        near_top = " ".join(clean_text(o.text) for o in boxes
+                            if abs(o.x0 - g.x0) < 0.12 * page_w and g.y0 - 0.06 * page_h <= o.y0 <= g.y1 + 0.04 * page_h)
+        if MULTI_EXCLUDE.search(near_top) or MULTI_EXCLUDE.search(d["after"][:200]) or re.search(r"\bdo\b", near_top, re.I):
+            continue
+        out.append({
+            "paid": 1, "free": 0, "discount_pct": int(m.group(1)), "name": d["name"], "regular": None,
+            "limit": d["limit"], "cheapest_free": False,
+            "evidence": f"-{m.group(1)}% | " + d["cell_text"][:350], "bbox": d["bbox"],
+        })
     return out
 
 
@@ -427,16 +487,24 @@ def auchan_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float) ->
                 grp.append(o)
         name_parts = [n.text]
         for o in grp[1:]:
-            if _name_like(o.text) and not AU_DESC_HINT.search(o.text) and len(name_parts) < 3:
+            letters = sum(c.isalpha() for c in o.text)
+            if (letters >= 3 and not re.match(r"\s*\d", o.text) and not AU_DESC_HINT.search(o.text)
+                    and not AU_NAME_BAD.search(o.text) and len(name_parts) < 3):
                 name_parts.append(o.text)
             else:
                 break
         def rows(lines):
             out_rows = []
             for ln in lines:
-                row = [o for o in good if abs((o.y0 + o.y1) / 2 - (ln.y0 + ln.y1) / 2) <= 0.6 * max(ln.h, 12)
-                       and ln.x0 - 5 <= o.x0 <= ln.x0 + 0.35 * page_w]
-                out_rows.append(" ".join(clean_text(o.text) for o in sorted(row, key=lambda o: o.x0)))
+                cand = sorted([o for o in good if abs((o.y0 + o.y1) / 2 - (ln.y0 + ln.y1) / 2) <= 0.6 * max(ln.h, 12)
+                               and ln.x0 - 5 <= o.x0 <= ln.x0 + 0.35 * page_w], key=lambda o: o.x0)
+                row, right = [], ln.x0 - 5
+                for o in cand:  # tylko przylegające fragmenty (bez tekstu z sąsiedniej kolumny)
+                    if row and o.x0 - right > 0.03 * page_w:
+                        break
+                    row.append(o)
+                    right = max(right, o.x1)
+                out_rows.append(" ".join(clean_text(o.text) for o in row))
             return out_rows
         desc_rows = rows(grp)
         desc_text = " | ".join(desc_rows)
@@ -465,7 +533,24 @@ def auchan_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float) ->
             bigs = [o for o in good if re.fullmatch(r"\d{3,4}", clean_text(o.text)) and o.h >= 0.022 * page_h
                     and n.y0 - 0.16 * page_h <= o.y0 <= n.y0 + 0.03 * page_h and n.x0 - 0.2 * page_w <= o.x0 <= n.x0 + 0.3 * page_w]
             if not (k and regular_val and bigs):
+                from .normalize import DISCOUNT_MIN_PCT, MULTI_EXCLUDE, Promo
+                pcts = [o for o in good if re.fullmatch(r"\s*[-–]?\s?(\d{2})\s?%(\s*taniej)?\s*", clean_text(o.text), re.I)
+                        and n.y0 - 0.18 * page_h <= o.y0 <= n.y0 + 0.02 * page_h
+                        and n.x0 - 0.2 * page_w <= o.x0 <= n.x0 + 0.3 * page_w]
+                if not pcts or k or MULTI_EXCLUDE.search(full):
+                    continue
+                pb = min(pcts, key=lambda o: abs(n.y0 - o.y0) + abs(n.x0 - o.x0))
+                pct = int(re.search(r"(\d{2})", pb.text).group(1))
+                if pct < DISCOUNT_MIN_PCT or pct > 95:
+                    continue
+                promo = Promo(1, 0, pb.text, discount_pct=pct)
+                regular_val = None
+                method = "pct"
+            if promo is not None and promo.discount_pct is not None:
+                pass
+            elif not (k and regular_val and bigs):
                 continue
+        if not promo:
             K = int(k.group(1))
             big = min(bigs, key=lambda o: abs(n.y0 - o.y0) + abs(n.x0 - o.x0))
             promo_unit = int(clean_text(big.text))  # grosze
@@ -493,6 +578,7 @@ def auchan_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float) ->
         x1 = min(page_w, n.x0 + 0.42 * page_w)
         y1 = min(page_h, grp[-1].y1 + 0.01 * page_h)
         out.append({"paid": promo.paid_qty, "free": promo.free_qty, "second_price": promo.second_price_grosz,
+                    "discount_pct": promo.discount_pct,
                     "name": " ".join(clean_text(p) for p in name_parts),
                     "regular": regular_val if not cheapest else None, "cheapest_free": cheapest, "method": method,
                     "evidence": f"{promo.label} | {above_text} | {desc_text}"[:400],

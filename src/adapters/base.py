@@ -94,6 +94,7 @@ def to_record(raw: RawOffer, now_iso: str, allow_images: bool = False) -> dict:
         "region": raw.region,
         "promo_label": raw.promo.label,
         "promo_kind": raw.promo.kind,
+        "discount_pct": raw.promo.discount_pct,
         "promo_type": raw.promo.type_code,
         "is_equal_promo": raw.promo.is_equal,
         "paid_qty": raw.promo.paid_qty,

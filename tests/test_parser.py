@@ -364,3 +364,43 @@ def test_rossmann_dates_and_matching():
     assert len(m) == 1 and m[0][0].label == "2+2 GRATIS" and m[0][1]["title"].startswith("WINSTON")
     m2, _ = match_promos_to_products("MEGA! Cena regularna 1,59 Winston, karma", prods)
     assert m2 == []
+
+
+# ---------------- rabat ≥ 50% na produkt ----------------
+
+from src.normalize import parse_discount
+
+
+@pytest.mark.parametrize("args,label", [
+    (("-50%",), "-50%"), (("-60% taniej",), "-60%"), (("55% taniej",), "-55%"), (("", 899, 1798), "-50%"),
+    (("46% TANIEJ",), None), (("-50% na drugi produkt",), None), (("DRUGI 50% TANIEJ",), None),
+    (("do -70%",), None), (("-25% PRZY ZAKUPIE 2 SZT.",), None), (("2+2 gratis -50%",), None),
+    (("", 1000, 1500), None),
+])
+def test_discount_detection(args, label):
+    p = parse_discount(*args)
+    assert (p.label if p else None) == label
+
+
+def test_discount_pricing():
+    p = parse_discount("-50%")
+    pr = compute_pricing(p, regular_unit_grosz=1099)
+    assert (pr.bundle_price_grosz, pr.savings_grosz) == (550, 549)
+    pr = compute_pricing(p, regular_unit_grosz=1798, bundle_grosz=899)
+    assert (pr.bundle_price_grosz, pr.effective_unit_price_grosz, pr.savings_grosz) == (899, 899, 899)
+
+
+def test_lidl_discount_blocks_skip_multibuy_neighbour():
+    bl = [Block(0, 0, 80, 30, "-60%"),
+          Block(0, 40, 220, 100, "Kurczak filety z piersi 1 kg * cena przed obniżką/ cena poza promocją: 1 kg = 36,99"),
+          Block(300, 0, 380, 30, "-50%"),
+          Block(300, 40, 520, 100, "Lody waniliowe 1 l Cena za 1 szt. przy zakupie 2 szt. * cena przed obniżką: 9,99")]
+    got = [(o["promo"].label, o["name"], o["regular"]) for o in lidl_offers_from_blocks(bl)]
+    assert got == [("-60%", "Kurczak filety z piersi 1 kg", "36,99")]
+
+
+def test_auchan_discount_single_item():
+    from src.extract import auchan_offers_from_boxes
+    boxes, w, h = _auchan("p3")
+    bat = next(t for t in auchan_offers_from_boxes(boxes, w, h) if t["name"].startswith("Baterie"))
+    assert bat["discount_pct"] == 55 and bat["free"] == 0
