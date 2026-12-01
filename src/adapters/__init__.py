@@ -4,6 +4,7 @@ from .auchan import AuchanAdapter
 from .kaufland import KauflandAdapter
 from .leaflet_ocr import BiedronkaAdapter, LidlAdapter
 from .netto import NettoAdapter
+from .rossmann import RossmannAdapter
 
 REGISTRY = {
     "kaufland": KauflandAdapter,
@@ -12,4 +13,5 @@ REGISTRY = {
     "lidl": LidlAdapter,
     "biedronka": BiedronkaAdapter,
     "auchan": AuchanAdapter,
+    "rossmann": RossmannAdapter,
 }

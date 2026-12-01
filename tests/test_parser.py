@@ -347,3 +347,20 @@ def test_biedronka_second_for_tile():
     boxes, w, h = _bied_page("4c6e08c1-image.png")
     t = next(t for t in biedronka_offers_from_boxes(boxes, w, h) if t.get("second_price"))
     assert "COCA-COLA" in t["name"] and t["regular"] == "10,95" and t["limit"] == "4 szt. dziennie"
+
+
+# ---------------- Rossmann (Publitas) ----------------
+
+def test_rossmann_dates_and_matching():
+    from src.adapters.rossmann import leaflet_dates, match_promos_to_products
+    # tekst w formacie warstwy tekstowej gazetki z 26.11.2026 (hasło promocji dopisane na potrzeby testu)
+    text = ("Promocja trwa 26.11.2026-02.12.2026 lub do wyczerpania zapasów. MEGA! 2+2 GRATIS "
+            "Winston, karma pełnoporcjowa dla kotów, z dziczyzną i kaczką, 100 g 100 g = 0,99 zł "
+            "Najniższa cena z 30 dni przed obniżką: 1149 Frosch, płyn do mycia szyb, 500 ml")
+    assert leaflet_dates(text) == (date(2026, 11, 26), date(2026, 12, 2))
+    prods = [{"title": "WINSTON, Pyszny posiłek, karma pełnoporcjowa mokra dla dorosłych kotów, 100 g", "price": "1.59"},
+             {"title": "Frosch, płyn do mycia szyb, 500 ml", "price": "11.49"}]
+    m, amb = match_promos_to_products(text, prods)
+    assert len(m) == 1 and m[0][0].label == "2+2 GRATIS" and m[0][1]["title"].startswith("WINSTON")
+    m2, _ = match_promos_to_products("MEGA! Cena regularna 1,59 Winston, karma", prods)
+    assert m2 == []

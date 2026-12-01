@@ -107,3 +107,17 @@ stores:
     options:
       max_leaflets: 8
       time_budget_min: 40
+
+  - id: rossmann
+    name: Rossmann
+    adapter: rossmann
+    enabled: true
+    publish: true
+    url: https://gazetka.rossmann.pl/
+    source_type: Publitas — spreads.json (tekst stron) + hotspots_data.json (produkty, ceny, zdjęcia)
+    region: ogólnopolska
+    verification_status: verified
+    restrictions: "Promocje N+N / „drugi za 1 zł” rzadkie; w gazetce 26.11–2.12.2026 brak. Hasło promocji przypisywane do najbliższej nazwy produktu w tekście strony."
+    last_checked: 2026-12-01
+    options:
+      max_leaflets: 4
