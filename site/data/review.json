@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:45:56+01:00",
+ "generated_at": "2026-12-01T23:50:26+01:00",
  "items": [
   {
    "store": "Aldi",
@@ -14,6 +14,12 @@
    "url": "https://www.aldi.pl/produkt-szczegoly/kawa-rozpuszczalna-crema-88370001.html"
   },
   {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "Znicz choinka | 1+1 GRATIS | 8,99 | sztuka | CENA REGULARNA : 8,99 zł/szt.",
+   "url": "https://www.aldi.pl/produkt-szczegoly/znicz-choinka-80016890000.html"
+  },
+  {
    "store": "Lidl",
    "status": "needs_review",
    "reason": "nie rozpoznano opisu produktu",
@@ -21,17 +27,6 @@
    "page_number": 1,
    "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-11-pon-kw49/ar/0",
    "evidence_text": "Aktywuj kupon i zeskanuj aplikację 1 + 1 gratis",
-   "valid_from": "2026-11-30",
-   "valid_to": "2026-12-02"
-  },
-  {
-   "store": "Lidl",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 93,
-   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-11-pon-kw49/ar/0",
-   "evidence_text": "To wychodzi za sztukę 2 + 1 gratis",
    "valid_from": "2026-11-30",
    "valid_to": "2026-12-02"
   },
@@ -303,6 +298,28 @@
    "store": "Biedronka",
    "status": "needs_review",
    "reason": "brak nazwy",
+   "promo_label": "-50%",
+   "page_number": 29,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11#page=29",
+   "evidence_text": "-50% | 50% TANIEJ | 1499 | Ikg | Pomidory papryczkowe | na wagę: | czerwone, pomarańczowe | 1,50 zł/100g | pczedobniokad: |3,007c0g | Cenaza 1kg | 29,99 | pozapromocja: | 359 TANIEJ | 1299 | Ikg | Papryka czerwona",
+   "valid_from": "2026-11-30",
+   "valid_to": "2026-12-02"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "-50%",
+   "page_number": 31,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11#page=31",
+   "evidence_text": "-50% | POLSKI | 50% TANIEJ | 199 | Ikg | Cebula żółta na wagę | 0,20 zł/100 | Perdztnkkg/ | 3,99 | 0,40/100g | pozapromocja:",
+   "valid_from": "2026-11-30",
+   "valid_to": "2026-12-02"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
    "page_number": 42,
    "source_url": "https://www.biedronka.pl/pl/press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11#page=42",
@@ -419,6 +436,17 @@
    "evidence_text": "2+1 GRATIS | WORKI | 2+1 | NA ŚMIECI | ZOSIA | GRATIS | >MIESZA | DOWOLNIE | Najtańszy produkt gratis",
    "valid_from": "2026-11-30",
    "valid_to": "2026-12-06"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+2 GRATIS",
+   "page_number": 1,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3l0ne1wr,title,festiwal-nabiau-oferta-od-30-11#page=1",
+   "evidence_text": "2+2 GRATIS | MoJa | APKĄ | MONTE | 2+2 | Limit dzienny 4 szt. gratis na kartę MB. | GRATIS | Mut | 2najtansze | produkty gratis | MIESZAJ | DOWOLNIE= | Mllone | proporcjondlnie nuwszystkie produkty promocyin | #Rabat zostanie rozłożony",
+   "valid_from": "2026-11-30",
+   "valid_to": "2026-12-02"
   },
   {
    "store": "Biedronka",
@@ -589,6 +617,17 @@
    "store": "Biedronka",
    "status": "needs_review",
    "reason": "brak nazwy",
+   "promo_label": "-82%",
+   "page_number": 17,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3hx53uxn,title,codziennie-niskie-ceny-p-oferta-od-26-11#page=17",
+   "evidence_text": "-82% | 82%",
+   "valid_from": "2026-11-26",
+   "valid_to": "2026-11-28"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
    "page_number": 18,
    "source_url": "https://www.biedronka.pl/pl/press,id,j3hx53uxn,title,codziennie-niskie-ceny-p-oferta-od-26-11#page=18",
@@ -681,6 +720,28 @@
    "page_number": 36,
    "source_url": "https://www.biedronka.pl/pl/press,id,j3hx53uxn,title,codziennie-niskie-ceny-p-oferta-od-26-11#page=36",
    "evidence_text": "1+1 GRATIS | og | wagę | 0,90 | Cezdzbnigka/ | Cena za1 | 11,99 | 1,20/1009 | pozapromocja: | 1+1 GRATIS | KAŻDE Z 2 OPAKOWAŃ | 299 | Cebula szalotka; | opak; 3009 | 9,97 zł/kg | Cena za1opak | 5,99 | PRODUKT | przedobnizkal | 1997/k9 | POLSKI | poza promocja: | 50% TANIEJ | TYLKO W (ZWARTEK | 26,11 | Ziennaki | do | airfryera | FodUKT | 509 TANIEJ",
+   "valid_from": "2026-11-26",
+   "valid_to": "2026-11-28"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "-50%",
+   "page_number": 36,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3hx53uxn,title,codziennie-niskie-ceny-p-oferta-od-26-11#page=36",
+   "evidence_text": "-50% | przedobnizkal | 1997/k9 | POLSKI | poza promocja: | 50% TANIEJ | TYLKO W (ZWARTEK | 26,11 | Ziennaki | do | airfryera | FodUKT | 509 TANIEJ | 299 | RYCIAKI | lopak. | Ziemnidezki | Bugaj | do Airfrverg; opak. 1kg | MasaNETTO: | Cenaza1 | opak; | 5,99 | kg | przedobniżka/ | poza promocja:",
+   "valid_from": "2026-11-26",
+   "valid_to": "2026-11-28"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "-50%",
+   "page_number": 36,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3hx53uxn,title,codziennie-niskie-ceny-p-oferta-od-26-11#page=36",
+   "evidence_text": "-50% | 50% TANIEJ | 699 | Iszt. | Czarny czosnek; szt. | Cenaza Iszt, | przedobniżka/ | 13,99 | pozapromocjy | 20 /21",
    "valid_from": "2026-11-26",
    "valid_to": "2026-11-28"
   },
