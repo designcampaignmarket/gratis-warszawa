@@ -1,0 +1,28 @@
+{
+ "html_text_len": 69,
+ "html_text_sample": " PROD Gazetki - Gazetka Rossmann 26 listopada - 2 grudnia - Strona 1 ",
+ "html_gratis": [],
+ "n_pages": 11,
+ "page_keys": [
+  "images",
+  "screenshots",
+  "text",
+  "backgroundType",
+  "backgroundColor",
+  "number",
+  "id"
+ ],
+ "img_url_example": "https://view.publitas.com/105400/3576701/pages/890f6c36-448e-47fb-9eef-a1dd1ba0c824-at1600.jpg",
+ "img_size": [
+  1251,
+  2047
+ ],
+ "hits": [
+  [
+   5,
+   [
+    "sza cena z30 dni  najniższa cena z30 dni  56 + (© gratis  najniższa cena z30 dni  przed obniżką:  =  *  pr"
+   ]
+  ]
+ ]
+}
