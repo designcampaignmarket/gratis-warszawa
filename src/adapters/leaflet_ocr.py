@@ -140,7 +140,7 @@ class LidlAdapter(Adapter):
             if vt and vt < today:
                 continue
             pdf_url = data.get("pdfUrl")
-            key = f"v4:{fid}:{data.get('fileSize')}:{data.get('id')}"
+            key = f"v5:{fid}:{data.get('fileSize')}:{data.get('id')}"
             keep.add(key)
             cached = cache.get(key)
             if cached is None:
@@ -159,6 +159,7 @@ class LidlAdapter(Adapter):
                                 except Exception:
                                     img = None
                             cached["found"].append({"page": i, "paid": f["promo"].paid_qty, "free": f["promo"].free_qty,
+                                                    "second": f["promo"].second_price_grosz,
                                                     "name": f["name"], "regular": f["regular"], "img": img,
                                                     "dates_text": f["dates_text"], "evidence": f["evidence"][:400]})
                 cache.set(key, cached)
@@ -166,7 +167,7 @@ class LidlAdapter(Adapter):
                 res.error_summary = "PDF bez warstwy tekstu — wymagany OCR."
             year = (vt or today).year
             for f in cached["found"]:
-                promo = Promo(f["paid"], f["free"], f["evidence"][:60])
+                promo = Promo(f["paid"], f["free"], f["evidence"][:60], second_price_grosz=f.get("second"))
                 ofrom, oto = parse_pl_range(f["dates_text"] or "", year)
                 ofrom, oto = (ofrom or vf), (oto or vt)
                 if f["name"] and f["regular"] and oto:
@@ -212,6 +213,23 @@ class BiedronkaAdapter(Adapter):
             return bool(re.search(r"gr?at[i1l]s|\d\s*\+\s*[\d\]|]", t))
         except Exception:
             return True  # brak Tesseracta -> nie pomijamy strony
+
+    def _read_digits_crop(self, img_url: str, box, page_imgs: dict) -> str:
+        """Ponowny OCR małego wycinka (tylko cyfry) — np. „1” pod napisem „DRUGI ZA”."""
+        import numpy as np
+        from PIL import Image
+        if BiedronkaAdapter._reader is None:
+            import easyocr
+            BiedronkaAdapter._reader = easyocr.Reader(["pl", "en"], gpu=False, verbose=False)
+        if img_url not in page_imgs:
+            page_imgs[img_url] = Image.open(io.BytesIO(self.session.get(img_url).content)).convert("RGB")
+        im = page_imgs[img_url]
+        x0, y0, x1, y1 = box
+        c = im.crop((max(0, x0), max(0, y0), min(im.width, x1), min(im.height, y1)))
+        if c.width < 5 or c.height < 5:
+            return ""
+        c = c.resize((c.width * 2, c.height * 2))
+        return "".join(BiedronkaAdapter._reader.readtext(np.array(c), allowlist="0123456789", detail=0))
 
     def _ocr(self, img_bytes: bytes):
         import numpy as np
@@ -315,6 +333,8 @@ class BiedronkaAdapter(Adapter):
                 pages_data.append((i, cached))
             # odczyt kafelków z zapisanych ramek OCR (szybkie — bez ponownego OCR)
             parsed = []
+            page_imgs = {}
+            key_by_page = {i: "v4:" + hashlib.sha1(imgs[i - 1].encode()).hexdigest() for i, _ in pages_data}
             for i, c in pages_data:
                 if c.get("skip"):
                     continue
@@ -322,22 +342,31 @@ class BiedronkaAdapter(Adapter):
                 bmap = c.get("badges", {})
                 text = " ".join(b.text for b in sorted(boxes, key=lambda o: (o.y0, o.x0)))
                 pf, pt = page_dates(text, start.year)
+                dmap = c.setdefault("digits", {})
+
+                def _read_digits(x0, y0, x1, y1, _i=i, _c=c, _key=key_by_page.get(i)):
+                    k = f"{x0},{y0},{x1},{y1}"
+                    if k not in _c["digits"]:
+                        _c["digits"][k] = self._read_digits_crop(imgs[_i - 1], (x0, y0, x1, y1), page_imgs)
+                        if _key:
+                            cache.set(_key, _c)
+                    return _c["digits"][k]
                 tiles = biedronka_offers_from_boxes(
                     boxes, c["w"], c["h"],
-                    read_badge=lambda x0, y0, x1, y1, _b=boxes, _m=bmap: _badge_lookup(_b, _m, x0, y0, x1, y1))
+                    read_badge=lambda x0, y0, x1, y1, _b=boxes, _m=bmap: _badge_lookup(_b, _m, x0, y0, x1, y1),
+                    read_digits=_read_digits)
                 parsed.append((i, {"dates": [pf.isoformat() if pf else None, pt.isoformat() if pt else None],
                                    "tiles": tiles}))
             pages_data = parsed
             # termin gazetki: najczęstszy zakres wielodniowy znaleziony na stronach
             ranges = [tuple(c["dates"]) for _, c in pages_data if c["dates"][0] and c["dates"][1] and c["dates"][0] != c["dates"][1]]
             leaflet_range = max(set(ranges), key=ranges.count) if ranges else (None, None)
-            page_imgs = {}
             for i, c in pages_data:
                 vf, vt = c["dates"]
                 if not vt:
                     vf, vt = leaflet_range
                 for t in c["tiles"]:
-                    promo = Promo(t["paid"], t["free"], t["evidence"][:60])
+                    promo = Promo(t["paid"], t["free"], t["evidence"][:60], second_price_grosz=t.get("second_price"))
                     page_url = f"{url}#page={i}"
                     if not t["name"] or not vt:
                         res.review.append({"store": "Biedronka", "status": "needs_review",

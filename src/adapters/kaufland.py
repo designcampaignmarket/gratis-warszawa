@@ -15,7 +15,7 @@ from decimal import ROUND_HALF_UP, Decimal
 
 from .base import Adapter, AdapterResult, RawOffer
 from ..normalize import (clean_text, guess_category, iso_to_warsaw_date,
-                         parse_promo, to_grosz)
+                         parse_promo, parse_second_for, to_grosz)
 
 BASE = "https://sklep.kaufland.pl/oferta/przeglad.html?kloffer-week={week}"
 
@@ -59,7 +59,7 @@ def extract_offer_objects(html: str) -> list[dict]:
 def offer_to_raw(obj: dict, source_url: str) -> RawOffer | None:
     texts = [obj.get("title"), obj.get("subtitle"), obj.get("detailTitle"), obj.get("detailDescription")]
     evidence = " | ".join(clean_text(t) for t in texts if t)
-    promo = parse_promo(evidence)
+    promo = parse_promo(evidence) or parse_second_for(evidence)
     if not promo:
         return None
     loyalty = bool(obj.get("loyaltyDiscount")) or "z kartą" in evidence.lower()
@@ -72,7 +72,9 @@ def offer_to_raw(obj: dict, source_url: str) -> RawOffer | None:
     regular = bundle = None
     n, m = promo.paid_qty, promo.free_qty
     expected_discount = 100 * m / (n + m)
-    if price is not None and old is not None and discount is not None and abs(float(discount) - expected_discount) <= 3:
+    if promo.second_price_grosz is not None:
+        pass  # „drugi za 1 zł”: nie zgadujemy, czy cena dotyczy sztuki czy pary
+    elif price is not None and old is not None and discount is not None and abs(float(discount) - expected_discount) <= 3:
         # cena = cena zestawu N+M, cena przed obniżką = (N+M)×cena regularna
         regular = int((Decimal(old) / (n + m)).quantize(Decimal("1"), rounding=ROUND_HALF_UP))
         bundle = price

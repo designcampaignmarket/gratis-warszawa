@@ -123,9 +123,10 @@ def lidl_offers_from_blocks(blocks: list[Block], radius: float = 260) -> list[di
     Opis wybierany jest jako NAJBLIŻSZY blok z „Cena poza promocją:”; odrzucamy opisy
     zwykłych obniżek („cena przed obniżką”) i niespójne („przy zakupie K” ≠ N+M).
     Brak pewnego opisu -> pozycja bez nazwy (trafia do weryfikacji)."""
+    from .normalize import parse_second_for
     out = []
     for a in blocks:
-        promo = parse_promo(a.text)
+        promo = parse_promo(a.text) or parse_second_for(a.text)
         if not promo:
             continue
         cands = []
@@ -250,7 +251,56 @@ def _tile_bbox(boxes, g, top, y_end, lim_box, page_w, page_h):
     return [int(max(0, x0)), int(max(0, y0)), int(min(page_w, max(x1, g.x1 + 0.1 * page_w))), int(min(page_h, max(y1, g.y1 + 0.05 * page_h)))]
 
 
-def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float, read_badge=None) -> list[dict]:
+def _bied_tile(boxes, g, top, page_w, page_h, min_h):
+    """Szczegóły kafelka Biedronki od kotwicy g (słowo „GRATIS” albo „DRUGI ZA”)."""
+    # granice kafelka: kolumna znaczka; dół = następny znaczek „GRATIS” poniżej albo +30% strony
+    x_lo, x_hi = g.x0 - 0.04 * page_w, g.x0 + 0.33 * page_w
+    y_end = g.y1 + 0.28 * page_h
+    for o in boxes:
+        if o is not g and abs(o.x0 - g.x0) < 0.1 * page_w and g.y1 < o.y0 < y_end + 0.2 * page_h and (
+                (re.search(r"gr?at[i1l]s", o.text, re.I) and o.h >= min_h)
+                or (re.search(r"drug[il1]\s*z[a@]", o.text, re.I) and o.h >= 0.6 * min_h and len(o.text) <= 14)):
+            y_end = min(y_end, o.y0 - (2.2 * o.h if re.search(r"grat", o.text, re.I) else 0.05 * page_h))
+    cell = [o for o in boxes if x_lo <= o.x0 <= x_hi and top - 0.035 * page_h <= o.y0 <= y_end
+            and (o.x1 - o.x0) < 0.45 * page_w]
+    good = [o for o in cell if o.conf >= 0.3]
+    # nazwa pod znaczkiem
+    below = [o for o in good if o.y0 > g.y1 - 2 and o.x0 <= g.x0 + 0.06 * page_w
+             and (_is_upper_name(o.text) or re.fullmatch(r"\s*\d+\s?(ML|G|L|KG|SZT\.?)\s*", o.text, re.I))
+             and not STOP_WORDS.search(o.text) and not re.search(r"rodzaj|\b(od|do)\b\s*\d", o.text, re.I)]
+    name_parts = [clean_text(o.text) for o in _aligned_group(below)]
+    if len(name_parts) == 1 and len(name_parts[0]) <= 5:
+        name_parts = []  # pojedynczy krótki wyraz to zwykle przekłamanie logo
+    # nagłówek na prawo od znaczka („WSZYSTKIE …”)
+    right = [o for o in good if o.x0 > g.x1 - 10 and top - 0.035 * page_h <= o.y0 <= g.y1
+             and _is_upper_name(o.text) and not STOP_WORDS.search(o.text)]
+    header = [clean_text(o.text) for o in _aligned_group(right)]
+    if header and header[0].upper().startswith("WSZYST") and len(" ".join(header).split()) >= 2:
+        name = " ".join(header)
+    elif name_parts:
+        name = " ".join(name_parts)
+    else:
+        name = None  # nagłówek bez „WSZYSTKIE” bywa elementem dekoracji — nie zgadujemy
+    if name and not plausible_name(name):
+        name = None
+    cell_text = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: (round(o.y0 / 12), o.x0)))
+    lim_box = next((o for o in cell if re.search(r"limit", o.text, re.I) and o.y0 > g.y1), None)
+    y_lim = lim_box.y0 if lim_box else y_end
+    prices = [o for o in cell if PRICE_RE.search(o.text) and g.y1 < o.y0 < y_lim + 5
+              and not re.search(r"\b(od|do)\b|\d[.,]\d{1,2}\s*[-–]", o.text, re.I) and o.x0 <= g.x0 + 0.2 * page_w
+              and o.h < 0.03 * page_h]
+    regular = PRICE_RE.search(min(prices, key=lambda o: o.y0).text).group(1).replace(".", ",") if prices else None
+    after = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: o.y0) if o.y0 > g.y0)
+    lim = re.search(r"limit\s*dzienny\s*(\d+)\s*(szt|opak)", after, re.I)
+    return {"name": name, "regular": regular,
+            "limit": f"{lim.group(1)} {lim.group(2)}. dziennie" if lim else None,
+            "cheapest_free": bool(re.search(r"najta|tańsz|tansz", after, re.I)),
+            "cell_text": cell_text, "after": after,
+            "bbox": _tile_bbox(boxes, g, top, y_end, lim_box, page_w, page_h)}
+
+
+def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float, read_badge=None,
+                                read_digits=None) -> list[dict]:
     """Kafelki „N+M GRATIS” ze strony Biedronki.
 
     Kotwicą jest DUŻE słowo „GRATIS” ze znaczka. Liczby N+M odczytujemy z pola nad nim
@@ -281,50 +331,32 @@ def biedronka_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float,
         if not (1 <= paid <= 9 and 1 <= free <= 9):
             continue
         top = by0
-        # granice kafelka: kolumna znaczka; dół = następny znaczek „GRATIS” poniżej albo +30% strony
-        x_lo, x_hi = g.x0 - 0.04 * page_w, g.x0 + 0.33 * page_w
-        y_end = g.y1 + 0.28 * page_h
-        for o in boxes:
-            if o is not g and re.search(r"gr?at[i1l]s", o.text, re.I) and o.h >= min_h and abs(o.x0 - g.x0) < 0.1 * page_w \
-                    and g.y1 < o.y0 < y_end + 0.2 * page_h:
-                y_end = min(y_end, o.y0 - 2.2 * o.h)
-        cell = [o for o in boxes if x_lo <= o.x0 <= x_hi and top - 0.035 * page_h <= o.y0 <= y_end
-                and (o.x1 - o.x0) < 0.45 * page_w]
-        good = [o for o in cell if o.conf >= 0.3]
-        # nazwa pod znaczkiem
-        below = [o for o in good if o.y0 > g.y1 - 2 and o.x0 <= g.x0 + 0.06 * page_w
-                 and (_is_upper_name(o.text) or re.fullmatch(r"\s*\d+\s?(ML|G|L|KG|SZT\.?)\s*", o.text, re.I))
-                 and not STOP_WORDS.search(o.text) and not re.search(r"rodzaj|\b(od|do)\b\s*\d", o.text, re.I)]
-        name_parts = [clean_text(o.text) for o in _aligned_group(below)]
-        if len(name_parts) == 1 and len(name_parts[0]) <= 5:
-            name_parts = []  # pojedynczy krótki wyraz to zwykle przekłamanie logo
-        # nagłówek na prawo od znaczka („WSZYSTKIE …”)
-        right = [o for o in good if o.x0 > g.x1 - 10 and top - 0.035 * page_h <= o.y0 <= g.y1
-                 and _is_upper_name(o.text) and not STOP_WORDS.search(o.text)]
-        header = [clean_text(o.text) for o in _aligned_group(right)]
-        if header and header[0].upper().startswith("WSZYST") and len(" ".join(header).split()) >= 2:
-            name = " ".join(header)
-        elif name_parts:
-            name = " ".join(name_parts)
-        else:
-            name = None  # nagłówek bez „WSZYSTKIE” bywa elementem dekoracji — nie zgadujemy
-        if name and not plausible_name(name):
-            name = None
-        cell_text = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: (round(o.y0 / 12), o.x0)))
-        lim_box = next((o for o in cell if re.search(r"limit", o.text, re.I) and o.y0 > g.y1), None)
-        y_lim = lim_box.y0 if lim_box else y_end
-        prices = [o for o in cell if PRICE_RE.search(o.text) and g.y1 < o.y0 < y_lim + 5
-                  and not re.search(r"\b(od|do)\b|\d[.,]\d{1,2}\s*[-–]", o.text, re.I) and o.x0 <= g.x0 + 0.2 * page_w
-                  and o.h < 0.03 * page_h]
-        regular = PRICE_RE.search(min(prices, key=lambda o: o.y0).text).group(1).replace(".", ",") if prices else None
-        after = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: o.y0) if o.y0 > g.y0)
-        lim = re.search(r"limit\s*dzienny\s*(\d+)\s*(szt|opak)", after, re.I)
+        d = _bied_tile(boxes, g, top, page_w, page_h, min_h)
         out.append({
-            "paid": paid, "free": free, "name": name, "regular": regular,
-            "limit": f"{lim.group(1)} {lim.group(2)}. dziennie" if lim else None,
-            "cheapest_free": bool(re.search(r"najta|tańsz|tansz", after, re.I)),
-            "evidence": f"{paid}+{free} GRATIS | " + cell_text[:350],
-            "bbox": _tile_bbox(boxes, g, top, y_end, lim_box, page_w, page_h),
+            "paid": paid, "free": free, "name": d["name"], "regular": d["regular"], "limit": d["limit"],
+            "cheapest_free": d["cheapest_free"], "evidence": f"{paid}+{free} GRATIS | " + d["cell_text"][:350],
+            "bbox": d["bbox"],
+        })
+    # „DRUGI ZA 1 ZŁ”: kotwica „DRUGI ZA”, pod nią duże „1 zł”; nazwa jak w kafelku gratis
+    for g in boxes:
+        if not re.search(r"drug[il1]\s*z[a@]", g.text, re.I) or g.h < 0.6 * min_h or len(clean_text(g.text)) > 14:
+            continue
+        under = [o for o in boxes if o is not g and g.y1 - 5 <= o.y0 <= g.y1 + 3.5 * g.h and o.x0 < g.x1 and o.x1 > g.x0]
+        d = _bied_tile(boxes, g, g.y0, page_w, page_h, min_h)
+        one_big = any(re.fullmatch(r"\s*1\s*(z[łl1]?)?\s*", clean_text(o.text), re.I) for o in under)
+        one_text = re.search(r"za\s*1(?![,.\d])\s*z[łl1]", d["after"], re.I)
+        other_price = any(re.fullmatch(r"\s*([2-9]|\d{2})\s*(z[łl1]?)?\s*", clean_text(o.text), re.I) for o in under)
+        if not (one_big or one_text or other_price) and read_digits is not None:
+            gw = g.x1 - g.x0
+            dig = read_digits(int(g.x0 - 0.15 * gw), int(g.y1), int(g.x1 + 0.15 * gw), int(g.y1 + 3.2 * g.h))
+            dig = re.sub(r"\D", "", dig or "")
+            one_big, other_price = dig == "1", bool(dig) and dig != "1"
+        if not (one_big or one_text) or (other_price and not one_text):
+            continue
+        out.append({
+            "paid": 1, "free": 1, "second_price": 100, "name": d["name"], "regular": d["regular"],
+            "limit": d["limit"], "cheapest_free": False,
+            "evidence": "DRUGI ZA 1 ZŁ | " + d["cell_text"][:350], "bbox": d["bbox"],
         })
     return out
 
@@ -414,7 +446,9 @@ def auchan_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float) ->
         above = [o for o in good if abs(o.x0 - n.x0) <= 0.04 * page_w and n.y0 - 0.06 * page_h <= o.y0 < n.y0]
         above_text = " | ".join(rows(sorted(above, key=lambda o: o.y0)))
         full = above_text + " | " + desc_text
-        promo = parse_promo(" ".join(desc_rows)) or parse_promo(above_text.replace(" | ", " "))
+        from .normalize import parse_second_for
+        promo = (parse_promo(" ".join(desc_rows)) or parse_promo(above_text.replace(" | ", " "))
+                 or parse_second_for(" ".join(desc_rows)) or parse_second_for(above_text.replace(" | ", " ")))
         regular_val = None
         for r_ in desc_rows:
             if re.search(r"przy", r_, re.I):
@@ -437,15 +471,20 @@ def auchan_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float) ->
             promo_unit = int(clean_text(big.text))  # grosze
             reg = int(regular_val.replace(",", ""))
             found = None
+            if K == 2 and abs(promo_unit * 2 - (reg + 100)) <= 4:   # „1+1 za 1 zł”: (P + 1,00) / 2
+                from .normalize import Promo
+                promo = Promo(1, 1, f"rachunek: {promo_unit / 100:.2f}×2 = {regular_val} + 1,00", second_price_grosz=100)
+                K = 0
             for free in range(1, K):
                 paid = K - free
                 if abs(promo_unit * K - reg * paid) <= 2 * K:
                     found = (paid, free)
                     break
-            if not found or not (1 <= found[0] <= 9 and 1 <= found[1] <= 9):
-                continue
-            from .normalize import Promo
-            promo = Promo(found[0], found[1], f"rachunek: {promo_unit / 100:.2f}×{K} = {regular_val}×{found[0]}")
+            if promo is None:
+                if not found or not (1 <= found[0] <= 9 and 1 <= found[1] <= 9):
+                    continue
+                from .normalize import Promo
+                promo = Promo(found[0], found[1], f"rachunek: {promo_unit / 100:.2f}×{K} = {regular_val}×{found[0]}")
             method = "price"
         for o in grp:
             used.add(id(o))
@@ -453,7 +492,8 @@ def auchan_offers_from_boxes(boxes: list[OBox], page_w: float, page_h: float) ->
         y0 = max(0, n.y0 - 0.30 * page_h)
         x1 = min(page_w, n.x0 + 0.42 * page_w)
         y1 = min(page_h, grp[-1].y1 + 0.01 * page_h)
-        out.append({"paid": promo.paid_qty, "free": promo.free_qty, "name": " ".join(clean_text(p) for p in name_parts),
+        out.append({"paid": promo.paid_qty, "free": promo.free_qty, "second_price": promo.second_price_grosz,
+                    "name": " ".join(clean_text(p) for p in name_parts),
                     "regular": regular_val if not cheapest else None, "cheapest_free": cheapest, "method": method,
                     "evidence": f"{promo.label} | {above_text} | {desc_text}"[:400],
                     "bbox": [int(x0), int(y0), int(x1), int(y1)], "y": n.y0, "x": n.x0})

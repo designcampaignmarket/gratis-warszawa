@@ -65,6 +65,7 @@ input[type="search"], select { width: 100%; min-height: 44px; padding: 0 12px; b
 .card__top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px; }
 .badge { display: inline-block; background: var(--green); color: #fff; font-weight: 800; font-size: 1.05rem; letter-spacing: .01em; padding: 4px 8px; border-radius: 8px; line-height: 1.1; }
 .badge--other { background: var(--green-ink); }
+.badge--second { background: #b3261e; }
 .store { font-size: .78rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
 .ph { aspect-ratio: 16 / 9; border-radius: 10px; background: var(--soft); display: grid; place-items: center; overflow: hidden; }
 .ph span { font-weight: 800; font-size: 1.6rem; color: #b7c9bd; }

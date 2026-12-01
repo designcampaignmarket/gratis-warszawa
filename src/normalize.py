@@ -57,15 +57,37 @@ class Promo:
     paid_qty: int
     free_qty: int
     matched_text: str
+    second_price_grosz: int | None = None   # „drugi za 1 zł”: druga sztuka za tę kwotę (nie gratis)
+
+    @property
+    def kind(self) -> str:
+        return "second_for" if self.second_price_grosz is not None else "gratis"
 
     @property
     def label(self) -> str:
+        if self.second_price_grosz is not None:
+            return "DRUGI ZA 1 ZŁ"
         return f"{self.paid_qty}+{self.free_qty} GRATIS"
 
     @property
+    def type_code(self) -> str:
+        return "drugi-za-1zl" if self.second_price_grosz is not None else f"{self.paid_qty}+{self.free_qty}"
+
+    @property
     def is_equal(self) -> bool:
-        """Typy główne: 1+1, 2+2, 3+3, 4+4, 5+5."""
-        return self.paid_qty == self.free_qty and 1 <= self.paid_qty <= 5
+        """Typy główne: 1+1, 2+2, 3+3, 4+4, 5+5 (tylko darmowe sztuki)."""
+        return self.second_price_grosz is None and self.paid_qty == self.free_qty and 1 <= self.paid_qty <= 5
+
+
+SECOND_FOR_1 = re.compile(r"(drug[il1]\s*(?:tanszy\s*|tańszy\s*)?(?:produkt\s*)?za\s*1(?![,.\d])\s*z[łl1]"
+                          r"|1\s*\+\s*1\s*za\s*1(?![,.\d])\s*z[łl1])", re.I)
+
+
+def parse_second_for(text: str | None) -> Promo | None:
+    """„drugi za 1 zł”, „drugi tańszy produkt za 1 zł”, „1+1 za 1 zł” -> Promo(1, 1, druga sztuka 1,00 zł)."""
+    t = clean_text(text or "").lower()
+    m = SECOND_FOR_1.search(t)
+    return Promo(1, 1, m.group(0), second_price_grosz=100) if m else None
 
 
 ORDINALS = {
@@ -175,6 +197,13 @@ def compute_pricing(promo: Promo, regular_unit_grosz: int | None = None,
     Jeśli źródło podaje już cenę zestawu (po promocji), NIE dzielimy jej
     ponownie przez rabat — tylko przez liczbę sztuk.
     """
+    if promo.second_price_grosz is not None:
+        if regular_unit_grosz is None or regular_unit_grosz <= promo.second_price_grosz:
+            return Pricing(regular_unit_grosz, None, None, None)
+        p, sp = Decimal(regular_unit_grosz), Decimal(promo.second_price_grosz)
+        bundle = p + sp
+        eff = (bundle / 2).quantize(Decimal("1"), rounding=ROUND_HALF_UP)
+        return Pricing(regular_unit_grosz, int(bundle), int(eff), int(p - sp))
     n, m = promo.paid_qty, promo.free_qty
     total_units = Decimal(n + m)
     if regular_unit_grosz is not None:

@@ -34,9 +34,11 @@ def validate_document(doc: dict) -> None:
         if o["valid_from"] and date.fromisoformat(o["valid_from"]) > date.fromisoformat(o["valid_to"]):
             raise ValidationFailed(f"{o['id']}: valid_from > valid_to")
         b, r, n = o["bundle_price_grosz"], o["regular_unit_price_grosz"], o["paid_qty"]
-        if b is not None and r is not None and b > r * n + 2:
-            raise ValidationFailed(f"{o['id']}: cena zestawu wyższa niż N×cena regularna")
-        if o["promo_label"] != f"{o['paid_qty']}+{o['free_qty']} GRATIS":
+        second = o.get("promo_kind") == "second_for"
+        if b is not None and r is not None and b > (r * 2 if second else r * n) + 2:
+            raise ValidationFailed(f"{o['id']}: cena zestawu wyższa niż cena regularna zestawu")
+        expected = "DRUGI ZA 1 ZŁ" if second else f"{o['paid_qty']}+{o['free_qty']} GRATIS"
+        if o["promo_label"] != expected:
             raise ValidationFailed(f"{o['id']}: niespójna etykieta promocji")
 
 

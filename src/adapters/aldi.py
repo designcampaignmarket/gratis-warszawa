@@ -16,7 +16,8 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 
 from .base import Adapter, AdapterResult, RawOffer
-from ..normalize import clean_text, guess_category, parse_pl_range, parse_promo, to_grosz, today_warsaw
+from ..normalize import (clean_text, guess_category, parse_pl_range, parse_promo, parse_second_for, to_grosz,
+                         today_warsaw)
 
 URLS = ["https://www.aldi.pl/oferty.html"]
 
@@ -58,7 +59,7 @@ def parse_offers_html(html: str, page_url: str, today: date | None = None) -> tu
         unit = _txt(tile, ".tag__marker--salesunit")
         add = _txt(tile, ".tag__marker--additional-info")
         evidence = " | ".join(x for x in [brand, name, promo_txt, price, unit, add] if x)
-        promo = parse_promo(promo_txt) or parse_promo(add)
+        promo = parse_promo(promo_txt) or parse_promo(add) or parse_second_for(promo_txt) or parse_second_for(add)
         if not promo:
             continue
         # rok: bieżący; jeśli sekcja dotyczy stycznia, a jest grudzień — następny

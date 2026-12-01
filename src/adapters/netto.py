@@ -14,7 +14,7 @@ import re
 
 from .base import Adapter, AdapterResult, RawOffer
 from ..normalize import (clean_text, guess_category, iso_to_warsaw_date,
-                         parse_pl_range, parse_promo, to_grosz)
+                         parse_pl_range, parse_promo, parse_second_for, to_grosz)
 
 API = "https://squid-api.tjek.com/v2"
 DEALER = "acc54D"
@@ -25,7 +25,7 @@ def offer_to_raw(o: dict, catalog: dict) -> RawOffer | None:
     heading = clean_text(o.get("heading"))
     desc = clean_text(o.get("description"))
     evidence = f"{heading} | {desc}"
-    promo = parse_promo(desc) or parse_promo(heading)
+    promo = parse_promo(desc) or parse_promo(heading) or parse_second_for(desc) or parse_second_for(heading)
     if not promo:
         return None
     vf = iso_to_warsaw_date(o.get("run_from") or catalog.get("run_from"))

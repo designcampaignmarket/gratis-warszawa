@@ -308,7 +308,8 @@ def test_auchan_price_rule_and_text_rule():
     assert (tiles["Praliny Toffifee Storck"]["paid"], tiles["Praliny Toffifee Storck"]["free"]) == (2, 1)
     assert tiles["Praliny Toffifee Storck"]["method"] == "price"          # 6,65 × 3 = 9,98 × 2
     assert tiles["Ciastka Oreo"]["method"] == "text" and tiles["Ciastka Oreo"]["cheapest_free"]
-    assert not any("Heinz" in n for n in tiles)                            # „1+1 za 1 zł” odrzucone
+    heinz = next(t for n, t in tiles.items() if "Heinz" in n)               # „1+1 za 1 zł” to NIE gratis…
+    assert heinz["second_price"] == 100 and heinz["regular"] == "15,98"     # …tylko „drugi za 1 zł” (8,49×2 = 15,98+1)
     oreo = tiles["Ciastka Oreo"]
     assert auchan_section_dates(boxes, oreo["x"], oreo["y"], w, 2026) == (date(2026, 11, 30), date(2026, 12, 2))
 
@@ -318,3 +319,31 @@ def test_auchan_page6():
     boxes, w, h = _auchan("p6")
     names = {t["name"] for t in auchan_offers_from_boxes(boxes, w, h)}
     assert {"Woda Żywiec Zdrój", "Makarony", "Produkty kuchni azjatyckiej"} <= names
+
+
+
+# ---------------- „drugi za 1 zł” ----------------
+
+from src.normalize import parse_second_for
+
+
+@pytest.mark.parametrize("text,ok", [
+    ("DRUGI ZA 1zł", True), ("Drugi tańszy produkt za 1 zł", True), ("1+1 za 1 zł", True),
+    ("drugi za 1,99 zł", False), ("drugi za 5 zł", False), ("DRUGI ZA 10 zł", False), ("1+1 GRATIS", False),
+])
+def test_second_for_detection(text, ok):
+    assert (parse_second_for(text) is not None) is ok
+
+
+def test_second_for_pricing_and_record():
+    p = parse_second_for("drugi za 1 zł")
+    assert p.label == "DRUGI ZA 1 ZŁ" and not p.is_equal and p.type_code == "drugi-za-1zl"
+    pr = compute_pricing(p, regular_unit_grosz=1095)
+    assert (pr.bundle_price_grosz, pr.effective_unit_price_grosz, pr.savings_grosz) == (1195, 598, 995)
+    assert parse_promo("drugi za 1 zł") is None          # to nie jest darmowy produkt
+
+
+def test_biedronka_second_for_tile():
+    boxes, w, h = _bied_page("4c6e08c1-image.png")
+    t = next(t for t in biedronka_offers_from_boxes(boxes, w, h) if t.get("second_price"))
+    assert "COCA-COLA" in t["name"] and t["regular"] == "10,95" and t["limit"] == "4 szt. dziennie"

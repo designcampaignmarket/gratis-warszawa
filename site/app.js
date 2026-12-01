@@ -7,7 +7,7 @@
   const STALE_HOURS = 36;
   const LS_FAV = "gw:list:v1";
   const LS_FILTERS = "gw:filters:v1";
-  const TYPES = [["all", "Wszystkie"], ["1+1", "1+1"], ["2+2", "2+2"], ["3+3", "3+3"], ["4+4", "4+4"], ["5+5", "5+5"]];
+  const TYPES = [["all", "Wszystkie"], ["1+1", "1+1"], ["2+2", "2+2"], ["3+3", "3+3"], ["4+4", "4+4"], ["5+5", "5+5"], ["drugi-za-1zl", "Drugi za 1 zł"]];
 
   const $ = (id) => document.getElementById(id);
   const el = { meta: $("meta"), share: $("share"), stale: $("stale"), types: $("types"), q: $("q"), store: $("store"),
@@ -100,7 +100,8 @@
       const st = status(o, today);
       if (st === "expired") return false;
       if (filters.when !== "all" && st !== filters.when) return false;
-      if (!filters.other && !o.is_equal_promo) return false;
+      const second = o.promo_kind === "second_for";
+      if (!filters.other && !o.is_equal_promo && !second) return false;
       if (filters.type !== "all" && o.promo_type !== filters.type) return false;
       if (filters.store && o.store !== filters.store) return false;
       if (filters.cat && o.category !== filters.cat) return false;
@@ -123,7 +124,8 @@
     const node = el.tpl.content.firstElementChild.cloneNode(true);
     const q = (s) => node.querySelector(s);
     q(".badge").textContent = o.promo_label;
-    if (!o.is_equal_promo) q(".badge").classList.add("badge--other");
+    if (o.promo_kind === "second_for") q(".badge").classList.add("badge--second");
+    else if (!o.is_equal_promo) q(".badge").classList.add("badge--other");
     q(".store").textContent = o.store;
     q(".name").textContent = o.product_name_pl;
     q(".pack").textContent = o.pack_size || "";
@@ -137,7 +139,7 @@
       i.addEventListener("error", () => { i.remove(); const s = document.createElement("span"); s.textContent = o.promo_type; ph.appendChild(s); });
       ph.replaceChildren(i); ph.classList.add("ph--img"); ph.removeAttribute("aria-hidden");
     } else {
-      q(".ph span").textContent = o.promo_type;
+      q(".ph span").textContent = o.promo_kind === "second_for" ? "2. za 1 zł" : o.promo_type;
     }
 
     const units = o.paid_qty + o.free_qty;
@@ -146,6 +148,10 @@
       q(".price__unit").textContent = o.effective_unit_price_grosz != null ? `= ${zl(o.effective_unit_price_grosz)} / szt.` : "";
       q(".price__save").textContent = o.regular_unit_price_grosz != null
         ? `cena regularna ${zl(o.regular_unit_price_grosz)}/szt.${o.savings_grosz != null ? ` · oszczędzasz ${zl(o.savings_grosz)}` : ""}` : "";
+    } else if (o.promo_kind === "second_for") {
+      q(".price__bundle").textContent = "Druga sztuka za 1 zł";
+      q(".price__unit").textContent = "Cena — sprawdź w gazetce";
+      q(".price__save").remove();
     } else {
       q(".price__bundle").textContent = `Kupujesz ${o.paid_qty}, dostajesz ${units} szt.`;
       q(".price__unit").textContent = "Cena — sprawdź w gazetce";
@@ -239,9 +245,9 @@
 
   function renderMeta() {
     const today = todayWarsaw();
-    const current = data.offers.filter((o) => status(o, today) === "current" && o.is_equal_promo).length;
+    const current = data.offers.filter((o) => status(o, today) === "current" && (o.is_equal_promo || o.promo_kind === "second_for")).length;
     const last = data.last_success_at ? fmtDateTime(data.last_success_at) : "brak";
-    el.meta.textContent = `Aktualne oferty N+N: ${current} · aktualizacja: ${last}`;
+    el.meta.textContent = `Aktualne oferty: ${current} · aktualizacja: ${last}`;
     const ageH = data.last_success_at ? (Date.now() - new Date(data.last_success_at).getTime()) / 36e5 : Infinity;
     if (ageH > STALE_HOURS) {
       el.stale.hidden = false;
