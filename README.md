@@ -6,7 +6,7 @@ serwera, bez Make i bez płatnego AI.
 
 **Adres strony:** https://designcampaignmarket.github.io/gratis-warszawa/
 
-Jak to działa: GitHub Actions codziennie o 05:00 UTC (06:00 zimą / 07:00 latem w Warszawie)
+Jak to działa: GitHub Actions codziennie o 03:17 UTC (04:17 zimą / 05:17 latem w Warszawie; GitHub bywa spóźniony nawet o 1–2 h)
 uruchamia program w Pythonie → program pobiera oferty z oficjalnych stron sieci →
 wybiera tylko promocje z darmowym produktem → sprawdza dane → zapisuje
 `site/data/offers.json` → GitHub Pages publikuje stronę.

@@ -3,7 +3,7 @@ name: Aktualizacja promocji i publikacja
 on:
   workflow_dispatch:          # ręczny start: Actions → „Aktualizacja promocji i publikacja” → Run workflow
   schedule:
-    - cron: "0 5 * * *"       # 05:00 UTC = 06:00 zimą / 07:00 latem w Warszawie (GitHub może opóźnić start)
+    - cron: "17 3 * * *"      # 03:17 UTC = 04:17 zimą / 05:17 latem w Warszawie; GitHub potrafi opóźnić start nawet o 2 h, więc start jest wcześnie
   push:
     branches: [main]
     paths: ["src/**", "site/index.html", "site/app.js", "site/styles.css", "config/**", "schemas/**", "requirements.txt", ".github/workflows/**"]
