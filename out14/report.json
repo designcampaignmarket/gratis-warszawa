@@ -1,0 +1,49 @@
+{
+ "https://gazetka.rossmann.pl/": {
+  "status": 200,
+  "final": "https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/",
+  "len": 206259,
+  "slugs": [
+   "gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo"
+  ],
+  "cf": false,
+  "title": "PROD Gazetki - Gazetka Rossmann 26 listopada - 2 grudnia - Strona 1"
+ },
+ "https://www.rossmann.pl/gazetka/nowa-gazetka": {
+  "status": 200,
+  "final": "https://www.rossmann.pl/gazetka/nowa-gazetka",
+  "len": 231193,
+  "slugs": [
+   "gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo",
+   "rossmann-moja-drogeria"
+  ],
+  "cf": true,
+  "title": null
+ },
+ "https://www.rossmann.pl/gazetka": {
+  "status": 200,
+  "final": "https://www.rossmann.pl/gazetka",
+  "len": 228195,
+  "slugs": [
+   "gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo",
+   "katalog-swiateczny",
+   "rossmann-moja-drogeria"
+  ],
+  "cf": true,
+  "title": null
+ },
+ "https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/": {
+  "status": 200,
+  "final": "https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/",
+  "len": 206259,
+  "slugs": [
+   "gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo"
+  ],
+  "cf": false,
+  "title": "PROD Gazetki - Gazetka Rossmann 26 listopada - 2 grudnia - Strona 1"
+ },
+ "spreads_type": "list",
+ "spreads_sample": "[{\"pages\": [{\"images\": {\"at2400\": \"/105400/3576701/pages/890f6c36-448e-47fb-9eef-a1dd1ba0c824-at2400.jpg\", \"at2000\": \"/105400/3576701/pages/890f6c36-448e-47fb-9eef-a1dd1ba0c824-at2000.jpg\", \"at1600\": \"/105400/3576701/pages/890f6c36-448e-47fb-9eef-a1dd1ba0c824-at1600.jpg\", \"at1200\": \"/105400/3576701/pages/890f6c36-448e-47fb-9eef-a1dd1ba0c824-at1200.jpg\", \"at1000\": \"/105400/3576701/pages/890f6c36-448e-47fb-9eef-a1dd1ba0c824-at1000.jpg\", \"at800\": \"/105400/3576701/pages/890f6c36-448e-47fb-9eef-a1dd1ba0c824-at800.jpg\", \"at600\": \"/105400/3576701/pages/890f6c36-448e-47fb-9eef-a1dd1ba0c824-at600.jpg\", \"at200\": \"/105400/3576701/pages/890f6c36-448e-47fb-9eef-a1dd1ba0c824-at200.jpg\"}, \"screenshots\": {\"at2400\": \"/screenshots?gId=105400&height=3070&pId=3576701&src=https%3A%2F%2Fview-private.publitas.com%2Fdynamic_pages%2F3576701%2F1%2Fat2400%3Finclude_image_content%3Dtrue&ts=1796091156&width=1876&s=0463272ba2537ed8284bbc18b9eba91b63ab2c9934b33e40b8eb79414ffc4bea\", \"at2000\": \"/screenshots?gId=105400&height=2558&pId=3576701&src=https%3A%2F%2Fview-private.publitas.com%2Fdynamic_pages%2F3576701%2F1%2Fat2000%3Finclude_image_content%3Dtrue&ts=1796091156&width=1563&s=84243851b2a86ebe55079b46845c94884c457baec24092739e5bca0004611f21\", \"at1600\": \"/screenshots?gId=105400&height=2047&pId=3576701&src=https%3A%2F%2Fview-private.publitas.com%2Fdynamic_pages%2F3576701%2F1%2Fat1600%3Finclude_image_content%3Dtrue&ts=1796091156&width=1251&s=5111d8f412fbec609d4ac80c8dde349059219581563390e78bb61a96d6e4056a\", ",
+ "hotspots_sample": "[{\"id\": 164840450, \"type\": \"externalLink\", \"title\": null, \"showIndication\": false, \"showTooltip\": true, \"coverImageSource\": null, \"version\": null, \"position\": {\"left\": 0.52993, \"top\": 0.02997, \"width\": 0.16224, \"height\": 0.20663, \"iconLeft\": 0.5, \"iconTop\": 0.5}, \"tabIndex\": null, \"clickable\": true, \"embeddedContent\": false, \"dynamic\": false, \"productThemeId\": null, \"zIndex\": null, \"rotation\": null, \"url\": \"https://www.rossmann.pl/produkty?Statuses=rossmann\"}, {\"id\": 164840440, \"type\": \"product\", \"title\": null, \"showIndication\": false, \"showTooltip\": true, \"coverImageSource\": null, \"version\": null, \"position\": {\"left\": 0.24889, \"top\": 0.73611, \"width\": 0.02086, \"height\": 0.15367, \"iconLeft\": 0.5, \"iconTop\": 0.5}, \"tabIndex\": null, \"clickable\": true, \"embeddedContent\": false, \"dynamic\": false, \"productThemeId\": null, \"zIndex\": null, \"rotation\": null, \"linksToWebshop\": true, \"webshopUrl\": \"https://www.rossmann.pl/Produkt/Mokre/Winston-Pyszny-posilek-karma-pelnoporcjowa-mokra-dla-doroslych-kotow-z-jagniecina-i-indykiem-100-g,192810,19121\", \"products\": [{\"id\": 79946818, \"hotspotId\": 164840440, \"title\": \"WINSTON, Pyszny posiłek, karma pełnoporcjowa mokra dla dorosłych kotów, z jagnięciną i indykiem, 100 g\", \"price\": \"1.59\", \"removedFromFeed\": false, \"discountedPrice\": \"0.99\", \"webshopIdentifier\": \"192810\", \"webshopUrl\": \"https://www.rossmann.pl/Produkt/Mokre/Winston-Pyszny-posilek-karma-pelnoporcjowa-mokra-dla-doroslych-kotow-z-jagniecina-i-indykiem-100-g,192810,19121\", \"brand\": \"WINSTON\", \"customLabel0\": \"1.59 PLN\", \"basePricePerUnit\": 0.99, \"baseMeasureQuantity\": 100, \"baseMeasureUnit\": \"g\", \"photoUrls\": [{\"thumb\": \"/images?gId=105400&height=200&highQuality=true&src=https%3A%2F%2Fpro-fra-s3-productsassets.rossmann.pl%2Fproduct_1_square%2F192810_340_340_1785522265.png&width=200&s=301d55782e21031941795ec8d8eef2eff983e2c3bed39463eec221982ee1beae\", \"full\": \"/images?gId=105400&highQuality=true&src=https%3A%2F%2Fpro-fra-s3-productsassets.rossmann.pl%2Fproduct_1_square%2F192810_340_340_1785522265.png&s=5252064ad8483beb20a6b8442806cf52dc5a4db40327219996cc93bc20eff6a7\"}], \"photoSharingUrl\": \"https://pro-fra-s3-productsassets.rossmann.pl/product_1_square/192810_340_340_1785522265.png\"}], \"firstProductTitle\": \"WINSTON, Pyszny posiłek, karma pełnoporcjowa mokra dla dorosłych kotów, z jagnięciną i indykiem, 100 g\", \"coverImageUrls\": {\"200\": \"/images?gId=105400&height=200&highQuality=true&src=https%3A%2F%2Fpro-fra-s3-productsassets.rossmann.pl%2Fproduct_1_square%2F192810_340_340_1785522265.png&width=200&s=301d55782e21031941795ec8d8eef2eff983e2c3bed39463eec221982ee1beae\", \"400\": \"/images?gId=105400&height=400&highQuality=true&src=https%3A%2F%2Fpro-fra-s3-productsassets.rossmann.pl%2Fproduct_1_square%2F192810_340_340_1785522265.png&width=400&s=6ac4467d4e5fabc764e33ecd1d0b5dc1ceb6914cd540081544f69951b7e796d6\", \"600\": \"/images?gId=105400&height=600&highQuality=true&src=https%3A%2F%2Fpro-fra-s3-productsassets.rossmann.pl%2Fproduct_1_square%2F192810_340_340_1785522265.",
+ "gratis": []
+}
