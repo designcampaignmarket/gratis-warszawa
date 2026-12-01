@@ -1,22 +1,28 @@
-import json, os, re, requests
-S=requests.Session(); S.headers.update({'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) GratisWarszawa-probe','Accept-Language':'pl-PL'})
-os.makedirs('out14',exist_ok=True); rep={}
+import json, os, re, requests, io
+from PIL import Image
+import pytesseract
+S=requests.Session(); S.headers.update({'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) GratisWarszawa-probe'})
+os.makedirs('out15',exist_ok=True); rep={}
 base='https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/'
-for u in ['https://gazetka.rossmann.pl/','https://www.rossmann.pl/gazetka/nowa-gazetka','https://www.rossmann.pl/gazetka', base]:
-    try:
-        r=S.get(u,timeout=30); h=r.text
-        rep[u]={'status':r.status_code,'final':r.url,'len':len(h),'slugs':sorted(set(re.findall(r'gazetka\.rossmann\.pl/([a-z0-9\-]+)/',h)))[:30],
-                'cf':'challenge' in h.lower(), 'title':(re.search(r'<title>([^<]*)',h) or [None,None])[1]}
-    except Exception as e: rep[u]={'err':str(e)}
+h=S.get(base,timeout=30).text
+txt=re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',re.sub(r'(?s)<script.*?</script>|<style.*?</style>','',h)))
+rep['html_text_len']=len(txt); rep['html_text_sample']=txt[:1500]
+rep['html_gratis']=[m.group(0) for m in re.finditer(r'.{0,120}(gratis|\d\s?\+\s?\d|za 1 z|1 gr).{0,120}',txt,re.I)][:20]
 sp=S.get(base+'spreads.json',timeout=30).json()
-rep['spreads_type']=type(sp).__name__
-rep['spreads_sample']=json.dumps(sp)[:1500]
-hs={}
-for pg in ['1','2-3','4-5','6-7','8-9','10-11','12-13']:
-    r=S.get(base+f'page/{pg}/hotspots_data.json',timeout=30)
-    try: hs[pg]=r.json()
-    except Exception: hs[pg]={'status':r.status_code,'text':r.text[:200]}
-rep['hotspots_sample']=json.dumps(hs.get('2-3'),ensure_ascii=False)[:3000]
-alltxt=json.dumps(hs,ensure_ascii=False)
-rep['gratis']=[m.group(0) for m in re.finditer(r'.{0,150}(gratis|\d\s?\+\s?\d|za 1 z).{0,150}',alltxt,re.I)][:25]
-json.dump(rep,open('out14/report.json','w'),ensure_ascii=False,indent=1)
+pages=[]
+for s_ in sp:
+    for p in s_['pages']: pages.append(p)
+rep['n_pages']=len(pages); rep['page_keys']=list(pages[0].keys())
+hits=[]
+for i,p in enumerate(pages,1):
+    u='https://view.publitas.com'+p['images']['at1600'] if p['images']['at1600'].startswith('/') else p['images']['at1600']
+    try:
+        im=Image.open(io.BytesIO(S.get(u,timeout=60).content)).convert('L')
+    except Exception as e:
+        rep.setdefault('img_err',[]).append([u,str(e)[:100]]); continue
+    t=pytesseract.image_to_string(im,lang='pol+eng',config='--psm 11').lower().replace('\n',' ')
+    m=[x.group(0) for x in re.finditer(r'.{0,50}(grat[i1l]s|\d\s?\+\s?\d|za\s*1\s*z|1\s*gr).{0,50}',t)]
+    if m: hits.append([i,m[:6]])
+    if i==1: rep['img_url_example']=u; rep['img_size']=im.size
+rep['hits']=hits
+json.dump(rep,open('out15/report.json','w'),ensure_ascii=False,indent=1)
