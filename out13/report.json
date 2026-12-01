@@ -1,0 +1,214 @@
+{
+ "cards": {
+  "havemore": [
+   "<label class=\"styles_productListCount__XMcAo styles_mobileLabel__xuoeQ\">68<!-- --> <!-- -->produktów</label>",
+   "<div class=\"RowProductTiles_rowProductTiles__Oc_GO \" style=\"grid-template-columns: repeat(3, 1fr);\"><div class=\"ProductTile_tile__QRSVQ ProductTile_bt__2vNVo ProductTile_br__DPbTD ProductTile_bb__OBVmd ProductTile_bl__gMZBG \" data-testid=\"product-container\" data-track=\"product-tile\"><div><div class=\"HeaderSection_headerSection__oHxwl\"><div class=\"HeaderSection_badgesSection__GB3u9\"><span class=\"styles_badge__v_uQh styles_haveMore__COM_8\"><span>MAM WIĘCEJ</span></span><span class=\"styles_badge__v_uQh styles_rossmann__gHprb\"><span>TYLKO U NAS</span></span></div><button class=\"IconButton_button__CRiwN IconButton_medium__kZtt_ IconButton_neutralRed__rvZPJ IconButton_noHoverActive__j9k6m HeaderSection_favoritesBtn__VU3YM snrs-add-to-fav\" type=\"button\" data-testid=\"product-add-to-favorites-button\" aria-label=\"Dodaj do ulubionych Bella Perfecta Ultra Night podpaski higieniczne, ze skrzydełkami, na noc, Extra Soft 20 szt.\" data-track=\"product-tile-favorite-btn\" data-sku=\"2104579\"><div class=\"IconButton_icon__rPZ1m\"><svg class=\"ui-icon undefined IconLoveItColor_base__vkO8K\" stroke-width=\"1.2\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" overflow=\"visible\" role=\"img\" aria-hidden=\"true\"><path d=\"M11.9999 21.8441L2.4119 11.8441C1.56923 11.0021 1.01306 9.91615 0.822258 8.74029C0.631457 7.56443 0.815714 6.35834 1.3489 5.29309V5.29309C1.75095 4.48921 2.33827 3.79237 3.06244 3.25998C3.78662 2.72759 4.62694 2.37489",
+   "<div class=\"ProductTile_tile__QRSVQ ProductTile_bt__2vNVo ProductTile_br__DPbTD ProductTile_bb__OBVmd ProductTile_bl__gMZBG \" data-testid=\"product-container\" data-track=\"product-tile\"><div><div class=\"HeaderSection_headerSection__oHxwl\"><div class=\"HeaderSection_badgesSection__GB3u9\"><span class=\"styles_badge__v_uQh styles_haveMore__COM_8\"><span>MAM WIĘCEJ</span></span><span class=\"styles_badge__v_uQh styles_rossmann__gHprb\"><span>TYLKO U NAS</span></span></div><button class=\"IconButton_button__CRiwN IconButton_medium__kZtt_ IconButton_neutralRed__rvZPJ IconButton_noHoverActive__j9k6m HeaderSection_favoritesBtn__VU3YM snrs-add-to-fav\" type=\"button\" data-testid=\"product-add-to-favorites-button\" aria-label=\"Dodaj do ulubionych Bella Perfecta Ultra Night podpaski higieniczne, ze skrzydełkami, na noc, Extra Soft 20 szt.\" data-track=\"product-tile-favorite-btn\" data-sku=\"2104579\"><div class=\"IconButton_icon__rPZ1m\"><svg class=\"ui-icon undefined IconLoveItColor_base__vkO8K\" stroke-width=\"1.2\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" overflow=\"visible\" role=\"img\" aria-hidden=\"true\"><path d=\"M11.9999 21.8441L2.4119 11.8441C1.56923 11.0021 1.01306 9.91615 0.822258 8.74029C0.631457 7.56443 0.815714 6.35834 1.3489 5.29309V5.29309C1.75095 4.48921 2.33827 3.79237 3.06244 3.25998C3.78662 2.72759 4.62694 2.37489 5.51415 2.23094C6.40137 2.08699 7.31009 2.15592 8.16544 2.43204C9.0208 2.70815 9.7983 3.18356 10.43",
+   "<div class=\"Rating_xSmall__EPfMn Rating_productRatings__t7dwz Rating_scoreWrapper___2byn\" data-testid=\"product-opinions-wrapper\"><svg class=\"ui-icon Rating_star__D461c exceptions-rating\" stroke-width=\"1.2\" width=\" 24\" height=\"24\" viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" overflow=\"visible\" data-testid=\"icon-big-full-star\" role=\"img\" aria-hidden=\"true\"><g clip-path=\"url(#clip0_8796_30103)\"><path d=\"M31.9134 11.6402C31.7742 11.2522 31.5193 10.9163 31.1831 10.6779C30.8469 10.4394 30.4456 10.3099 30.0334 10.3068H21.9134C21.7764 10.3068 21.6427 10.2645 21.5306 10.1858C21.4185 10.107 21.3333 9.99568 21.2867 9.86683L18.3801 1.60016C18.2286 1.22573 17.9687 0.905089 17.6337 0.679396C17.2988 0.453703 16.904 0.333251 16.5001 0.333496C16.0893 0.335463 15.6892 0.464738 15.3549 0.703523C15.0206 0.942308 14.7685 1.27886 14.6334 1.66683L11.7134 9.8935C11.6668 10.0223 11.5817 10.1337 11.4695 10.2124C11.3574 10.2912 11.2238 10.3334 11.0867 10.3335H2.96675C2.55412 10.3347 2.15194 10.4634 1.81537 10.7021C1.47879 10.9408 1.22429 11.2778 1.08675 11.6668C0.954479 12.0514 0.94097 12.4669 1.04797 12.8592C1.15498 13.2516 1.37755 13.6027 1.68675 13.8668L8.59341 19.6002C8.69719 19.6849 8.77304 19.7988 8.8111 19.9273C8.84915 20.0557 8.84763 20.1926 8.80675 20.3202L5.90008 29.0268C5.76319 29.43 5.75851 29.8663 5.88672 30.2722C6.01494 30.6782 6.26936 31.0327 6.61296 31.2841C6.95656 31.5354 7.37142 31.6706 7.79716 31.6699C8.2229 31.6692 8.63731 31.5327 8.98",
+   "<div class=\"ProductTile_tile__QRSVQ ProductTile_bt__2vNVo ProductTile_br__DPbTD ProductTile_bb__OBVmd \" data-testid=\"product-container\" data-track=\"product-tile\"><div><div class=\"HeaderSection_headerSection__oHxwl\"><div class=\"HeaderSection_badgesSection__GB3u9\"><span class=\"styles_badge__v_uQh styles_haveMore__COM_8\"><span>MAM WIĘCEJ</span></span></div><button class=\"IconButton_button__CRiwN IconButton_medium__kZtt_ IconButton_neutralRed__rvZPJ IconButton_noHoverActive__j9k6m HeaderSection_favoritesBtn__VU3YM snrs-add-to-fav\" type=\"button\" data-testid=\"product-add-to-favorites-button\" aria-label=\"Dodaj do ulubionych AA Intymna Help emulsja do higieny intymnej, kojąca, ochrona przed infekcjami 400 ml\" data-track=\"product-tile-favorite-btn\" data-sku=\"2097703\"><div class=\"IconButton_icon__rPZ1m\"><svg class=\"ui-icon undefined IconLoveItColor_base__vkO8K\" stroke-width=\"1.2\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" overflow=\"visible\" role=\"img\" aria-hidden=\"true\"><path d=\"M11.9999 21.8441L2.4119 11.8441C1.56923 11.0021 1.01306 9.91615 0.822258 8.74029C0.631457 7.56443 0.815714 6.35834 1.3489 5.29309V5.29309C1.75095 4.48921 2.33827 3.79237 3.06244 3.25998C3.78662 2.72759 4.62694 2.37489 5.51415 2.23094C6.40137 2.08699 7.31009 2.15592 8.16544 2.43204C9.0208 2.70815 9.7983 3.18356 10.4339 3.81909L11.9999 5.38409L13.5659 3.81909C14.2015 3.18356 14.979 2.70815 15.8343 2.43204C16.6897 2.15592 17.5984 2.08",
+   "<div class=\"Rating_xSmall__EPfMn Rating_productRatings__t7dwz Rating_scoreWrapper___2byn\" data-testid=\"product-opinions-wrapper\"><svg class=\"ui-icon Rating_star__D461c exceptions-rating\" stroke-width=\"1.2\" width=\" 24\" height=\"24\" viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" overflow=\"visible\" data-testid=\"icon-big-full-star\" role=\"img\" aria-hidden=\"true\"><g clip-path=\"url(#clip0_8796_30103)\"><path d=\"M31.9134 11.6402C31.7742 11.2522 31.5193 10.9163 31.1831 10.6779C30.8469 10.4394 30.4456 10.3099 30.0334 10.3068H21.9134C21.7764 10.3068 21.6427 10.2645 21.5306 10.1858C21.4185 10.107 21.3333 9.99568 21.2867 9.86683L18.3801 1.60016C18.2286 1.22573 17.9687 0.905089 17.6337 0.679396C17.2988 0.453703 16.904 0.333251 16.5001 0.333496C16.0893 0.335463 15.6892 0.464738 15.3549 0.703523C15.0206 0.942308 14.7685 1.27886 14.6334 1.66683L11.7134 9.8935C11.6668 10.0223 11.5817 10.1337 11.4695 10.2124C11.3574 10.2912 11.2238 10.3334 11.0867 10.3335H2.96675C2.55412 10.3347 2.15194 10.4634 1.81537 10.7021C1.47879 10.9408 1.22429 11.2778 1.08675 11.6668C0.954479 12.0514 0.94097 12.4669 1.04797 12.8592C1.15498 13.2516 1.37755 13.6027 1.68675 13.8668L8.59341 19.6002C8.69719 19.6849 8.77304 19.7988 8.8111 19.9273C8.84915 20.0557 8.84763 20.1926 8.80675 20.3202L5.90008 29.0268C5.76319 29.43 5.75851 29.8663 5.88672 30.2722C6.01494 30.6782 6.26936 31.0327 6.61296 31.2841C6.95656 31.5354 7.37142 31.6706 7.79716 31.6699C8.2229 31.6692 8.63731 31.5327 8.98"
+  ],
+  "nowa": [
+   "<a class=\"ButtonNew_button__fsaxI ButtonNew_medium__6No4z ButtonNew_secondary__Ra8CS ButtonNew_label__yddU7 FooterTile_desktopOnly__V_4py mt-2 ButtonNew_noHoverActive__bWLl5 ButtonNew_hasUnderline__70M41 nowrap\" href=\"/pomoc/wszystkie-tematy\"><div class=\"ButtonNew_label__yddU7 undefined\">Zobacz więcej</div></a>",
+   "<a class=\"ButtonNew_button__fsaxI ButtonNew_small__x9VcJ ButtonNew_secondary__Ra8CS ButtonNew_label__yddU7 FooterTile_mobileOnly__XUS_h mt-2 ButtonNew_noHoverActive__bWLl5 ButtonNew_hasUnderline__70M41 nowrap\" href=\"/pomoc/wszystkie-tematy\"><div class=\"ButtonNew_label__yddU7 undefined\">Zobacz więcej</div></a>",
+   "<div class=\"FooterExplore_tiles__AOCJ8\"><div class=\"FooterExplore_tile__yaEJ5\"><div class=\"bg-base-0 rounded p-3 h-100\"><h3 class=\"FooterTile_title__EwhyE\">Gazetka i magazyn Rossmann. Moja Drogeria</h3><div class=\"flex g-3 LeafletAndMagazine_cardContent__TUhyb\"><a href=\"/gazetka\" class=\"LeafletAndMagazine_frame__oOyXY\" aria-label=\"Otwórz najnowszą gazetkę Rossmann\"><img src=\"https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/cover_page.jpg?ts=1795696645&amp;size=at800\" class=\"LeafletAndMagazine_cover__NmTli\" alt=\"Najnowsza gazetka Rossmann\" loading=\"lazy\" width=\"85\" height=\"140\"></a><a href=\"/gazetka/nowy-magazyn-moja-drogeria\" aria-label=\"Otwórz magazyn Rossmann. Moja Drogeria\" data-testid=\"footer-my-drugstore-magazine-link\" class=\"LeafletAndMagazine_frame__oOyXY\"><img src=\"https://gazetka.rossmann.pl/rossmann-moja-drogeria/cover_page.jpg?ts=1794839719&amp;size=at800\" class=\"LeafletAndMagazine_cover__NmTli\" alt=\"Magazyn Rossmann. Moja Drogeria\" loading=\"lazy\" width=\"101\" height=\"140\"></a></div></div></div><div class=\"FooterExplore_tile__yaEJ5\"><div class=\"bg-base-0 rounded p-3 relative h-100 Work_content__PzCoB\"><strong class=\"uppercase rounded-sm text-2xsmall success-600 bg-success-50 mt-n2 absolute top\" style=\"padding:3px 4px\">nowe oferty pracy</strong><h3 class=\"FooterTile_title__EwhyE\">Dołącz do zespołu Rossmanna!</h3><img class=\"Work_image___DxFa\" src=\"https://ros-prd-common-s3-cdn-lv8ij9.rossmann.pl/_next/static/media/firstly-human.b007be1",
+   "<div class=\"FooterExplore_tile__yaEJ5\"><div class=\"bg-base-0 rounded p-3 h-100\"><h3 class=\"FooterTile_title__EwhyE\">Gazetka i magazyn Rossmann. Moja Drogeria</h3><div class=\"flex g-3 LeafletAndMagazine_cardContent__TUhyb\"><a href=\"/gazetka\" class=\"LeafletAndMagazine_frame__oOyXY\" aria-label=\"Otwórz najnowszą gazetkę Rossmann\"><img src=\"https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/cover_page.jpg?ts=1795696645&amp;size=at800\" class=\"LeafletAndMagazine_cover__NmTli\" alt=\"Najnowsza gazetka Rossmann\" loading=\"lazy\" width=\"85\" height=\"140\"></a><a href=\"/gazetka/nowy-magazyn-moja-drogeria\" aria-label=\"Otwórz magazyn Rossmann. Moja Drogeria\" data-testid=\"footer-my-drugstore-magazine-link\" class=\"LeafletAndMagazine_frame__oOyXY\"><img src=\"https://gazetka.rossmann.pl/rossmann-moja-drogeria/cover_page.jpg?ts=1794839719&amp;size=at800\" class=\"LeafletAndMagazine_cover__NmTli\" alt=\"Magazyn Rossmann. Moja Drogeria\" loading=\"lazy\" width=\"101\" height=\"140\"></a></div></div></div>",
+   "<h3 class=\"FooterTile_title__EwhyE\">Gazetka i magazyn Rossmann. Moja Drogeria</h3>",
+   "<div class=\"FooterExplore_tile__yaEJ5\"><div class=\"bg-base-0 rounded p-3 relative h-100 Work_content__PzCoB\"><strong class=\"uppercase rounded-sm text-2xsmall success-600 bg-success-50 mt-n2 absolute top\" style=\"padding:3px 4px\">nowe oferty pracy</strong><h3 class=\"FooterTile_title__EwhyE\">Dołącz do zespołu Rossmanna!</h3><img class=\"Work_image___DxFa\" src=\"https://ros-prd-common-s3-cdn-lv8ij9.rossmann.pl/_next/static/media/firstly-human.b007be1b.webp\" width=\"202\" height=\"93\" alt=\"Grupa trzech osób z podpisem - po pierwsze ludzie.\" loading=\"lazy\"><a class=\"ButtonNew_button__fsaxI ButtonNew_medium__6No4z ButtonNew_secondary__Ra8CS ButtonNew_label__yddU7 FooterTile_desktopOnly__V_4py ButtonNew_noHoverActive__bWLl5 ButtonNew_hasUnderline__70M41 nowrap\" href=\"https://kariera.rossmann.pl\" target=\"_blank\" rel=\"noreferrer\"><div class=\"ButtonNew_label__yddU7 undefined\">Zobacz oferty pracy</div></a><a class=\"ButtonNew_button__fsaxI ButtonNew_small__x9VcJ ButtonNew_secondary__Ra8CS ButtonNew_label__yddU7 FooterTile_mobileOnly__XUS_h ButtonNew_noHoverActive__bWLl5 ButtonNew_hasUnderline__70M41 nowrap\" href=\"https://kariera.rossmann.pl\" target=\"_blank\" rel=\"noreferrer\"><div class=\"ButtonNew_label__yddU7 undefined\">Zobacz oferty pracy</div></a></div></div>"
+  ]
+ },
+ "havemore": {
+  "url": "https://www.rossmann.pl/produkty?Statuses=haveMore",
+  "title": "Wszystkie produkty | Drogeria Rossmann.pl",
+  "len": 5590,
+  "gratis": [],
+  "links": [
+   "/gazetka",
+   "/gazetka/nowy-magazyn-moja-drogeria",
+   "/produkty",
+   "/produkty?Page=2&Statuses=haveMore",
+   "/produkty?Statuses=mega",
+   "/produkty?Statuses=premiere&Page=1&PageSize=96&SortOrder=newestFirst",
+   "/promocje",
+   "/rejestracja?returnUrl=https://www.rossmann.pl/produkty?Statuses=haveMore&PageSize=96",
+   "https://www.rossmann.pl/produkty?Campaign=ZESTAWY%20PREZENTOWE&SpecialCampaigns=e30177dd-b322-4937-969e-cce26411fa6e",
+   "https://www.rossmann.pl/produkty?Discounts=mega",
+   "https://www.rossmann.pl/produkty?Order=newestFirst&Statuses=premiere",
+   "https://www.rossmann.pl/produkty?Statuses=haveMore",
+   "https://www.rossmann.pl/produkty?Statuses=onlyOnline",
+   "https://www.rossmann.pl/produkty?Statuses=rossmann"
+  ],
+  "reqs": [
+   [
+    200,
+    "document",
+    "https://www.rossmann.pl/produkty",
+    "text/html; charset=utf-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/products/v4/api/Products/filters",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/cdn-cgi/challenge-platform/h/g/jsd/oneshot/b9d4778be3d9/0.6103928808401786:1796114130:wVOaOni_m8YgqGO3PlzW0XnEwcL9XXhjmsym0uJH__4/a63116",
+    "text/plain; charset=UTF-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/productscatalog/api/v1/Catalog",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/availability/shops/3003/availability",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/availability/shops/products/stocks",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://pagead2.googlesyndication.com/ccm/collect",
+    ""
+   ],
+   [
+    200,
+    "fetch",
+    "https://gtm.rossmann.pl/g/collect",
+    "text/plain"
+   ],
+   [
+    200,
+    "fetch",
+    "https://gtm.rossmann.pl/g/collect",
+    "text/plain"
+   ]
+  ],
+  "text": "Czas dostawy może się wydłużyć. Zrobimy wszystko, by zakupy dotarły do Ciebie jak najszybciej.\n\nPrzejdź do treści\nPobierz Apkę!\nPROMOCJE\nGAZETKA\n💄 PRZYMIERZ MAKIJAŻ\n✨ K-BEAUTY\n🎁 ZESTAWY\n🎄 ŚWIĘTA\nMEGA!\nMAM WIĘCEJ\nNOWE\nTYLKO U NAS\nTYLKO ONLINE\nWszystkie kategorie\nMakijaż i paznokcie\nPielęgnacja i higiena\nWłosy\nMężczyzna\nPerfumy\nDziecko\nŻywność\nZdrowie\nZwierzęta\nDom i ogród\nLifestyle\nFoto\nWszystkie kategorie\nWszystkie kategorie\nMakijaż i paznokcie8\nPielęgnacja i higiena43\nWłosy15\nMężczyzna4\nDom i ogród1\nLifestyle2\nWszystkie produkty\nPolecane\n1\nPromocje\nCena\nMarka\nSkładniki\nWłaściwości\nPrzeznaczenie\nDla kogo\nPokaż więcej filtrów\nMam więcej\nWyczyść filtry\n68 PRODUKTÓW\nSortowanie domyślnie\nMAM WIĘCEJ\nTYLKO U NAS\n4,9\nBella Perfecta Ultra Night\npodpaski higieniczne, ze skrzydełkami, na noc, Extra Soft 20 szt.\n6,99 zł\n1 szt. = 0,35 zł\nSprawdź dostępność w drogerii\nMAM WIĘCEJ\n4,9\nAA Intymna Help\nemulsja do higieny intymnej, kojąca, ochrona przed infekcjami 400 ml\n16,99 zł\n100 ml = 4,25 zł\nSprawdź dostępność w drogerii\nMAM WIĘCEJ\nTYLKO U NAS\n4,9\nBielenda Skin Clinic Professional Kwas Hialuronowy\nserum do twarzy, nawilżająco-kojące, na dzień i na noc 45 ml\n25,49 zł\n100 ml = 56,64 zł\nNajniższa cena: 31,99 zł\nSprawdź dostępność w drogerii\nMAM WIĘCEJ\n4,7\nEveline Cosmetics Nail Therapy Professional 6w1 Care & Colour\nodżywka do paznokci, 6w1, nadająca kolor, Pink 8 ml\n13,99 zł\n100 ml = 174,88 zł\nSprawdź dostępność w drogerii\nMAM WIĘCEJ\n4,8\nNo36 Do Stóp\nspray do butów i stóp, neutralizujący ni"
+ },
+ "nowa": {
+  "url": "https://www.rossmann.pl/gazetka/nowa-gazetka",
+  "title": "Gazetka Rossmann 26 listopada - 2 grudnia",
+  "len": 1582,
+  "gratis": [],
+  "links": [
+   "/gazetka",
+   "/gazetka/nowy-magazyn-moja-drogeria",
+   "/produkty",
+   "/produkty?Statuses=mega",
+   "/produkty?Statuses=premiere&Page=1&PageSize=96&SortOrder=newestFirst",
+   "/promocje",
+   "/rejestracja?returnUrl=https://www.rossmann.pl/gazetka/nowa-gazetka",
+   "https://www.rossmann.pl/gazetka/katalog-swiateczny",
+   "https://www.rossmann.pl/produkty?Campaign=ZESTAWY%20PREZENTOWE&SpecialCampaigns=e30177dd-b322-4937-969e-cce26411fa6e",
+   "https://www.rossmann.pl/produkty?Discounts=mega",
+   "https://www.rossmann.pl/produkty?Order=newestFirst&Statuses=premiere",
+   "https://www.rossmann.pl/produkty?Statuses=haveMore",
+   "https://www.rossmann.pl/produkty?Statuses=onlyOnline",
+   "https://www.rossmann.pl/produkty?Statuses=rossmann"
+  ],
+  "reqs": [
+   [
+    200,
+    "document",
+    "https://www.rossmann.pl/gazetka/nowa-gazetka",
+    "text/html; charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://pagead2.googlesyndication.com/ccm/collect",
+    ""
+   ],
+   [
+    200,
+    "fetch",
+    "https://gtm.rossmann.pl/g/collect",
+    "text/plain"
+   ],
+   [
+    200,
+    "document",
+    "https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/",
+    "text/html; charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://o23229.ingest.sentry.io/api/5518230/envelope/",
+    "application/json"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/webdashboards/api/web/cards/home",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://gtm.rossmann.pl/g/collect",
+    "text/plain"
+   ],
+   [
+    200,
+    "fetch",
+    "https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/spreads.json",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://o23229.ingest.sentry.io/api/5518230/envelope/",
+    "application/json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://o23229.ingest.sentry.io/api/5518230/envelope/",
+    "application/json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/page/4-5/hotspots_data.json",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/page/2-3/hotspots_data.json",
+    "application/json; charset=utf-8"
+   ],
+   [
+    204,
+    "fetch",
+    "https://www.google-analytics.com/g/collect",
+    "text/plain"
+   ],
+   [
+    200,
+    "fetch",
+    "https://gazetka.rossmann.pl/gazetka-rossmann-26-listopada-2-grudnia-xgogk84mezoo/page/1/hotspots_data.json",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://gtm.rossmann.pl/g/collect",
+    "text/plain"
+   ]
+  ],
+  "text": "Czas dostawy może się wydłużyć. Zrobimy wszystko, by zakupy dotarły do Ciebie jak najszybciej.\n\nPrzejdź do treści\nPobierz Apkę!\nPROMOCJE\nGAZETKA\n💄 PRZYMIERZ MAKIJAŻ\n✨ K-BEAUTY\n🎁 ZESTAWY\n🎄 ŚWIĘTA\nMEGA!\nMAM WIĘCEJ\nNOWE\nTYLKO U NAS\nTYLKO ONLINE\nWszystkie kategorie\nMakijaż i paznokcie\nPielęgnacja i higiena\nWłosy\nMężczyzna\nPerfumy\nDziecko\nŻywność\nZdrowie\nZwierzęta\nDom i ogród\nLifestyle\nFoto\nGazetka Rossmann 26 listopada - 2 grudnia\nstopka\n\nBezpieczna płatność\n\nDarmowa dostawa od 199 zł\n\nOdbiór w ponad 2000 drogerii\n\n14 dni na zwrot zakupów\n\nZapisz się na newsletter!\n\nLubisz być na bieżąco? Kliknij w przycisk i zapisz się do newslettera.\n\nDołączam!\nZnajdź nas również na:\nZakupy\nZnajdź drogerię\nKarta podarunkowa\nCzyściochowo\nAplikacja mobilna\nRossmann PL i Klub\nDrogeria internetowa\nMarki\nObsługa klienta\nFAQ\nPomoc\nDostawa\nPłatność\nZwroty i reklamacje\nDostępność usług\nKontakt\nRossmann\nO firmie\nKariera\nCSR\nEkspansja\nBiuro prasowe\nZłóż ofertę\nInspiracje\nNasze oznaczenia\nNowe\nMega\nMam więcej\nPomagamy jak umiemy\nInformacje prawne\nRegulaminy\nPolityka plików cookie\nPolityka prywatności\nLista plików cookies\nUstawienia plików cookies\nPunkt kontaktowy/Point\nof contact DSA\nPrzydatne informacje\nJak złożyć zamówienie?\nJakie są formy i koszty dostawy?\nJak opłacić zamówienie?\nZobacz więcej\nGazetka i magazyn Rossmann. Moja Drogeria\nNOWE OFERTY PRACY\nDołącz do zespołu Rossmanna!\nZobacz oferty pracy\nZakupy stają się prostsze z aplikacją Rossmann PL\nMetody płatności\nNasi dostawcy\nDostępność:\nRegulamin "
+ }
+}
