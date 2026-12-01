@@ -1,0 +1,149 @@
+{
+ "promocje": {
+  "url": "https://www.rossmann.pl/promocje",
+  "title": "Promocje Rossmann | Kosmetyki, perfumy i inne w niższych cenach",
+  "len": 10135,
+  "gratis": [],
+  "links": [
+   "/gazetka",
+   "/gazetka/nowy-magazyn-moja-drogeria",
+   "/produkty",
+   "/produkty?Statuses=mega",
+   "/produkty?Statuses=premiere&Page=1&PageSize=96&SortOrder=newestFirst",
+   "/promocje",
+   "/promocje?Page=2",
+   "/rejestracja?returnUrl=https://www.rossmann.pl/promocje",
+   "https://www.rossmann.pl/produkty?Campaign=ZESTAWY%20PREZENTOWE&SpecialCampaigns=e30177dd-b322-4937-969e-cce26411fa6e",
+   "https://www.rossmann.pl/produkty?Discounts=mega",
+   "https://www.rossmann.pl/produkty?Order=newestFirst&Statuses=premiere",
+   "https://www.rossmann.pl/produkty?Statuses=haveMore",
+   "https://www.rossmann.pl/produkty?Statuses=onlyOnline",
+   "https://www.rossmann.pl/produkty?Statuses=rossmann"
+  ],
+  "reqs": [
+   [
+    200,
+    "document",
+    "https://www.rossmann.pl/promocje",
+    "text/html; charset=utf-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/cdn-cgi/challenge-platform/h/g/jsd/oneshot/b9d4778be3d9/0.6103928808401786:1796114130:wVOaOni_m8YgqGO3PlzW0XnEwcL9XXhjmsym0uJH__4/a63112",
+    "text/plain; charset=UTF-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/availability/shops/3003/availability",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/webdashboards/api/web/cards/home",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/availability/shops/products/stocks",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/productscatalog/api/v1/Catalog",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/products/v4/api/Products/filters",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/availability/shops/3003/availability",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://pagead2.googlesyndication.com/ccm/collect",
+    ""
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.rossmann.pl/availability/shops/products/stocks",
+    "application/json; charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://gtm.rossmann.pl/g/collect",
+    "text/plain"
+   ],
+   [
+    200,
+    "fetch",
+    "https://gtm.rossmann.pl/g/collect",
+    "text/plain"
+   ]
+  ],
+  "text": "Czas dostawy może się wydłużyć. Zrobimy wszystko, by zakupy dotarły do Ciebie jak najszybciej.\n\nPrzejdź do treści\nPobierz Apkę!\nPROMOCJE\nGAZETKA\n💄 PRZYMIERZ MAKIJAŻ\n✨ K-BEAUTY\n🎁 ZESTAWY\n🎄 ŚWIĘTA\nMEGA!\nMAM WIĘCEJ\nNOWE\nTYLKO U NAS\nTYLKO ONLINE\nWszystkie kategorie\nMakijaż i paznokcie\nPielęgnacja i higiena\nWłosy\nMężczyzna\nPerfumy\nDziecko\nŻywność\nZdrowie\nZwierzęta\nDom i ogród\nLifestyle\nFoto\nReklama\nŚwięta coraz bliżej, czas pomyśleć o prezentach dla najbliższych\nKupuję\nKup i podaruj doskonałe maszynki do golenia BIC\nTYLKO U NAS\n4,8\nBiC Hybrid 4 Flex\nmaszynka do golenia dla mężczyzn, 1 rączka + 3 wkłady, 4 ostrzowa 1 szt.\n25,99 zł\n1 szt. = 25,99 zł\nSprawdź dostępność w drogerii\n4,8\nBiC Hybrid 5 Flex\nmaszynka do golenia dla mężczyzn, 1 rączka + 2 wkłady, 5 ostrzowa 1 szt.\n24,99 zł\n1 szt. = 24,99 zł\nSprawdź dostępność w drogerii\n4,6\nBiC Hybrid 3 Flex\nmaszynka do golenia dla mężczyzn, 1 rączka + 4 wkłady, 3 ostrzowa 1 szt.\n24,99 zł\n1 szt. = 24,99 zł\nSprawdź dostępność w drogerii\n\nWidoczne pozycje 1–3 z 3\n\nWszystkie kategorie\nWszystkie kategorie\nMakijaż i paznokcie1985\nPielęgnacja i higiena2241\nWłosy672\nMężczyzna408\nPerfumy212\nDziecko522\nŻywność696\nZdrowie151\nZwierzęta152\nDom i ogród1490\nLifestyle770\nKolekcje limitowane1513\nWszystkie promocje\nPolecane\nCena\nMarka\nKolor\nWłaściwości\nDla kogo\nSkładniki\nPrzeznaczenie\nPokaż więcej filtrów\n8397 PRODUKTÓW\nSortowanie domyślnie\nTYLKO U NAS\n4,1\nFluff Ms Claus' Bakery\nzestaw kosmetyków dla kobiet, peeling do ciała 170ml + balsam do ciała 150ml + w"
+ },
+ "gazetka": {
+  "url": "https://www.rossmann.pl/gazetka",
+  "title": "Gazetki i magazyny Rossmann",
+  "len": 1824,
+  "gratis": [],
+  "links": [
+   "/gazetka",
+   "/gazetka/katalog-swiateczny",
+   "/gazetka/nowa-gazetka",
+   "/gazetka/nowy-magazyn-moja-drogeria",
+   "/produkty",
+   "/produkty?Statuses=mega",
+   "/produkty?Statuses=premiere&Page=1&PageSize=96&SortOrder=newestFirst",
+   "/promocje",
+   "/rejestracja?returnUrl=https://www.rossmann.pl/gazetka",
+   "https://www.rossmann.pl/produkty?Campaign=ZESTAWY%20PREZENTOWE&SpecialCampaigns=e30177dd-b322-4937-969e-cce26411fa6e",
+   "https://www.rossmann.pl/produkty?Discounts=mega",
+   "https://www.rossmann.pl/produkty?Order=newestFirst&Statuses=premiere",
+   "https://www.rossmann.pl/produkty?Statuses=haveMore",
+   "https://www.rossmann.pl/produkty?Statuses=onlyOnline",
+   "https://www.rossmann.pl/produkty?Statuses=rossmann"
+  ],
+  "reqs": [
+   [
+    200,
+    "document",
+    "https://www.rossmann.pl/gazetka",
+    "text/html; charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://pagead2.googlesyndication.com/ccm/collect",
+    ""
+   ],
+   [
+    200,
+    "fetch",
+    "https://gtm.rossmann.pl/g/collect",
+    "text/plain"
+   ],
+   [
+    200,
+    "fetch",
+    "https://gtm.rossmann.pl/g/collect",
+    "text/plain"
+   ]
+  ],
+  "text": "Czas dostawy może się wydłużyć. Zrobimy wszystko, by zakupy dotarły do Ciebie jak najszybciej.\n\nPrzejdź do treści\nPobierz Apkę!\nPROMOCJE\nGAZETKA\n💄 PRZYMIERZ MAKIJAŻ\n✨ K-BEAUTY\n🎁 ZESTAWY\n🎄 ŚWIĘTA\nMEGA!\nMAM WIĘCEJ\nNOWE\nTYLKO U NAS\nTYLKO ONLINE\nWszystkie kategorie\nMakijaż i paznokcie\nPielęgnacja i higiena\nWłosy\nMężczyzna\nPerfumy\nDziecko\nŻywność\nZdrowie\nZwierzęta\nDom i ogród\nLifestyle\nFoto\nGazetki i magazyny Rossmann\nW jednym miejscu znajdziesz wszystkie aktualne gazetki i magazyny Rossmann – wydania tematyczne, sezonowe oraz personalizowane.\nKatalog świąteczny Rossmann 26 listopada - 9 grudnia\nGazetka Rossmann 26 listopada - 2 grudnia\nKatalog Rossmann. Moja Drogeria.\nstopka\n\nBezpieczna płatność\n\nDarmowa dostawa od 199 zł\n\nOdbiór w ponad 2000 drogerii\n\n14 dni na zwrot zakupów\n\nZapisz się na newsletter!\n\nLubisz być na bieżąco? Kliknij w przycisk i zapisz się do newslettera.\n\nDołączam!\nZnajdź nas również na:\nZakupy\nZnajdź drogerię\nKarta podarunkowa\nCzyściochowo\nAplikacja mobilna\nRossmann PL i Klub\nDrogeria internetowa\nMarki\nObsługa klienta\nFAQ\nPomoc\nDostawa\nPłatność\nZwroty i reklamacje\nDostępność usług\nKontakt\nRossmann\nO firmie\nKariera\nCSR\nEkspansja\nBiuro prasowe\nZłóż ofertę\nInspiracje\nNasze oznaczenia\nNowe\nMega\nMam więcej\nPomagamy jak umiemy\nInformacje prawne\nRegulaminy\nPolityka plików cookie\nPolityka prywatności\nLista plików cookies\nUstawienia plików cookies\nPunkt kontaktowy/Point\nof contact DSA\nPrzydatne informacje\nJak złożyć zamówienie?\nJakie są formy i koszty dostawy?\nJak opła"
+ }
+}
