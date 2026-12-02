@@ -672,6 +672,8 @@ def stokrotka_name(text: str) -> tuple[str | None, str | None]:
         head = head[: mp.start()]
     name = head.strip(" ,.-–")
     words = name.split()
+    if len(words) < 2 and not pack:
+        return None, None  # pojedyncze słowo bez gramatury to zwykle urwany fragment opisu
     if len(name) < 4 or len(words) > 12 or not any(re.search(r"[A-ZĄĆĘŁŃÓŚŹŻ]{3}", w) for w in words):
         return None, None
     return name, pack
