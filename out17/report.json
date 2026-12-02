@@ -1,0 +1,140 @@
+{
+ "gazetki": {
+  "url": "https://stokrotka.pl/",
+  "title": "Stokrotka - ogólnopolska sieć sklepów",
+  "len": 2149,
+  "text": " Otwórz swój sklep\n \n Kariera\n \n O firmie\n \n Nieruchomości\n \n Nasze marki i usługi\n \n Moja lokalizacja Pobieram...\t\n \n\t\nAPLIKACJA\nOFERTA\nNASZE SKLEPY\nSKLEP ONLINE\nINSPIRACJE\nKONTAKT\n\t\nSprawdź szczegóły!\nSprawdź ofertę!\nSprawdź ofertę!\nSprawdź ofertę!\nSprawdź szczegóły!\nSprawdź ofertę!\nSprawdź ofertę!\nSprawdź ofertę!\nSprawdź ofertę!\nSprawdź szczegóły!\nSprawdź szczegóły!\nSprawdź ofertę!\nSprawdź ofertę!\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n1\n2\nSTOKROTKA - SUPERMARKETY, MARKETY W TWOJEJ OKOLICY!​\n \n \n \nKliknij i sprawdź gazetkę\n\n1-12-2026 r. - 2-12-2026 r.\n\n \n \n\n \n \n\n \nGAZETKA\n \nPROMOCJE W APLIKACJI\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n \n\nDołącz do Newslettera\n\nDowiedz się pierwszy o nowych promocjach!\n\n \nZAPISZ SIĘ >>\n \n \n\t\n \n \nOTWÓRZ SWÓJ SKLEP\n \nKARIERA\n \nNIERUCHOMOŚCI\n \nO FIRMIE\nOFERTA\n\t\nGazetki promocyjne\nAkcje promocyjne\nKonkursy i loterie\nTalony zakupowe\n \n \n\n \n\nO NAS\n\t\nNasze sklepy\nO firmie\nPolityka równych szans i różnorodności\nPolityka Prywatności\nNiemarnowanie żywności\nInformacja o realizowanej strategii podatkowej\nKarty charakterystyki\nButelkomaty\nKONTAKT\nStokrotka Sp. z o.o.\n\nul. Projektowa 1\n\n20-209 Lublin\n\n (81) 746 07 25\nstokrotka@stokrotka.pl\nZOBACZ WIĘCEJ\n\t\nPolityka antykorupcyjna\nAplikacja Nasza Stokrotka - regulamin i obowiązek informacyjny\nOchrona danych osobowych\nRegulamin serwisu\nPOLITYKA ANTYKORUPCYJNA I KODEKS POSTĘPOWANIA DOSTAWCÓW SPÓŁEK GRUPY MAXIMA\n\t\nPolityka zrównoważonego rozwoju\nRegulamin dotyczący pakowania wyrobów garmażeryjnych na wagę\nProcedura zgłoszeń wewnętrznych naruszeń prawa\nBIURO OBSŁUGI KLIENTA\nZwroty towarów przemysłowych\nPytania i odpowiedzi (FAQ)\nKontakt z Biurem Obsługi Klienta\nCopyright © 2026 Stokrotka wszystkie prawa zastrzeżone.\t\n\nW ramach serwisu stosujemy pliki cookies by umożliwić Ci wygodne korzystanie z serwisu. Jeśli nie zmienisz ustawień dotyczących cookies w Twojej przeglądarce, będą one umieszczane na Twoim komputerze. W każdej chwili możesz zmienić swoje ustawienia. Dowiedz się więcej w naszej Polityce Prywatno",
+  "gratis": [],
+  "links": [
+   "http://www.stokrotka.pl/oferta/akcje-promocyjne/pozzi-milano/",
+   "https://mojagazetka.com/gazetka-promocyjna-stokrotka",
+   "https://stokrotka.pl/oferta-rozszerzona/",
+   "https://stokrotka.pl/oferta-rozszerzona/talony-zakupowe/",
+   "https://stokrotka.pl/oferta/",
+   "https://stokrotka.pl/oferta/akcje-promocyjne/",
+   "https://stokrotka.pl/oferta/akcje-promocyjne/lego/",
+   "https://stokrotka.pl/oferta/akcje-promocyjne/pozzi-milano/",
+   "https://stokrotka.pl/oferta/akcje-promocyjne/specjal-tygodnia/",
+   "https://stokrotka.pl/oferta/akcje-promocyjne/zwieger/",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/hity-na-start-1483.html",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/kupon-2x25-zl-1487.html",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/otul-sie-przyjemnoscia-1482.html",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1479.html",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/wyprzedaz-zabawek-1488.html",
+   "https://stokrotka.pl/oferta/karty-podarunkowe/",
+   "https://stokrotka.pl/oferta/konkursy-i-loterie/"
+  ],
+  "iframes": [],
+  "reqs": [
+   [
+    301,
+    "document",
+    "https://www.stokrotka.pl/gazetki",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    301,
+    "document",
+    "https://www.stokrotka.pl/",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    200,
+    "document",
+    "https://stokrotka.pl/",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://vc-service.salesmanago.pl/api/vc.json",
+    "application/json;charset=utf-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://app2.salesmanago.pl/api/r.gif",
+    "image/gif;charset=UTF-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://stokrotka.pl/IAJAX/b0x5V1E0ZS90TW10bjdWcjAzUXRqUDh3d2dMR1dOWU14cVlNLzF3dlNROFNRdDcvenNDQXVzYWMvNHUrVWlNdDUvNzJISXdwUVlsZ3Nwc1JaWUQ1bHphbkw2S3c4bEtVckNyOE9zT3NBdHo",
+    "application/json"
+   ],
+   [
+    504,
+    "xhr",
+    "https://stokrotka.pl/IAJAX/a09FRDk2cG9ybVJBU0l3M1hYZkdsa2pVU0V5UzJDSmdvcHdiWVc1bEo0dFRQcy9PaHA2Z1I0alhuS1g0UDdGOE1FZ2h3VUxoM3JhemFHRUR3OHFrVnBWWEVTZEFxcHc2cENkRUVHdkpEcTd",
+    "text/html"
+   ]
+  ]
+ },
+ "promocje": {
+  "url": "https://stokrotka.pl/",
+  "title": "Stokrotka - ogólnopolska sieć sklepów",
+  "len": 2149,
+  "text": " Otwórz swój sklep\n \n Kariera\n \n O firmie\n \n Nieruchomości\n \n Nasze marki i usługi\n \n Moja lokalizacja Pobieram...\t\n \n\t\nAPLIKACJA\nOFERTA\nNASZE SKLEPY\nSKLEP ONLINE\nINSPIRACJE\nKONTAKT\n\t\nSprawdź szczegóły!\nSprawdź ofertę!\nSprawdź ofertę!\nSprawdź ofertę!\nSprawdź szczegóły!\nSprawdź ofertę!\nSprawdź ofertę!\nSprawdź ofertę!\nSprawdź ofertę!\nSprawdź szczegóły!\nSprawdź szczegóły!\nSprawdź ofertę!\nSprawdź ofertę!\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n1\n2\nSTOKROTKA - SUPERMARKETY, MARKETY W TWOJEJ OKOLICY!​\n \n \n \nKliknij i sprawdź gazetkę\n\n1-12-2026 r. - 2-12-2026 r.\n\n \n \n\n \n \n\n \nGAZETKA\n \nPROMOCJE W APLIKACJI\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n \n\nDołącz do Newslettera\n\nDowiedz się pierwszy o nowych promocjach!\n\n \nZAPISZ SIĘ >>\n \n \n\t\n \n \nOTWÓRZ SWÓJ SKLEP\n \nKARIERA\n \nNIERUCHOMOŚCI\n \nO FIRMIE\nOFERTA\n\t\nGazetki promocyjne\nAkcje promocyjne\nKonkursy i loterie\nTalony zakupowe\n \n \n\n \n\nO NAS\n\t\nNasze sklepy\nO firmie\nPolityka równych szans i różnorodności\nPolityka Prywatności\nNiemarnowanie żywności\nInformacja o realizowanej strategii podatkowej\nKarty charakterystyki\nButelkomaty\nKONTAKT\nStokrotka Sp. z o.o.\n\nul. Projektowa 1\n\n20-209 Lublin\n\n (81) 746 07 25\nstokrotka@stokrotka.pl\nZOBACZ WIĘCEJ\n\t\nPolityka antykorupcyjna\nAplikacja Nasza Stokrotka - regulamin i obowiązek informacyjny\nOchrona danych osobowych\nRegulamin serwisu\nPOLITYKA ANTYKORUPCYJNA I KODEKS POSTĘPOWANIA DOSTAWCÓW SPÓŁEK GRUPY MAXIMA\n\t\nPolityka zrównoważonego rozwoju\nRegulamin dotyczący pakowania wyrobów garmażeryjnych na wagę\nProcedura zgłoszeń wewnętrznych naruszeń prawa\nBIURO OBSŁUGI KLIENTA\nZwroty towarów przemysłowych\nPytania i odpowiedzi (FAQ)\nKontakt z Biurem Obsługi Klienta\nCopyright © 2026 Stokrotka wszystkie prawa zastrzeżone.\t\n\nW ramach serwisu stosujemy pliki cookies by umożliwić Ci wygodne korzystanie z serwisu. Jeśli nie zmienisz ustawień dotyczących cookies w Twojej przeglądarce, będą one umieszczane na Twoim komputerze. W każdej chwili możesz zmienić swoje ustawienia. Dowiedz się więcej w naszej Polityce Prywatno",
+  "gratis": [],
+  "links": [
+   "http://www.stokrotka.pl/oferta/akcje-promocyjne/pozzi-milano/",
+   "https://mojagazetka.com/gazetka-promocyjna-stokrotka",
+   "https://stokrotka.pl/oferta-rozszerzona/",
+   "https://stokrotka.pl/oferta-rozszerzona/talony-zakupowe/",
+   "https://stokrotka.pl/oferta/",
+   "https://stokrotka.pl/oferta/akcje-promocyjne/",
+   "https://stokrotka.pl/oferta/akcje-promocyjne/lego/",
+   "https://stokrotka.pl/oferta/akcje-promocyjne/pozzi-milano/",
+   "https://stokrotka.pl/oferta/akcje-promocyjne/specjal-tygodnia/",
+   "https://stokrotka.pl/oferta/akcje-promocyjne/zwieger/",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/hity-na-start-1483.html",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/kupon-2x25-zl-1487.html",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/otul-sie-przyjemnoscia-1482.html",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1479.html",
+   "https://stokrotka.pl/oferta/gazetki-promocyjne/wyprzedaz-zabawek-1488.html",
+   "https://stokrotka.pl/oferta/karty-podarunkowe/",
+   "https://stokrotka.pl/oferta/konkursy-i-loterie/"
+  ],
+  "iframes": [],
+  "reqs": [
+   [
+    301,
+    "document",
+    "https://www.stokrotka.pl/promocje",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    301,
+    "document",
+    "https://www.stokrotka.pl/",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    200,
+    "document",
+    "https://stokrotka.pl/",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    200,
+    "fetch",
+    "https://app2.salesmanago.pl/api/r.gif",
+    "image/gif;charset=UTF-8"
+   ],
+   [
+    200,
+    "xhr",
+    "https://stokrotka.pl/IAJAX/eXJjdFJkb2FDYlhnQSsvejZEVVV4QUFvY0NLRldOa1RkaExnczd0TWRsTVYvMm9WOGZpWHB4UGwya1N5VGI0VTJEWFRDOVlFejl4SFcxVm9aSm1zM1ZLUTQwaFdOVUhna0U3OENFNHZTb1l",
+    "application/json"
+   ],
+   [
+    200,
+    "xhr",
+    "https://stokrotka.pl/IAJAX/Qk1Sclc0MHdVODVJNG5Sb1drM25CVXJjQWFXby9mRys4NVNMbUJMYjcrdlFNRVpSM0RyZHVqeXlQNjByMExIUmo2UFNHekFoYlpMbVd1STBnNUJHNmRKRWwvS2VmRXQ4VUZMUFVQd05NS1R",
+    "application/json"
+   ]
+  ]
+ }
+}
