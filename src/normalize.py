@@ -35,6 +35,8 @@ def _fold(text: str) -> str:
     t = clean_text(text).lower()
     t = re.sub(r"\bgrat[i1l!|]s\b", "gratis", t)
     t = re.sub(r"\bgra7is\b", "gratis", t)
+    t = re.sub(r"\bgr[o0]tis\b", "gratis", t)
+    t = re.sub(r"najtari?szy|najtarisz", "najtańszy", t)
     return t
 
 
@@ -55,15 +57,73 @@ class Promo:
     paid_qty: int
     free_qty: int
     matched_text: str
+    second_price_grosz: int | None = None   # „drugi za 1 zł”: druga sztuka za tę kwotę (nie gratis)
+    discount_pct: int | None = None         # rabat na JEDNĄ sztukę (≥ 50%), nie na drugi produkt
+
+    @property
+    def kind(self) -> str:
+        if self.discount_pct is not None:
+            return "discount"
+        return "second_for" if self.second_price_grosz is not None else "gratis"
 
     @property
     def label(self) -> str:
+        if self.discount_pct is not None:
+            return f"-{self.discount_pct}%"
+        if self.second_price_grosz is not None:
+            return "DRUGI ZA 1 ZŁ"
         return f"{self.paid_qty}+{self.free_qty} GRATIS"
 
     @property
+    def type_code(self) -> str:
+        if self.discount_pct is not None:
+            return "rabat-50"
+        return "drugi-za-1zl" if self.second_price_grosz is not None else f"{self.paid_qty}+{self.free_qty}"
+
+    @property
     def is_equal(self) -> bool:
-        """Typy główne: 1+1, 2+2, 3+3, 4+4, 5+5."""
-        return self.paid_qty == self.free_qty and 1 <= self.paid_qty <= 5
+        """Typy główne: 1+1, 2+2, 3+3, 4+4, 5+5 (tylko darmowe sztuki)."""
+        return (self.second_price_grosz is None and self.discount_pct is None
+                and self.paid_qty == self.free_qty and 1 <= self.paid_qty <= 5)
+
+
+DISCOUNT_MIN_PCT = 50
+# rabat dotyczący drugiej / kolejnej sztuki albo zakupu wielu sztuk — NIE jest rabatem na produkt
+MULTI_EXCLUDE = re.compile(r"(drug[ia]|trzeci|kolejn|na\s+2\.|2\.\s*produkt|przy\s+zakupie\s+[2-9]|za\s+[2-9]\s*(szt|opak)|"
+                           r"[2-9]\s*(szt|opak)\.?\s*(taniej|za)|w\s+bonach|zwrot|punkt|\d\s*\+\s*\d)", re.I)
+PCT_RE = re.compile(r"(?<![\d,.])(?<!do\s)(?<!do\s-)[-–]?\s?(\d{2})\s?%")
+
+
+def parse_discount(text: str | None, price_grosz: int | None = None, old_grosz: int | None = None,
+                   pct_hint: float | None = None) -> Promo | None:
+    """Rabat ≥ 50% na pojedynczy produkt. Zwraca None dla rabatów na drugi produkt / zakup wielu sztuk,
+    „do -50%” (rabat maksymalny) i gdy procent nie zgadza się z cenami."""
+    t = clean_text(text or "").lower()
+    if MULTI_EXCLUDE.search(t) or re.search(r"\bdo\s*[-–]?\s?\d{2}\s?%", t):
+        return None
+    pct = None
+    if price_grosz and old_grosz and old_grosz > price_grosz > 0:
+        pct = int((Decimal(1) - Decimal(price_grosz) / Decimal(old_grosz)) * 100)  # w dół: bez zawyżania
+    if pct is None and pct_hint is not None:
+        pct = int(pct_hint)
+    if pct is None:
+        m = PCT_RE.search(t)
+        if m and ("taniej" in t or "-" in m.group(0) or "–" in m.group(0) or "rabat" in t):
+            pct = int(m.group(1))
+    if pct is None or pct < DISCOUNT_MIN_PCT or pct > 95:
+        return None
+    return Promo(1, 0, f"-{pct}%", discount_pct=pct)
+
+
+SECOND_FOR_1 = re.compile(r"(drug[il1]\s*(?:tanszy\s*|tańszy\s*)?(?:produkt\s*)?za\s*1(?![,.\d])\s*z[łl1]"
+                          r"|1\s*\+\s*1\s*za\s*1(?![,.\d])\s*z[łl1])", re.I)
+
+
+def parse_second_for(text: str | None) -> Promo | None:
+    """„drugi za 1 zł”, „drugi tańszy produkt za 1 zł”, „1+1 za 1 zł” -> Promo(1, 1, druga sztuka 1,00 zł)."""
+    t = clean_text(text or "").lower()
+    m = SECOND_FOR_1.search(t)
+    return Promo(1, 1, m.group(0), second_price_grosz=100) if m else None
 
 
 ORDINALS = {
@@ -97,7 +157,7 @@ PATTERNS = [
                + r"\s*(?:szt\.?|opak\.?)?\s*(?:gratis|za\s+darmo)"),
 ]
 ORDINAL_RE = re.compile(
-    r"(?:(co)\s+)?(" + "|".join(ORDINALS) + r")\s+(?:produkt\s+|sztuka\s+|opakowanie\s+)?(?:gratis|za\s+darmo)\b"
+    r"(?:(co)\s+)?(" + "|".join(ORDINALS) + r")\s+(?:naj)?(?:tańszy\s+|tanszy\s+)?(?:produkt\s+|sztuka\s+|opakowanie\s+|[a-ząćęłńóśźż]{2,6}\s+[a-ząćęłńóśźż]{2,6}\s+)?(?:gratis|za\s+darmo)\b"
 )
 WORD_RE = re.compile(
     r"kup\s+(" + "|".join(WORDNUM) + r")\s*,?\s*(?:a\s+)?(?:kolejne|następne)\s+(" + "|".join(WORDNUM)
@@ -173,6 +233,19 @@ def compute_pricing(promo: Promo, regular_unit_grosz: int | None = None,
     Jeśli źródło podaje już cenę zestawu (po promocji), NIE dzielimy jej
     ponownie przez rabat — tylko przez liczbę sztuk.
     """
+    if promo.discount_pct is not None:
+        p = regular_unit_grosz
+        d = bundle_grosz
+        if d is None and p is not None:
+            d = int((Decimal(p) * (100 - promo.discount_pct) / 100).quantize(Decimal("1"), rounding=ROUND_HALF_UP))
+        return Pricing(p, d, d, (p - d) if (p is not None and d is not None) else None)
+    if promo.second_price_grosz is not None:
+        if regular_unit_grosz is None or regular_unit_grosz <= promo.second_price_grosz:
+            return Pricing(regular_unit_grosz, None, None, None)
+        p, sp = Decimal(regular_unit_grosz), Decimal(promo.second_price_grosz)
+        bundle = p + sp
+        eff = (bundle / 2).quantize(Decimal("1"), rounding=ROUND_HALF_UP)
+        return Pricing(regular_unit_grosz, int(bundle), int(eff), int(p - sp))
     n, m = promo.paid_qty, promo.free_qty
     total_units = Decimal(n + m)
     if regular_unit_grosz is not None:
@@ -202,7 +275,7 @@ def fmt_pln(grosz: int | None) -> str | None:
 def detect_conditions(text: str) -> dict:
     t = _fold(text)
     loyalty = None
-    if re.search(r"z\s+kart[ąa]|kart[ąa]\s+(moja\s+biedronka|kaufland|lidl)|lidl\s*plus|z\s+aplikacj[ąa]|w\s+aplikacji|kaufland\s+card|moja\s+biedronka", t):
+    if re.search(r"z\s+kart[ąa]|kart[ąa]\s+(moja\s+biedronka|kaufland|lidl)|lidl\s*plus|z\s+aplikacj[ąa]|w\s+aplikacji|zeskanuj\s+aplikacj|kaufland\s+card|moja\s+biedronka|kart[ęe]\s*mb|z\s+kart[ąa]\s+lub\s+apk", t):
         loyalty = True
     coupon = None
     if re.search(r"\bkupon\w*", t):
@@ -243,6 +316,7 @@ def iso_to_warsaw_date(value: str | None) -> date | None:
 def parse_pl_range(text: str, year_hint: int) -> tuple[date | None, date | None]:
     """'od 30.11 do 5.12.2026', '30-11-6-12', '30.11 - 06.12.2026'."""
     t = clean_text(text)
+    t = re.sub(r"\b(pon|wt|śr|czw|pt|sob|ndz|niedz)\.?,?\s*", "", t, flags=re.I)
     m = re.search(r"(\d{1,2})[.\-](\d{1,2})(?:[.\-](\d{4}))?\s*(?:r\.)?\s*(?:-+|–|do)\s*(\d{1,2})[.\-](\d{1,2})(?:[.\-](\d{4}))?", t)
     if not m:
         return None, None

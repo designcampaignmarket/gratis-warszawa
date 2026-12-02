@@ -14,7 +14,7 @@ import re
 
 from .base import Adapter, AdapterResult, RawOffer
 from ..normalize import (clean_text, guess_category, iso_to_warsaw_date,
-                         parse_pl_range, parse_promo, to_grosz)
+                         parse_discount, parse_pl_range, parse_promo, parse_second_for, to_grosz)
 
 API = "https://squid-api.tjek.com/v2"
 DEALER = "acc54D"
@@ -25,9 +25,15 @@ def offer_to_raw(o: dict, catalog: dict) -> RawOffer | None:
     heading = clean_text(o.get("heading"))
     desc = clean_text(o.get("description"))
     evidence = f"{heading} | {desc}"
-    promo = parse_promo(desc) or parse_promo(heading)
+    promo = parse_promo(desc) or parse_promo(heading) or parse_second_for(desc) or parse_second_for(heading)
+    pr = o.get("pricing") or {}
+    pieces = ((o.get("quantity") or {}).get("pieces") or {})
     if not promo:
-        return None
+        if pieces.get("min"):  # cena przy zakupie wielu sztuk — to nie rabat na produkt
+            return None
+        promo = parse_discount(f"{heading} {desc}", to_grosz(pr.get("price")), to_grosz(pr.get("pre_price")))
+        if not promo:
+            return None
     vf = iso_to_warsaw_date(o.get("run_from") or catalog.get("run_from"))
     vt = iso_to_warsaw_date(o.get("run_till") or catalog.get("run_till"))
     yr = vt.year if vt else (vf.year if vf else None)
@@ -36,10 +42,12 @@ def offer_to_raw(o: dict, catalog: dict) -> RawOffer | None:
         if t2:
             vf, vt = (f2 or vf), t2
     reg = None
-    m = re.search(r"cena regularna\s*:?\s*([\d\s]+,\d{2})\s*(?:zł)?\s*za\s*1\s*szt", desc, re.I)
+    if promo.discount_pct is not None:
+        reg = to_grosz(pr.get("pre_price"))
+    m = None if promo.discount_pct is not None else re.search(r"cena regularna\s*:?\s*([\d\s]+,\d{2})\s*(?:zł)?\s*za\s*1\s*szt", desc, re.I)
     if m:
         reg = to_grosz(m.group(1))
-    else:
+    elif promo.discount_pct is None:
         price = (o.get("pricing") or {}).get("price")
         pieces = ((o.get("quantity") or {}).get("pieces") or {})
         # cena za 1 szt. tylko gdy źródło nie wskazuje zakupu wielu sztuk
@@ -63,6 +71,7 @@ def offer_to_raw(o: dict, catalog: dict) -> RawOffer | None:
         source_type="official_structured",
         confidence=0.95 if reg else 0.85,
         regular_unit_grosz=reg,
+        bundle_grosz=to_grosz(pr.get("price")) if promo.discount_pct is not None else None,
         leaflet_id=f"netto-{catalog.get('id')}",
         page_number=int(page) if isinstance(page, int) else None,
         image_url=((o.get("images") or {}).get("view")),

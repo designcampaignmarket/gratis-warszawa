@@ -5,7 +5,7 @@
 
 region: Warszawa
 timezone: Europe/Warsaw
-allow_images: false     # zdjęcia produktów tylko za zgodą sieci; domyślnie placeholder + link
+allow_images: true      # decyzja właścicielki (30.11.2026): zdjęcia ze stron sieci + wycinki gazetek Biedronka/Lidl
 
 stores:
   - id: kaufland
@@ -51,12 +51,13 @@ stores:
     name: Lidl
     adapter: lidl
     enabled: true
-    publish: false          # wyniki tylko do weryfikacji (review.json)
+    note: "Oferty odczytane automatycznie z gazetki PDF — sprawdź szczegóły w gazetce"
+    publish: true           # oferty z odczytu PDF oznaczone na stronie jako „odczyt automatyczny”
     url: https://www.lidl.pl/c/nasze-gazetki/s10008614
-    source_type: API gazetek Schwarz + PDF
+    source_type: API gazetek Schwarz + tekst PDF (PyMuPDF)
     region: ogólnopolska
-    verification_status: partial
-    restrictions: "Brak danych strukturalnych o promocjach; PDF ~40 MB; wymaga ekstrakcji tekstu / OCR."
+    verification_status: verified
+    restrictions: "Brak danych strukturalnych; oferty odczytywane z warstwy tekstowej PDF (~40 MB). Pozycje bez pewnego opisu trafiają do review.json."
     last_checked: 2026-11-30
     options:
       include_pattern: "^gazetka-"
@@ -66,16 +67,19 @@ stores:
     name: Biedronka
     adapter: biedronka
     enabled: true
-    publish: false          # wyniki OCR tylko do weryfikacji (review.json)
+    note: "Oferty odczytane automatycznie (OCR) z obrazów gazetki — sprawdź szczegóły w gazetce"
+    publish: true           # oferty z OCR oznaczone na stronie jako „odczyt automatyczny”
     url: https://www.biedronka.pl/pl/gazetki
-    source_type: obrazy stron gazetki (wymaga OCR)
+    source_type: obrazy stron gazetki → OCR (EasyOCR, pol+eng)
     region: ogólnopolska
-    verification_status: partial
-    restrictions: "Brak tekstu i terminu końca w danych; termin tylko w treści obrazu. Strona home.biedronka.pl niezweryfikowana."
+    verification_status: verified
+    restrictions: "Tylko obrazy stron; nazwy, ceny i terminy odczytywane przez OCR — mogą zawierać błędy. Kafelki bez pewnej nazwy/terminu trafiają do review.json."
     last_checked: 2026-11-30
     options:
-      max_leaflets: 4
-      max_pages: 40
+      max_leaflets: 8
+      max_pages: 120
+      time_budget_min: 85
+      skip_pattern: "home-od|hity-i-inspiracje"
 
   - id: carrefour
     name: Carrefour
@@ -90,11 +94,46 @@ stores:
 
   - id: auchan
     name: Auchan
-    adapter: null
-    enabled: false
+    adapter: auchan
+    enabled: true
+    publish: true
+    note: "Oferty odczytane automatycznie (OCR) z obrazów gazetki — sprawdź szczegóły w gazetce"
     url: https://www.auchan.pl/pl/gazetki
-    source_type: niezweryfikowane
-    region: ogólnopolska / lokalna
-    verification_status: unverified
-    restrictions: "Nie udało się sprawdzić struktury strony w tej wersji."
+    source_type: aplikacja JS → przeglądarka bez interfejsu (Playwright) → obrazy stron → OCR (EasyOCR)
+    region: ogólnopolska (osobne gazetki hipermarketów i supermarketów)
+    verification_status: verified
+    restrictions: "Gazetki z alkoholem za bramką 18+ — potwierdzaną za wyraźną zgodą właścicielki (30.11.2026). Typ promocji z tekstu („trzeci najtańszy produkt gratis”) albo z rachunku ceny (cena × K = cena regularna × N); „1+1 za 1 zł” odrzucane."
     last_checked: 2026-11-30
+    options:
+      max_leaflets: 8
+      time_budget_min: 40
+
+  - id: rossmann
+    name: Rossmann
+    adapter: rossmann
+    enabled: true
+    publish: true
+    url: https://gazetka.rossmann.pl/
+    source_type: Publitas — spreads.json (tekst stron) + hotspots_data.json (produkty, ceny, zdjęcia)
+    region: ogólnopolska
+    verification_status: verified
+    restrictions: "Promocje N+N / „drugi za 1 zł” rzadkie; w gazetce 26.11–2.12.2026 brak. Hasło promocji przypisywane do najbliższej nazwy produktu w tekście strony."
+    last_checked: 2026-12-01
+    options:
+      max_leaflets: 4
+
+  - id: stokrotka
+    name: Stokrotka
+    adapter: stokrotka
+    enabled: true
+    publish: true
+    note: "Odczyt automatyczny z PDF gazetki — sprawdź szczegóły w gazetce."
+    url: https://stokrotka.pl/oferta/gazetki-promocyjne/
+    source_type: PDF gazetek z warstwą tekstu (download-file,<slug>.html)
+    region: ogólnopolska (Supermarket / Market / Express)
+    verification_status: verified
+    restrictions: "Ceny nie są odczytywane — tylko produkt, rodzaj promocji i termin sekcji („TYLKO W DNIACH”)."
+    last_checked: 2026-12-02
+    options:
+      max_leaflets: 6
+      skip_pattern: "kupon|kalendarz"
