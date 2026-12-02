@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-pol >/dev/null
-      - run: pip install requests pillow pytesseract
+      - run: pip install requests pillow pytesseract pymupdf
       - run: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install easyocr
       - run: pip install playwright && python -m playwright install --with-deps chromium
       - run: python probe/probe.py || true
@@ -19,4 +19,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
           git config user.name probe; git config user.email probe@users.noreply.github.com
-          git pull -q --rebase origin probe || true; git add -f out18; git commit -m "probe results" && git push
+          git pull -q --rebase origin probe || true; git add -f out19; git commit -m "probe results" && git push
