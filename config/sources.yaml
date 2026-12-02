@@ -121,3 +121,19 @@ stores:
     last_checked: 2026-12-01
     options:
       max_leaflets: 4
+
+  - id: stokrotka
+    name: Stokrotka
+    adapter: stokrotka
+    enabled: true
+    publish: true
+    note: "Odczyt automatyczny z PDF gazetki — sprawdź szczegóły w gazetce."
+    url: https://stokrotka.pl/oferta/gazetki-promocyjne/
+    source_type: PDF gazetek z warstwą tekstu (download-file,<slug>.html)
+    region: ogólnopolska (Supermarket / Market / Express)
+    verification_status: verified
+    restrictions: "Ceny nie są odczytywane — tylko produkt, rodzaj promocji i termin sekcji („TYLKO W DNIACH”)."
+    last_checked: 2026-12-02
+    options:
+      max_leaflets: 6
+      skip_pattern: "kupon|kalendarz"

@@ -404,3 +404,50 @@ def test_auchan_discount_single_item():
     boxes, w, h = _auchan("p3")
     bat = next(t for t in auchan_offers_from_boxes(boxes, w, h) if t["name"].startswith("Baterie"))
     assert bat["discount_pct"] == 55 and bat["free"] == 0
+
+
+# --- Stokrotka (prawdziwe dane: PDF „Supermarket” 26.11–2.12.2026, lista gazetek 2.12.2026) ---
+
+def _stok_page(n):
+    from src.extract import stokrotka_offers_from_page
+    fx = json.load(open(os.path.join(os.path.dirname(__file__), "fixtures", "stokrotka_pdf_2026-12-02.json"),
+                        encoding="utf-8"))[str(n)]
+    return stokrotka_offers_from_page([Block(*w) for w in fx["words"]], [Block(*b) for b in fx["blocks"]])
+
+
+def test_stokrotka_gratis_and_section_dates():
+    got = {(o["name"], o["promo"].label, o["dates_text"]) for o in _stok_page(6)}
+    assert ("AWOKADO", "1+1 GRATIS", "26-28.11") in got
+    assert ("OLIWA Z OLIWEK EXTRA VIRGIN SPARTA GROVES", "1+1 GRATIS", "30.11-2.12") in got
+    assert len(got) == 5
+
+
+def test_stokrotka_second_for_1zl_and_unequal():
+    got = {(o["name"], o["promo"].label) for o in _stok_page(10)}
+    assert ("ŻEL POD PRYSZNIC, DEZODORANT FA", "DRUGI ZA 1 ZŁ") in got
+    assert ("PIWO TYSKIE GRONIE, 0%", "5+5 GRATIS") in got
+    assert ("PIWO GUBERNIJA", "3+2 GRATIS") in got
+
+
+def test_stokrotka_discount_on_second_item_excluded():
+    # „-50% drugie tańsze”, „-50% trzecia”, „-70% druga tańsza” — rabaty na kolejną sztukę, nie na produkt
+    for n in (42, 60):
+        assert not any(o["promo"].discount_pct for o in _stok_page(n))
+    labels = {(o["name"], o["promo"].label) for o in _stok_page(60)}
+    assert ("PŁYN DO WC DOMESTOS", "1+1 GRATIS") in labels
+
+
+def test_stokrotka_dates_and_leaflet_list():
+    from src.adapters.stokrotka import parse_leaflet_list
+    from src.extract import stokrotka_dates, stokrotka_name
+    assert stokrotka_dates("30.11-2.12", 2026) == (date(2026, 11, 30), date(2026, 12, 2))
+    assert stokrotka_dates("26-28.11", 2026) == (date(2026, 11, 26), date(2026, 11, 28))
+    assert stokrotka_name("1/2 LITRA PIWA ZAWIERA 25 GRAMÓW") == (None, None)
+    assert stokrotka_name("KAWA MIELONA EDUSCHO FAMILY 250 g Gratis nalicza się przy kasie.") == \
+        ("KAWA MIELONA EDUSCHO FAMILY", "250 g")
+    html = open(os.path.join(os.path.dirname(__file__), "fixtures", "stokrotka_lista_2026-12-02.html"),
+                encoding="utf-8").read()
+    ls = {l["slug"]: l for l in parse_leaflet_list(html)}
+    assert ls["supermarket-1479"]["valid_from"] == date(2026, 11, 26)
+    assert ls["supermarket-1479"]["valid_to"] == date(2026, 12, 2)
+    assert "market-1478" in ls and len(ls) == 9

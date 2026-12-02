@@ -608,3 +608,166 @@ def auchan_section_dates(boxes: list[OBox], x: float, y: float, page_w: float, y
         return _d(year, int(m1), int(d1)), _d(year, int(m2), int(d2))
     except ValueError:
         return None, None
+
+
+# --------------------------------------------------------------------------
+# Stokrotka: PDF z warstwą tekstu. Kafelek = opis produktu (WIELKIE LITERY,
+# „500 g; …”, „Gratis nalicza się przy kasie.”) + znaczek „N+N GRATIS” /
+# „drugi tańszy za 1 zł” / „-50%” zwykle pod opisem lub obok zdjęcia.
+# Nagłówki sekcji: „30.11-2.12 TYLKO W DNIACH”, „Od czwartku do soboty • 26-28.11”.
+# --------------------------------------------------------------------------
+
+ST_PLUS = re.compile(r"^([1-9])\+([1-9])$")
+ST_PCT = re.compile(r"^[-–](\d{2})%$")
+ST_SECOND_WORD = re.compile(r"^(drug(?:i|a|ie)|trzeci\w*|czwart\w*|kolejn\w*)$", re.I)
+ST_DATES = re.compile(r"(\d{1,2})(?:\.(\d{1,2}))?\s*[-–]\s*(\d{1,2})\.(\d{1,2})(?!\d)")
+ST_NAME_CUT = re.compile(r";|\s(?:Gratis|Rabat) nalicza|\sNajniższa cena|\sCena nie|\sLimit|\sNie dotyczy|\s[Pp]rzy zakupie|"
+                         r"\s\d+,\d+(?:-\d+,\d+)?\s*zł/")
+ST_PACK = re.compile(r"\s(\d[\d,\-–. x]*\s?(?:g|kg|ml|l|szt\.?|t\.|opak\.?|rolk[ai]|rolek|kaps\.?|tabl\.?)(?:\W.*)?)$", re.I)
+ST_JUNK = re.compile(r"^(SUPERCENA|TYLKO|SPRZEDAŻ|PROMOCJE|PROMOCJA|HITY|CENA|NOWOŚĆ|LIMIT|GRATIS|OD|DO|KUPON|"
+                     r"1/2|LITRA|WWW|OFERTA|ALKOHOL|Z APLIKACJĄ|BEZ APLIKACJI|PRZY|NAJNIŻSZA)\b")
+ST_OK_CHARS = re.compile(r"[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźżÉéÈèÄäÖöÜüÔôÁá0-9\s,.;:%/()&'’!+\-–\"„”*®]")
+_UP_START = re.compile(r"^[A-ZĄĆĘŁŃÓŚŹŻÉÄÖÜ][A-ZĄĆĘŁŃÓŚŹŻÉÄÖÜ’'&!.\-]{2,}")
+
+
+def _readable(t: str) -> bool:
+    t = t.strip()
+    return bool(t) and sum(1 for ch in t if ST_OK_CHARS.match(ch)) / len(t) >= 0.97
+
+
+def _merge_desc_blocks(blocks: list[Block]) -> list[Block]:
+    """Skleja opis rozbity na kilka bloków („PŁYN DO PŁUKANIA,” / „ZAPACHOWE LENOR” / „987 ml; …”)."""
+    bl = sorted(blocks, key=lambda b: (b.y0, b.x0))
+    used, out = set(), []
+    for i, b in enumerate(bl):
+        if i in used:
+            continue
+        cur = Block(b.x0, b.y0, b.x1, b.y1, b.text)
+        while _UP_START.match(clean_text(cur.text)) and ";" not in cur.text and "nalicza" not in cur.text:
+            nxt = next((j for j, c in enumerate(bl) if j not in used and j != i and 0 <= c.y0 - cur.y1 <= 3
+                        and min(c.x1, cur.x1) - max(c.x0, cur.x0) > 0), None)
+            if nxt is None:
+                break
+            c = bl[nxt]
+            used.add(nxt)
+            cur = Block(min(cur.x0, c.x0), cur.y0, max(cur.x1, c.x1), c.y1, cur.text + " " + c.text)
+        out.append(cur)
+    return out
+
+
+def stokrotka_name(text: str) -> tuple[str | None, str | None]:
+    """Opis kafelka -> (nazwa, gramatura). Zwraca (None, None), gdy blok nie wygląda na opis produktu."""
+    t = clean_text(text)
+    if re.match(r"^1/2\s|^\d+\s*(?:/|LITR)", t):
+        return None, None
+    t = re.sub(r"^[\d\s,]+(?=[A-ZĄĆĘŁŃÓŚŹŻ]{3})", "", t)
+    if not _UP_START.match(t) or ST_JUNK.match(t) or not _readable(t[:80]):
+        return None, None
+    m = ST_NAME_CUT.search(t)
+    head = t[: m.start()] if m else t[:90]
+    pack = None
+    mp = ST_PACK.search(head)
+    if mp:
+        pack = mp.group(1).strip(" ,.")
+        head = head[: mp.start()]
+    name = head.strip(" ,.-–")
+    words = name.split()
+    if len(name) < 4 or len(words) > 12 or not any(re.search(r"[A-ZĄĆĘŁŃÓŚŹŻ]{3}", w) for w in words):
+        return None, None
+    return name, pack
+
+
+def _section_dates_text(blocks: list[Block], anchor: Block) -> str | None:
+    """Najbliższy nagłówek z datami NAD znaczkiem (sekcje „TYLKO W DNIACH” obejmują całą szerokość strony)."""
+    cands = [b for b in blocks if b.y0 <= anchor.y0 and ST_DATES.search(b.text)
+             and re.search(r"tylko w dniach|od\s+\w+\s+do\s+\w+|•", b.text, re.I)]
+    if not cands:
+        return None
+    return ST_DATES.search(max(cands, key=lambda b: b.y0).text).group(0)
+
+
+def stokrotka_dates(text: str | None, year: int):
+    """'30.11-2.12' / '26-28.11' -> (date, date)."""
+    from datetime import date as _d
+    m = ST_DATES.search(text or "")
+    if not m:
+        return None, None
+    d1, m1, d2, m2 = m.group(1), m.group(2) or m.group(4), m.group(3), m.group(4)
+    try:
+        y1 = year - 1 if int(m1) > int(m2) else year
+        return _d(y1, int(m1), int(d1)), _d(year, int(m2), int(d2))
+    except ValueError:
+        return None, None
+
+
+def stokrotka_offers_from_page(words: list[Block], blocks: list[Block]) -> list[dict]:
+    """words: słowa strony (PyMuPDF get_text('words')), blocks: bloki tekstu. Zwraca dopasowania."""
+    from .normalize import DISCOUNT_MIN_PCT, Promo
+    ws = sorted(words, key=lambda w: (round(w.y0), w.x0))
+    anchors = []  # (Block, Promo)
+
+    def near_second_word(a: Block, dy: float = 22) -> bool:
+        for w in ws:
+            if ST_SECOND_WORD.match(w.text.strip(".,")) and a.y0 - dy <= w.cy <= a.y1 + 4 \
+                    and w.x0 <= a.x1 + 25 and w.x1 >= a.x0 - 25:
+                return True
+        return False
+
+    for i, w in enumerate(ws):
+        t = w.text.strip()
+        m = ST_PLUS.match(t)
+        if m:
+            g = next((v for v in ws if v is not w and v.text.upper().startswith("GRATIS") and (
+                (w.y0 < v.y0 <= w.y1 + 14 and abs(v.cx - w.cx) <= 40)
+                or (abs(v.cy - w.cy) <= 6 and 0 <= v.x0 - w.x1 <= 15))), None)
+            if g is not None:
+                anchors.append((Block(min(w.x0, g.x0), min(w.y0, g.y0), max(w.x1, g.x1), max(w.y1, g.y1),
+                                      f"{t} GRATIS"), Promo(int(m.group(1)), int(m.group(2)), f"{t} GRATIS")))
+            continue
+        low = t.lower()
+        is_1zl = low in ("za1zł", "1zł") or (low == "1" and i + 1 < len(ws) and ws[i + 1].text.lower().startswith("zł"))
+        if is_1zl:
+            if near_second_word(w, 30):
+                anchors.append((Block(w.x0, w.y0, w.x1, w.y1, "drugi za 1 zł"),
+                                Promo(1, 1, "drugi za 1 zł", second_price_grosz=100)))
+            continue
+        m = ST_PCT.match(t)
+        if m and int(m.group(1)) >= DISCOUNT_MIN_PCT:
+            if near_second_word(w):
+                continue  # „-50% drugie tańsze” — rabat na drugi produkt, nie na sztukę
+            anchors.append((Block(w.x0, w.y0, w.x1, w.y1, t), Promo(1, 0, t, discount_pct=int(m.group(1)))))
+
+    descs = []
+    for b in _merge_desc_blocks(blocks):
+        name, pack = stokrotka_name(b.text)
+        if name:
+            descs.append((b, name, pack))
+    pairs = []
+    for ai, (a, promo) in enumerate(anchors):
+        for di, (b, name, pack) in enumerate(descs):
+            if b.y0 > a.y0:
+                continue  # opis kafelka stoi nad znaczkiem lub na jego wysokości
+            vy = max(0.0, a.y0 - b.y1)
+            hx = max(0.0, b.x0 - a.x1, a.x0 - b.x1)
+            if vy > 200 or hx > 170:
+                continue
+            pairs.append((1.5 * hx + vy, ai, di))
+    out, used_a, used_d = [], set(), set()
+    for score, ai, di in sorted(pairs):
+        if ai in used_a or di in used_d:
+            continue
+        used_a.add(ai)
+        used_d.add(di)
+        a, promo = anchors[ai]
+        b, name, pack = descs[di]
+        if promo.discount_pct is not None and re.search(r"przy zakupie\s+[2-9]|drug[iae]\s+tańsz", b.text, re.I):
+            continue
+        out.append({"promo": promo, "name": name, "pack": pack, "anchor": a.text, "desc": b.text,
+                    "dates_text": _section_dates_text(blocks, a),
+                    "evidence": f"{a.text} | {clean_text(b.text)[:300]}",
+                    "bbox": [min(a.x0, b.x0), min(a.y0, b.y0), max(a.x1, b.x1), max(a.y1, b.y1)]})
+    for ai, (a, promo) in enumerate(anchors):
+        if ai not in used_a:
+            out.append({"promo": promo, "name": None, "pack": None, "anchor": a.text, "desc": None,
+                        "dates_text": _section_dates_text(blocks, a), "evidence": a.text, "bbox": None})
+    return out

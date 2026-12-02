@@ -117,8 +117,10 @@ i prowadzą do konkretnej strony gazetki. Pozycje bez pewnej nazwy lub terminu t
 `site/data/review.json`, a nie na stronę. Pierwszy odczyt Biedronki trwa do ~45 min (limit czasu);
 każda strona jest czytana tylko raz (cache), więc kolejne przebiegi są szybkie.
 **Auchan:** przeglądarka bez interfejsu + OCR (bramka 18+ za zgodą właścicielki).
+**Rossmann:** gazetka Publitas (tekst stron + produkty).
+**Stokrotka:** tekst z PDF gazetek (Supermarket, Market, Express i tematyczne); terminy sekcji „TYLKO W DNIACH” mają pierwszeństwo, ceny — w gazetce.
 **Nieobsługiwane:** Carrefour (brak źródła danych).
-Kolejny etap: Dino, Stokrotka, Żabka, Rossmann, Hebe.
+Kolejny etap: Dino, Żabka, Hebe.
 
 **Wykonane testy:** `pytest` — 66 testów (w tym odczyt kafelków Biedronki z OCR prawdziwych stron i bloków PDF Lidla) (wszystkie typy N+N, synonimy, brak „gratis”,
 fałszywe dopasowania z prawdziwych stron, rabat na drugi produkt, obliczenia i przykład
