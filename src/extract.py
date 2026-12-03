@@ -295,6 +295,53 @@ def _tile_bbox(boxes, g, top, y_end, lim_box, page_w, page_h):
     return [int(max(0, x0)), int(max(0, y0)), int(min(page_w, max(x1, g.x1 + 0.1 * page_w))), int(min(page_h, max(y1, g.y1 + 0.05 * page_h)))]
 
 
+BIED_DESC = re.compile(r"^[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]{2,}[a-ząćęłńóśźż\s,'’.\-]*")
+BIED_DESC_JUNK = re.compile(r"^(limit|cena|najta|tańsz|tansz|miesz|dowol|oferta|kup|przy|każd|kazd|teraz|tylko|od\b|do\b|"
+                            r"codzien|biedronk|super|nowo|hit|zobacz|sprawd|aplik|karta|moja|wybran|różne|rozne)", re.I)
+UP_STOP = re.compile(STOP_WORDS.pattern.replace("produkt|", ""), re.I)
+PACK_ONLY = re.compile(r"^\s*\d+([.,]\d+)?\s?(ml|g|l|kg|szt\.?)\s*$", re.I)
+
+
+def _bied_fallback_name(cell, g, top, page_w, page_h):
+    """Nazwa, gdy pod znaczkiem nie ma nagłówka WIELKIMI LITERAMI.
+
+    1) nagłówek WIELKIMI LITERAMI nad znaczkiem / obok niego („SOK JABŁKOWY | RIVIVA 1L”),
+    2) opis drobnym drukiem z gramaturą („Śledzik na raz Lisner; 100g”) — napisy z opakowań
+       na zdjęciach (bez gramatury) są pomijane.
+    """
+    good = [o for o in cell if o.conf >= 0.3]
+    ups = [o for o in good if o.conf >= 0.5 and _is_upper_name(o.text) and o.y0 <= g.y1 + 0.01 * page_h
+           and o.h < 0.035 * page_h and not UP_STOP.search(o.text)
+           and not re.search(r"rodzaj|\b(od|do)\b\s*\d|taniej|%|^\W*(e|em|mo|moj)\W|produkty?\s*grat|^\W*polsk",
+                             o.text, re.I)
+           and not JUNK_NAME.search(clean_text(o.text)) and len(re.sub(r"\W", "", o.text)) >= 4]
+    upper_name = None
+    grp = _aligned_group(ups, 2.2)
+    if grp:
+        name = re.sub(r"\*+", "", " ".join(clean_text(o.text) for o in grp))
+        name = re.sub(r"\s+([,;:])", r"\1", re.sub(r"\s+", " ", name)).strip(" ,;:|")
+        if re.fullmatch(r"WSZYSTKIE|PRODUKTY|WSZYSTKIE PRODUKTY", name):
+            name = ""
+        if plausible_name(name) and len(name) >= 6:
+            if len(name.split()) >= 2:
+                return name
+            upper_name = name  # pojedynczy wyraz (np. „STRONG”) — wolimy opis z gramaturą, jeśli jest
+    desc = [o for o in good if BIED_DESC.match(clean_text(o.text)) and not BIED_DESC_JUNK.match(clean_text(o.text))
+            and not STOP_WORDS.search(o.text) and len(re.findall(r"[a-ząćęłńóśźż]", o.text)) >= 4
+            and o.h < 0.03 * page_h]
+    for first in sorted(desc, key=lambda o: o.y0):
+        parts = [clean_text(first.text)]
+        nxt = [o for o in good if o is not first and abs(o.x0 - first.x0) <= 25
+               and 0 < o.y0 - first.y0 <= 1.9 * max(first.h, 14)
+               and not STOP_WORDS.search(o.text) and not BIED_DESC_JUNK.match(clean_text(o.text))
+               and not PRICE_RE.search(o.text.replace(" ", ""))]
+        if nxt:
+            parts.append(clean_text(min(nxt, key=lambda o: o.y0).text))
+        name = re.sub(r"\s+", " ", " ".join(parts)).strip(" ,;:|")
+        if re.search(r"\d\s?(g|ml|l|kg)\b|\d+x\d|rolk|na wagę|szt", name, re.I) and plausible_name(name):
+            return re.sub(r"\s*(przed\s*obni\S*|/).*$", "", name).strip(" ,;:")
+    return upper_name
+
 def _bied_tile(boxes, g, top, page_w, page_h, min_h):
     """Szczegóły kafelka Biedronki od kotwicy g (słowo „GRATIS” albo „DRUGI ZA”)."""
     # granice kafelka: kolumna znaczka; dół = następny znaczek „GRATIS” poniżej albo +30% strony
@@ -327,6 +374,8 @@ def _bied_tile(boxes, g, top, page_w, page_h, min_h):
         name = None  # nagłówek bez „WSZYSTKIE” bywa elementem dekoracji — nie zgadujemy
     if name and not plausible_name(name):
         name = None
+    if name is None:
+        name = _bied_fallback_name(cell, g, top, page_w, page_h)
     cell_text = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: (round(o.y0 / 12), o.x0)))
     lim_box = next((o for o in cell if re.search(r"limit", o.text, re.I) and o.y0 > g.y1), None)
     y_lim = lim_box.y0 if lim_box else y_end

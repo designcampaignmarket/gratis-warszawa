@@ -451,3 +451,26 @@ def test_stokrotka_dates_and_leaflet_list():
     assert ls["supermarket-1479"]["valid_from"] == date(2026, 11, 26)
     assert ls["supermarket-1479"]["valid_to"] == date(2026, 12, 2)
     assert "market-1478" in ls and len(ls) == 9
+
+
+def _bied_names_0312():
+    from src.adapters.leaflet_ocr import _badge_lookup
+    d = json.load(open(os.path.join(FX, "biedronka_ocr_2026-12-03.json"), encoding="utf-8"))["pages"]
+    out = {}
+    for c in d.values():
+        boxes = [OBox(*b) for b in c["boxes"]]
+        bm, dg = c.get("badges", {}), c.get("digits", {})
+        for t in biedronka_offers_from_boxes(
+                boxes, c["w"], c["h"],
+                read_badge=lambda x0, y0, x1, y1, _b=boxes, _m=bm: _badge_lookup(_b, _m, x0, y0, x1, y1),
+                read_digits=lambda x0, y0, x1, y1, _d=dg: _d.get(f"{x0},{y0},{x1},{y1}")):
+            out[t["name"]] = (t["paid"], t["free"])
+    return out
+
+
+def test_biedronka_names_above_badge_and_small_print():
+    # prawdziwe strony z 3.12.2026: nazwa nad znaczkiem albo tylko w opisie drobnym drukiem
+    names = _bied_names_0312()
+    assert names.get("SOK JABŁKOWY RIVIVA 1L") == (4, 2)
+    assert names.get("WSZYSTKIE PRODUKTY LAY'S") == (2, 1)
+    assert names.get("Śledzik na raz Lisner; 100g") == (2, 1)
