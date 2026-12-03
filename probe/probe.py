@@ -3,7 +3,7 @@ S = requests.Session(); S.headers.update({'User-Agent': 'Mozilla/5.0 (X11; Linux
 rep = {}
 L = S.get('https://api.marketdino.pl/api/v1/promo_news/promo-news/', timeout=30).json()['results']
 rep['list'] = [[x['id'], x['name'], x['promo_news_type'], x['active_from'], x['active_to'], (x.get('pdf') or {}).get('file'), len(x.get('pages') or []), sum(len(p.get('hotspots') or []) for p in x.get('pages') or [])] for x in L]
-x = next(x for x in L if x['promo_news_type'] == 'standard')
+x = next((x for x in L if x['name'].lower().startswith('gazetka')), max(L, key=lambda x: len(x.get('pages') or [])))
 rep['page_keys'] = list(x['pages'][0].keys()); rep['hs'] = x['pages'][2]['hotspots'][:4]
 doc = pymupdf.open(stream=S.get(x['pdf']['file'], timeout=180).content, filetype='pdf')
 rep['npages'] = len(doc); tot = 0; samp = {}
