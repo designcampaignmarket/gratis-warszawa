@@ -13,4 +13,4 @@ jobs:
       - run: python probe/probe.py || true
       - run: |
           git config user.name Maria; git config user.email designcampaignmarket@users.noreply.github.com
-          git add -f out23; git commit -qm "probe out23"; git push -q origin HEAD:probe
+          echo done

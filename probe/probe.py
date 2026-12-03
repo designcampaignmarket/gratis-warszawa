@@ -5,7 +5,7 @@ rep = {}
 for u in ['https://marketdino.pl/', 'https://marketdino.pl/gazetki', 'https://marketdino.pl/gazetka', 'https://www.marketdino.pl/gazetki-promocyjne', 'https://marketdino.pl/sitemap.xml', 'https://marketdino.pl/robots.txt']:
     try:
         r = S.get(u, timeout=40); fn = 'out23/' + re.sub(r'\W', '_', u)[:80] + '.html'
-        open(fn, 'w').write(r.text); rep[u] = [r.status_code, r.url, len(r.text), sorted(set(re.findall(r'https?://[^"\'\s<>]+(?:pdf|gazet|leaflet|publitas|issuu|flipbook)[^"\'\s<>]*', r.text, re.I)))[:60]]
+        rep[u] = [r.status_code, r.url, len(r.text), sorted(set(re.findall(r'https?://[^"\'\s<>]+(?:pdf|gazet|leaflet|publitas|issuu|flipbook)[^"\'\s<>]*', r.text, re.I)))[:60]]
     except Exception as e:
         rep[u] = str(e)
 # browser: capture network requests on gazetki page
@@ -17,10 +17,12 @@ try:
         pg.on('response', lambda r: reqs.append([r.status, r.url, r.headers.get('content-type', '')]))
         pg.goto('https://marketdino.pl/gazetki', wait_until='networkidle', timeout=90000)
         pg.wait_for_timeout(4000)
-        open('out23/rendered.html', 'w').write(pg.content())
+        h=pg.content(); rep['rendered_len']=len(h); rep['rendered_links']=sorted(set(re.findall(r'https?://[^"\'\s<>]+', h)))[:400]
         rep['links'] = pg.eval_on_selector_all('a', 'els => els.map(e => [e.href, e.innerText.slice(0,80)])')[:300]
         b.close()
     rep['reqs'] = [r for r in reqs if not re.search(r'\.(woff2?|css|svg|png|ico)(\?|$)', r[1])][:300]
 except Exception as e:
     rep['pw'] = repr(e)
 json.dump(rep, open('out23/report.json', 'w'), ensure_ascii=False, indent=1)
+
+print(json.dumps(rep, ensure_ascii=False)[:60000])
