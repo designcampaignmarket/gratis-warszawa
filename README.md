@@ -120,7 +120,8 @@ każda strona jest czytana tylko raz (cache), więc kolejne przebiegi są szybki
 **Rossmann:** gazetka Publitas (tekst stron + produkty).
 **Stokrotka:** tekst z PDF gazetek (Supermarket, Market, Express i tematyczne); terminy sekcji „TYLKO W DNIACH” mają pierwszeństwo, ceny — w gazetce.
 **Nieobsługiwane:** Carrefour (brak źródła danych).
-Kolejny etap: Dino, Żabka, Hebe.
+**Dino:** API gazetek sklepu (nazwy produktów z „hotspotów”) + OCR znaczków N+M GRATIS z obrazów stron.
+Kolejny etap: Żabka, Hebe.
 
 **Wykonane testy:** `pytest` — 66 testów (w tym odczyt kafelków Biedronki z OCR prawdziwych stron i bloków PDF Lidla) (wszystkie typy N+N, synonimy, brak „gratis”,
 fałszywe dopasowania z prawdziwych stron, rabat na drugi produkt, obliczenia i przykład

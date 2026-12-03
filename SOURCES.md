@@ -14,6 +14,7 @@ logowania ani CAPTCHA; nie omijamy blokad. Wszystkie oferty poniżej to gazetki
 | **Carrefour** | ❌ nieobsługiwany | `www.carrefour.pl/gazetka-handlowa` | aplikacja JavaScript | Nie znaleziono publicznego źródła danych gazetki |
 | **Auchan** | ✅ działa (OCR) | `www.auchan.pl/pl/gazetki` → przeglądarka bez interfejsu (Playwright) → obrazy stron `aristorsmi001.blob.core.windows.net` | obrazy stron → EasyOCR | Bramka 18+ potwierdzana za wyraźną zgodą właścicielki (30.11.2026). Typ promocji z tekstu albo z rachunku ceny; „1+1 za 1 zł” odrzucane |
 | **Stokrotka** | ✅ działa (PDF) | `stokrotka.pl/oferta/gazetki-promocyjne/` → `download-file,<slug>-<id>.html` | PDF z warstwą tekstu (PyMuPDF, słowa ze współrzędnymi) | Zweryfikowano 2.12.2026: 6 aktualnych gazetek; m.in. „1+1 GRATIS” Domestos, Lenor, „3+1 GRATIS” HiPP, „drugi tańszy za 1 zł” lakier Taft. „-50% drugie tańsze” pomijane (rabat na drugą sztukę) |
+| **Dino** | ✅ działa (OCR + API) | `api.marketdino.pl/api/v1/promo_news/promo-news/` → obrazy stron + hotspoty produktów | PDF bez tekstu → Tesseract (filtr) + EasyOCR znaczków; nazwa z hotspotu, gdy pasuje do opisu | Zweryfikowano 3.12.2026: 3 gazetki (49/2026, Mikołajki, Świąteczny czas), m.in. 3+3 Mleko Łaciate, 4+2 Figurka Mikołaj Deliss, 2+2 Alpro |
 
 Agregatory (Blix.pl, Ding.pl, Gazetkowo.pl) nie są używane w wersji 1.0 — oficjalne źródła
 trzech sieci wystarczają, a agregatory mają własne regulaminy i nie są źródłem pierwotnym.

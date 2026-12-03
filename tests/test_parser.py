@@ -474,3 +474,30 @@ def test_biedronka_names_above_badge_and_small_print():
     assert names.get("SOK JABŁKOWY RIVIVA 1L") == (4, 2)
     assert names.get("WSZYSTKIE PRODUKTY LAY'S") == (2, 1)
     assert names.get("Śledzik na raz Lisner; 100g") == (2, 1)
+
+
+# --- Dino (prawdziwe dane 3.12.2026: OCR stron + hotspoty z API sklepu) ---
+
+def _dino_tiles(key):
+    from src.extract import dino_offers_from_page
+    fx = json.load(open(os.path.join(FX, "dino_ocr_2026-12-03.json"), encoding="utf-8"))[key]
+    return dino_offers_from_page([OBox(*b) for b in fx["boxes"]], fx["w"], fx["h"], fx["hotspots"])
+
+
+def test_dino_name_from_hotspot_with_regular_price():
+    t = {(x["paid"], x["free"]): x for x in _dino_tiles("374_1")}
+    assert t[(3, 3)]["name"] == "Mleko UHT 3,2% Łaciate 1l" and t[(3, 3)]["regular"] == "4,49"
+    t = {(x["paid"], x["free"]): x for x in _dino_tiles("375_2")}
+    assert t[(4, 2)]["name"] == "Figurka Mikołaj Deliss 60g"   # kod „BN26” usunięty
+
+
+def test_dino_multi_variant_keeps_ocr_name():
+    t = _dino_tiles("374_7")[0]
+    assert (t["paid"], t["free"]) == (2, 1)
+    assert t["name"] == "Baton Mars, Snickers, Twix Xtra" and t["pack"] == "3 rodzaje, 75 g"
+
+
+def test_dino_no_guessing_on_truncated_description():
+    names = [x["name"] for x in _dino_tiles("374_46")]
+    assert "Daktyle z pestką na tacce Dr. Ensa 200g" in names
+    assert not any(n and "makadamia" in n for n in names)   # inny produkt tej samej marki — nie zgadujemy
