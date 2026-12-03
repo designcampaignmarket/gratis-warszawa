@@ -10,7 +10,14 @@ for x in L:
     for pg in x['pages']:
         if time.time() - t0 > 40 * 60: break
         u = pg['file']['file']
-        b = S.get(u, timeout=60).content
+        b = None
+        for k in range(5):
+            try:
+                b = S.get(u, timeout=60).content; break
+            except Exception as e:
+                print('retry', k, u, e); time.sleep(5 * (k + 1))
+        if b is None: continue
+        time.sleep(0.7)
         im = Image.open(io.BytesIO(b)).convert('RGB')
         t = pytesseract.image_to_string(im.convert('L'), lang='pol+eng', config='--psm 11').lower()
         rec = {'leaf': x['id'], 'no': pg['no'], 'w': im.width, 'h': im.height, 'tess': t[:3000]}
