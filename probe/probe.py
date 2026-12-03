@@ -1,29 +1,26 @@
-import json, os, sys, traceback
-sys.path.insert(0, '.')
-os.makedirs('out21', exist_ok=True)
-os.environ['GRATIS_IMG_DIR'] = 'out21/img'
-import yaml
-from src.adapters.stokrotka import StokrotkaAdapter, PDF
-cfg = next(s for s in yaml.safe_load(open('config/sources.yaml'))['stores'] if s['id'] == 'stokrotka')
-cfg = {**cfg, **cfg.get('options', {})}
+import json, os, re, requests
+os.makedirs('out23', exist_ok=True)
+S = requests.Session(); S.headers.update({'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36', 'Accept-Language': 'pl-PL,pl'})
 rep = {}
+for u in ['https://marketdino.pl/', 'https://marketdino.pl/gazetki', 'https://marketdino.pl/gazetka', 'https://www.marketdino.pl/gazetki-promocyjne', 'https://marketdino.pl/sitemap.xml', 'https://marketdino.pl/robots.txt']:
+    try:
+        r = S.get(u, timeout=40); fn = 'out23/' + re.sub(r'\W', '_', u)[:80] + '.html'
+        open(fn, 'w').write(r.text); rep[u] = [r.status_code, r.url, len(r.text), sorted(set(re.findall(r'https?://[^"\'\s<>]+(?:pdf|gazet|leaflet|publitas|issuu|flipbook)[^"\'\s<>]*', r.text, re.I)))[:60]]
+    except Exception as e:
+        rep[u] = str(e)
+# browser: capture network requests on gazetki page
 try:
-    a = StokrotkaAdapter(cfg)
-    r = a.fetch()
-    rep['status'] = r.status; rep['err'] = r.error_summary; rep['leaflets'] = r.leaflets
-    rep['offers'] = [{'name': o.product_name_pl, 'pack': o.pack_size, 'promo': o.promo.label, 'vf': str(o.valid_from),
-                      'vt': str(o.valid_to), 'page': o.page_number, 'leaf': o.leaflet_id, 'img': o.image_url,
-                      'ev': o.evidence_text[:160]} for o in r.offers]
-    rep['review'] = r.review
-    import pymupdf
-    pdf = a.session.get(PDF.format(slug='supermarket-1479')).content
-    doc = pymupdf.open(stream=pdf, filetype='pdf')
-    fx = {}
-    for n in (6, 10, 42, 60):
-        p = doc[n - 1]
-        fx[n] = {'blocks': [[round(b[0], 1), round(b[1], 1), round(b[2], 1), round(b[3], 1), b[4]] for b in p.get_text('blocks') if b[6] == 0],
-                 'words': [[round(w[0], 1), round(w[1], 1), round(w[2], 1), round(w[3], 1), w[4]] for w in p.get_text('words')]}
-    json.dump(fx, open('out21/fixture.json', 'w'), ensure_ascii=False)
-except Exception:
-    rep['trace'] = traceback.format_exc()
-json.dump(rep, open('out21/report.json', 'w'), ensure_ascii=False, indent=1, default=str)
+    from playwright.sync_api import sync_playwright
+    reqs = []
+    with sync_playwright() as p:
+        b = p.chromium.launch(); pg = b.new_page(locale='pl-PL')
+        pg.on('response', lambda r: reqs.append([r.status, r.url, r.headers.get('content-type', '')]))
+        pg.goto('https://marketdino.pl/gazetki', wait_until='networkidle', timeout=90000)
+        pg.wait_for_timeout(4000)
+        open('out23/rendered.html', 'w').write(pg.content())
+        rep['links'] = pg.eval_on_selector_all('a', 'els => els.map(e => [e.href, e.innerText.slice(0,80)])')[:300]
+        b.close()
+    rep['reqs'] = [r for r in reqs if not re.search(r'\.(woff2?|css|svg|png|ico)(\?|$)', r[1])][:300]
+except Exception as e:
+    rep['pw'] = repr(e)
+json.dump(rep, open('out23/report.json', 'w'), ensure_ascii=False, indent=1)

@@ -9,21 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/cache/restore@v4
-        with:
-          path: .cache
-          key: leaflets-v4-none
-          restore-keys: |
-            leaflets-v4-
+      - run: pip install requests pymupdf beautifulsoup4 playwright && python -m playwright install --with-deps chromium
+      - run: python probe/probe.py || true
       - run: |
-          ls -la .cache || true
-          mkdir -p out22
-          python3 - <<'PY'
-          import json, gzip
-          d = json.load(open('.cache/biedronka.json'))
-          print(type(d), list(d)[:3] if isinstance(d, dict) else len(d))
-          gzip.open('out22/biedronka.json.gz', 'wt').write(json.dumps(d, ensure_ascii=False))
-          PY
-          ls -la out22
           git config user.name Maria; git config user.email designcampaignmarket@users.noreply.github.com
-          git add -f out22; git commit -qm "probe out22"; git push -q origin HEAD:probe
+          git add -f out23; git commit -qm "probe out23"; git push -q origin HEAD:probe
