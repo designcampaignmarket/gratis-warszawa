@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T11:46:37+01:00",
+ "generated_at": "2026-12-03T18:10:18+01:00",
  "items": [
   {
    "store": "Aldi",
@@ -294,6 +294,39 @@
    "evidence_text": "2+2 GRATIS",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-09"
+  },
+  {
+   "store": "Dino",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "3+3 GRATIS",
+   "page_number": 12,
+   "source_url": "https://marketdino.pl/gazetka/374#strona-12",
+   "evidence_text": "3+3 GRATIS",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08"
+  },
+  {
+   "store": "Dino",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 46,
+   "source_url": "https://marketdino.pl/gazetka/374#strona-46",
+   "evidence_text": "1+1 GRATIS | cynamonem 2 suszone 2 Natury | 150 g | Cena przy zakupie 1 szt. 8,99 zł (59,93 zł/kg) Cena za szt. przy zakupie 2 szt. 4,49 2{ (29,93 zł/kg) Najniższa cena z 30 dni przed obniżką: 6,97 20",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08"
+  },
+  {
+   "store": "Dino",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "5+1 GRATIS",
+   "page_number": 53,
+   "source_url": "https://marketdino.pl/gazetka/374#strona-53",
+   "evidence_text": "5+1 GRATIS",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08"
   }
  ]
 }
