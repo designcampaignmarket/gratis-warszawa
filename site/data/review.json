@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:10:18+01:00",
+ "generated_at": "2026-12-04T05:37:09+01:00",
  "items": [
   {
    "store": "Aldi",
@@ -40,8 +40,30 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
-   "page_number": 3,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=3",
+   "page_number": 2,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3pe488hk,title,tani-weekend-od-04-12#page=2",
+   "evidence_text": "2+2 GRATIS | [HH mgee | SSYSFKIFILKA | Oiuke | 2+2 | Outlka | KIES | cObrfes ' | GRATIS] | Oala | Mba | inaitciste | Outilka | moduklytaus | 6choc | MIESZ | DOWOUNIE< | Limit dzienny 4szt.gratis na kartę MB | [nnq | WSZYSTKIE ZESTAWY KOSMETYCZNE | Moe",
+   "valid_from": "2026-12-04",
+   "valid_to": "2026-12-06"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+2 GRATIS",
+   "page_number": 2,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3pe488hk,title,tani-weekend-od-04-12#page=2",
+   "evidence_text": "2+2 GRATIS | Nonuroceng | 23,99 | 1 J dnirreo | 23,99 | ccnozolsit | Pora pcrnoqt | 5R1 | dzienny | n | Limit dzienny 6szt. na kartę MB. Limit | 9 | Exrry | 2+2F | AprA | 1+1 | GRATIS | 1 | GRATIS | Faroazeshk | 599 | 9 | Tansryprodukt grabis | Poinsencja 3-pedowa | GMF | Gasa Group | Cennrlsra | pzedconeko | 11,99 | MIESZ | Srcdnica doniczhi105cn | roruucnoco ",
+   "valid_from": "2026-12-04",
+   "valid_to": "2026-12-06"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+2 GRATIS",
+   "page_number": 5,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=5",
    "evidence_text": "2+2 GRATIS | APKĄ | Limit dzienny 4szt. gratis na kartę MB. | 2+2 | GRATIS] | YouR coffee, YouR WAY | 2najtańsze | produkty gratis | [3AIISTA | MIESZAJ | VANILLA | DOWOLNIE- | FLAVOUR | Medegaomoal | Goe | Caiciuv",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -51,8 +73,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "6+6 GRATIS",
-   "page_number": 8,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=8",
+   "page_number": 10,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=10",
    "evidence_text": "6+6 GRATIS | MUSZYNIANKA**; 1,5 L | RÓŻNE RODZAJE | O+ | CenazaIszt. | 3,29 | pozu promocja: | 2,19/1 | GRATIS | 3MIESZAJ | DOWOLNIE< | Limit dzienny | n2 sarqatBg | Huszynianho [ | [Muszynianka |",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -62,8 +84,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
-   "page_number": 13,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=13",
+   "page_number": 15,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=15",
    "evidence_text": "2+2 GRATIS | 20 G | 2+2 | Cenaza Iszt. | 5,99 | poza promocją: | 299,50/kg | Limit dzienny 6 szt. | GRATIS | gratis na kartę MB. | @fenep | claymebil | Kinders | NEs2922]ANMA | @fsneł | playmobi | Kinder | '2 | Nes?odzlana",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -73,8 +95,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 20,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=20",
+   "page_number": 22,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=22",
    "evidence_text": "1+1 GRATIS | EA | Moe | RÓŻNE RODZAJE | Cenaza1szt. | 21,99 | poza promocja: | 0,041 | 1l | Limit dzienny 2 szt.gratis na kartę MB. | GRATIS | Vo | LQ | MYE | chaecho | KRÓL | KANAPY | Tileod | FlFcdfei | \"hra | ee | rn | Raau | Hod",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -84,8 +106,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 32,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=32",
+   "page_number": 34,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=34",
    "evidence_text": "1+1 GRATIS | 1+1 | GRATIS | KAŻDA Z 2 SZTUK | 49 | Łopatka wieprzowa | 500g | zł/kg | 4,98 | Cenaza1szt. | 14,99 | przedobniżką_ | poza promocją: | 29,98/kg",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -95,8 +117,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 58,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=58",
+   "page_number": 60,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=60",
    "evidence_text": "2+1 GRATIS | MOJA | APKĄ | aookd | 2+1 | GRATIS | Limit dzienny 2 szt. gratis na kartę MB. | ColfoiNE | MIESZAJ | Najtańszy produktgratis | OD MMMMM Do MY | Qadliszki) | SOS | 0d19201 | BOLOŃSKI | ZMIĘSEM | BEZKoNs",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -106,8 +128,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 61,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=61",
+   "page_number": 63,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=63",
    "evidence_text": "2+1 GRATIS | 2+1 | Owocou | 1008 w | GRATIS | Ropsodia | Najtańszy produktgratis | 10O% | 'MESZN | DOWOLNIE | 0 VOCOW | Porzeai, | Mae PRZYJEMNOŚĆ.MSI | (BBakello | KISIEL | KYSEL | SUPERCENA | SUPERCENA | 649 | 099",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -117,8 +139,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 81,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=81",
+   "page_number": 83,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=83",
    "evidence_text": "1+1 GRATIS | E | Moje | 1+1 | GRATIS | Tańszy produktgratis | Hialuronohy | Kaes | ALOES | ickogsyailonw % | von dotauy | navilza;{cy",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -300,8 +322,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "3+3 GRATIS",
-   "page_number": 12,
-   "source_url": "https://marketdino.pl/gazetka/374#strona-12",
+   "page_number": 13,
+   "source_url": "https://marketdino.pl/gazetka/374#strona-13",
    "evidence_text": "3+3 GRATIS",
    "valid_from": "2026-12-02",
    "valid_to": "2026-12-08"
@@ -311,8 +333,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 46,
-   "source_url": "https://marketdino.pl/gazetka/374#strona-46",
+   "page_number": 47,
+   "source_url": "https://marketdino.pl/gazetka/374#strona-47",
    "evidence_text": "1+1 GRATIS | cynamonem 2 suszone 2 Natury | 150 g | Cena przy zakupie 1 szt. 8,99 zł (59,93 zł/kg) Cena za szt. przy zakupie 2 szt. 4,49 2{ (29,93 zł/kg) Najniższa cena z 30 dni przed obniżką: 6,97 20",
    "valid_from": "2026-12-02",
    "valid_to": "2026-12-08"
@@ -322,8 +344,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "5+1 GRATIS",
-   "page_number": 53,
-   "source_url": "https://marketdino.pl/gazetka/374#strona-53",
+   "page_number": 54,
+   "source_url": "https://marketdino.pl/gazetka/374#strona-54",
    "evidence_text": "5+1 GRATIS",
    "valid_from": "2026-12-02",
    "valid_to": "2026-12-08"
