@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-04T05:37:09+01:00",
+ "generated_at": "2026-12-05T05:36:52+01:00",
  "items": [
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "Kawa mielona Family | 1+1 GRATIS | 37,99 | opak. 500 g | CENA REGULARNA : 37,99 zł/szt. ( 75,98 zł/kg)",
-   "url": "https://www.aldi.pl/produkt-szczegoly/kawa-mielona-family-80071470000.html"
-  },
   {
    "store": "Aldi",
    "reason": "brak terminu w sekcji",
    "evidence": "ŁACIATE | Masło klarowane | 1+1 GRATIS | 24,99 | opak. 500 g | CENA REGULARNA : 24,99 zł/szt. ( 49,98zł/kg)",
    "url": "https://www.aldi.pl/produkt-szczegoly/maslo-klarowane-80222880000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "RIDE +GO | Zimowy płyn do spryskiwaczy −20°C | 1+1 GRATIS | 19,99 | opak. 4 l | CENA REGULARNA : 19,99 zł/szt. ( 5,00 zł/l)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/zimowy-plyn-do-spryskiwaczy-20c-72770000.html"
   },
   {
    "store": "Lidl",
@@ -62,8 +62,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
-   "page_number": 5,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=5",
+   "page_number": 7,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=7",
    "evidence_text": "2+2 GRATIS | APKĄ | Limit dzienny 4szt. gratis na kartę MB. | 2+2 | GRATIS] | YouR coffee, YouR WAY | 2najtańsze | produkty gratis | [3AIISTA | MIESZAJ | VANILLA | DOWOLNIE- | FLAVOUR | Medegaomoal | Goe | Caiciuv",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -73,8 +73,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "6+6 GRATIS",
-   "page_number": 10,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=10",
+   "page_number": 12,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=12",
    "evidence_text": "6+6 GRATIS | MUSZYNIANKA**; 1,5 L | RÓŻNE RODZAJE | O+ | CenazaIszt. | 3,29 | pozu promocja: | 2,19/1 | GRATIS | 3MIESZAJ | DOWOLNIE< | Limit dzienny | n2 sarqatBg | Huszynianho [ | [Muszynianka |",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -84,8 +84,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
-   "page_number": 15,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=15",
+   "page_number": 19,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=19",
    "evidence_text": "2+2 GRATIS | 20 G | 2+2 | Cenaza Iszt. | 5,99 | poza promocją: | 299,50/kg | Limit dzienny 6 szt. | GRATIS | gratis na kartę MB. | @fenep | claymebil | Kinders | NEs2922]ANMA | @fsneł | playmobi | Kinder | '2 | Nes?odzlana",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -95,8 +95,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 22,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=22",
+   "page_number": 26,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=26",
    "evidence_text": "1+1 GRATIS | EA | Moe | RÓŻNE RODZAJE | Cenaza1szt. | 21,99 | poza promocja: | 0,041 | 1l | Limit dzienny 2 szt.gratis na kartę MB. | GRATIS | Vo | LQ | MYE | chaecho | KRÓL | KANAPY | Tileod | FlFcdfei | \"hra | ee | rn | Raau | Hod",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -106,8 +106,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 34,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=34",
+   "page_number": 38,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=38",
    "evidence_text": "1+1 GRATIS | 1+1 | GRATIS | KAŻDA Z 2 SZTUK | 49 | Łopatka wieprzowa | 500g | zł/kg | 4,98 | Cenaza1szt. | 14,99 | przedobniżką_ | poza promocją: | 29,98/kg",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -117,8 +117,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 60,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=60",
+   "page_number": 64,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=64",
    "evidence_text": "2+1 GRATIS | MOJA | APKĄ | aookd | 2+1 | GRATIS | Limit dzienny 2 szt. gratis na kartę MB. | ColfoiNE | MIESZAJ | Najtańszy produktgratis | OD MMMMM Do MY | Qadliszki) | SOS | 0d19201 | BOLOŃSKI | ZMIĘSEM | BEZKoNs",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -128,8 +128,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 63,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=63",
+   "page_number": 67,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=67",
    "evidence_text": "2+1 GRATIS | 2+1 | Owocou | 1008 w | GRATIS | Ropsodia | Najtańszy produktgratis | 10O% | 'MESZN | DOWOLNIE | 0 VOCOW | Porzeai, | Mae PRZYJEMNOŚĆ.MSI | (BBakello | KISIEL | KYSEL | SUPERCENA | SUPERCENA | 649 | 099",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -139,8 +139,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 83,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=83",
+   "page_number": 87,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=87",
    "evidence_text": "1+1 GRATIS | E | Moje | 1+1 | GRATIS | Tańszy produktgratis | Hialuronohy | Kaes | ALOES | ickogsyailonw % | von dotauy | navilza;{cy",
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06"
@@ -333,8 +333,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 47,
-   "source_url": "https://marketdino.pl/gazetka/374#strona-47",
+   "page_number": 48,
+   "source_url": "https://marketdino.pl/gazetka/374#strona-48",
    "evidence_text": "1+1 GRATIS | cynamonem 2 suszone 2 Natury | 150 g | Cena przy zakupie 1 szt. 8,99 zł (59,93 zł/kg) Cena za szt. przy zakupie 2 szt. 4,49 2{ (29,93 zł/kg) Najniższa cena z 30 dni przed obniżką: 6,97 20",
    "valid_from": "2026-12-02",
    "valid_to": "2026-12-08"
@@ -344,8 +344,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "5+1 GRATIS",
-   "page_number": 54,
-   "source_url": "https://marketdino.pl/gazetka/374#strona-54",
+   "page_number": 55,
+   "source_url": "https://marketdino.pl/gazetka/374#strona-55",
    "evidence_text": "5+1 GRATIS",
    "valid_from": "2026-12-02",
    "valid_to": "2026-12-08"
