@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:36:52+01:00",
+ "generated_at": "2026-12-06T05:14:31+01:00",
  "items": [
   {
    "store": "Aldi",
@@ -12,6 +12,12 @@
    "reason": "brak terminu w sekcji",
    "evidence": "RIDE +GO | Zimowy płyn do spryskiwaczy −20°C | 1+1 GRATIS | 19,99 | opak. 4 l | CENA REGULARNA : 19,99 zł/szt. ( 5,00 zł/l)",
    "url": "https://www.aldi.pl/produkt-szczegoly/zimowy-plyn-do-spryskiwaczy-20c-72770000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "Bellasan | Oliwa z oliwek virgin | 1+1 GRATIS | 29,99 | butelka 750 ml | Cena regularna: 29,99 zł/szt.",
+   "url": "https://www.aldi.pl/produkt-szczegoly/oliwa-z-oliwek-virgin-7150000.html"
   },
   {
    "store": "Lidl",
@@ -36,26 +42,26 @@
    "valid_to": "2026-12-06"
   },
   {
-   "store": "Biedronka",
+   "store": "Lidl",
    "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+2 GRATIS",
-   "page_number": 2,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3pe488hk,title,tani-weekend-od-04-12#page=2",
-   "evidence_text": "2+2 GRATIS | [HH mgee | SSYSFKIFILKA | Oiuke | 2+2 | Outlka | KIES | cObrfes ' | GRATIS] | Oala | Mba | inaitciste | Outilka | moduklytaus | 6choc | MIESZ | DOWOUNIE< | Limit dzienny 4szt.gratis na kartę MB | [nnq | WSZYSTKIE ZESTAWY KOSMETYCZNE | Moe",
-   "valid_from": "2026-12-04",
-   "valid_to": "2026-12-06"
+   "reason": "nie rozpoznano opisu produktu",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 1,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-07-12-pon-kw50/ar/0",
+   "evidence_text": "1 + 1 gratis",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-09"
   },
   {
-   "store": "Biedronka",
+   "store": "Lidl",
    "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+2 GRATIS",
-   "page_number": 2,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3pe488hk,title,tani-weekend-od-04-12#page=2",
-   "evidence_text": "2+2 GRATIS | Nonuroceng | 23,99 | 1 J dnirreo | 23,99 | ccnozolsit | Pora pcrnoqt | 5R1 | dzienny | n | Limit dzienny 6szt. na kartę MB. Limit | 9 | Exrry | 2+2F | AprA | 1+1 | GRATIS | 1 | GRATIS | Faroazeshk | 599 | 9 | Tansryprodukt grabis | Poinsencja 3-pedowa | GMF | Gasa Group | Cennrlsra | pzedconeko | 11,99 | MIESZ | Srcdnica doniczhi105cn | roruucnoco ",
-   "valid_from": "2026-12-04",
-   "valid_to": "2026-12-06"
+   "reason": "nie rozpoznano opisu produktu",
+   "promo_label": "2+1 GRATIS",
+   "page_number": 15,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-07-12-pon-kw50/ar/0",
+   "evidence_text": "FIN CARRÉ Czekolada mleczna z całymi orzechami 100 g Cena poza promocją: 6,89/opak. 2 + 1 gratis 6,89",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-09"
   },
   {
    "store": "Biedronka",
