@@ -1,18 +1,6 @@
 {
- "generated_at": "2026-12-06T05:14:31+01:00",
+ "generated_at": "2026-12-07T05:51:39+01:00",
  "items": [
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "ŁACIATE | Masło klarowane | 1+1 GRATIS | 24,99 | opak. 500 g | CENA REGULARNA : 24,99 zł/szt. ( 49,98zł/kg)",
-   "url": "https://www.aldi.pl/produkt-szczegoly/maslo-klarowane-80222880000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "RIDE +GO | Zimowy płyn do spryskiwaczy −20°C | 1+1 GRATIS | 19,99 | opak. 4 l | CENA REGULARNA : 19,99 zł/szt. ( 5,00 zł/l)",
-   "url": "https://www.aldi.pl/produkt-szczegoly/zimowy-plyn-do-spryskiwaczy-20c-72770000.html"
-  },
   {
    "store": "Aldi",
    "reason": "brak terminu w sekcji",
@@ -20,26 +8,82 @@
    "url": "https://www.aldi.pl/produkt-szczegoly/oliwa-z-oliwek-virgin-7150000.html"
   },
   {
-   "store": "Lidl",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "2+2 GRATIS",
-   "page_number": 1,
-   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-03-12-czw-kw49/ar/0",
-   "evidence_text": "Aktywuj kupon i zeskanuj aplikację 2 + 2 gratis",
-   "valid_from": "2026-12-03",
-   "valid_to": "2026-12-06"
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "MONINI | Oliwa z oliwek extra virgin Classico | 1+1 GRATIS | 27,99 | butelka 500 ml | CENA REGULARNA : 27,99 zł/szt. (55,98 zł/l)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/oliwa-z-oliwek-extra-virgin-classico-55790001.html"
   },
   {
-   "store": "Lidl",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "1+1 GRATIS",
-   "page_number": 1,
-   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-03-12-czw-kw49/ar/0",
-   "evidence_text": "Aktywuj kupon i zeskanuj aplikację 1 + 1 gratis",
-   "valid_from": "2026-12-03",
-   "valid_to": "2026-12-06"
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "STORCK | Toffifee | 1+1 GRATIS | 9,99 | opak. 125 g | CENA REGULARNA: 9,99 zł/szt. (79,92 zł/kg)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/toffifee-36530000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "Coca-Cola Zero | 2+1 GRATIS | 10,95 | butelka 2 l",
+   "url": "https://www.aldi.pl/produkt-szczegoly/coca-cola-zero-80206410000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "Coca-Cola | 2+1 GRATIS | 10,95 | butelka 2 l | CENA REGULARNA: 10,95 zł/szt. (5,48 zł/l)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/coca-cola-80207230000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "ŁACIATE | Mleko 2% UHT | 3+3 GRATIS | 4,29 | opak. 1 l | CENA REGULARNA: 4,29 zł/szt. ( 4,29 zł/l )",
+   "url": "https://www.aldi.pl/produkt-szczegoly/mleko-2percent-uht-28700001.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "LAY`S | Chipsy solone | 2+2 GRATIS | 7,99 | opak. 130 g | CENA REGULARNA: 7,99 zł/szt. (61,46 zł/kg)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/chipsy-solone-80073730000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "LAY`S | Chipsy paprykowe | 2+2 GRATIS | 7,99 | opak. 130 g | CENA REGULARNA : 7,99 zł/szt. ( 61,46 zł/kg)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/chipsy-paprykowe-80073720000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "LAY`S | Chipsy Oven Baked | 2+2 GRATIS | 7,99 | opak. 110 g | CENA REGULARNA: 7,99 zł/szt. ( 72,64 zł/kg)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/chipsy-oven-baked-74780002.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "LAY`S | Chipsy fromage | 2+2 GRATIS | 7,99 | opak. 130 g - 130 g | CENA REGULARNA: 7,99 zł/szt. ( 61,46 zł/kg)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/chipsy-fromage-4790000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "LAY`S | Chipsy zielona cebulka | 2+2 GRATIS | 7,99 | opak. 130 g | CENA REGULARNA: 7,99 zł/szt. ( 61,46 zł/kg)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/chipsy-zielona-cebulka-3280001.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "LAY`S | Chipsy Strong | 2+2 GRATIS | 7,99 | opak. 150 g | CENA REGULARNA: 7,99 zł/szt. ( 66,58 zł/kg)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/chipsy-strong-80106840000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "Ręcznik papierowy | 1+1 GRATIS | 19,99 | rolka | CENA REGULARNA : 19,99 zł/szt.",
+   "url": "https://www.aldi.pl/produkt-szczegoly/recznik-papierowy-80220690000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "Dallmayr | Kawa ziarnista | 1+1 GRATIS | 79,99 | opak. 1 kg | CENA REGULARNA : 79,99 zł/szt.",
+   "url": "https://www.aldi.pl/produkt-szczegoly/kawa-ziarnista-80044690000.html"
   },
   {
    "store": "Lidl",
@@ -62,6 +106,94 @@
    "evidence_text": "FIN CARRÉ Czekolada mleczna z całymi orzechami 100 g Cena poza promocją: 6,89/opak. 2 + 1 gratis 6,89",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-09"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "3+3 GRATIS",
+   "page_number": 11,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=11",
+   "evidence_text": "3+3 GRATIS | 3,29, 1L | 3+3 | CenazaIszt. | 4,49 | poza promocja: | GRATIS | UDUL | 8 | 8 | 9 | 9 | 32 | 3,2 | ttuszczu | ttuszczu | Limit dzienny 6 szt. | gratis | na kartę MB.",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 14,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=14",
+   "evidence_text": "1+1 GRATIS | EL | Moia | 250-300G | RÓŻNE RODZAJE | 1 | 1 | MESZA | DOWOZNIE - | GRATIS | Onikannnay | eeeWoeug | Tańszy produkt gratis | ailke Lnx | Onuka | NEW | Outlka_Zu | Bsotf | Geeae | Grado otade( | Limit dzienny 4szt. gratis na kartę MB. | EL | WSZYSTKIE | Moa | CZEKOLADY E.WEDEL",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+1 GRATIS",
+   "page_number": 23,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=23",
+   "evidence_text": "2+1 GRATIS | ZABAWKI, KSIĄŻKI 2+1 GRATIS\" .",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 31,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=31",
+   "evidence_text": "1+1 GRATIS | 1+1 GRATIS | KAZDA Z 2 SZTUK | 349 | Awokado Hass, szt. | Cenaza1szt. | przedobniżka/ | 6,99 | pozapromocja:",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-09"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 33,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=33",
+   "evidence_text": "1+1 GRATIS | 1+1 | GRATIS",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-09"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "5+5 GRATIS",
+   "page_number": 59,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=59",
+   "evidence_text": "5+5 GRATIS | DOWOLNIE - | 5+5 | GRATIS | Snajtańszych | produktów | 'gratis",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "4+2 GRATIS",
+   "page_number": 72,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=72",
+   "evidence_text": "4+2 GRATIS | [HartĄ [Moe | APIĄ | 4+2 | GRATIS | 2najtansze | produkty | 'gratis | anar",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+1 GRATIS",
+   "page_number": 85,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=85",
+   "evidence_text": "2+1 GRATIS | 2+1 | Judiuo | GRATIS | 6au6igo | 3W1 ŻEL | DO MYCIA | 92 | CIAŁA / WŁOSÓW | BAMBINO | DZIECIAKI, 1L | RÓŻNE RODZAJE",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-13"
   },
   {
    "store": "Biedronka",
@@ -149,72 +281,6 @@
    "source_url": "https://www.biedronka.pl/pl/press,id,j3q9k3dw2,title,codziennie-niskie-ceny-p-oferta-od-3-12#page=87",
    "evidence_text": "1+1 GRATIS | E | Moje | 1+1 | GRATIS | Tańszy produktgratis | Hialuronohy | Kaes | ALOES | ickogsyailonw % | von dotauy | navilza;{cy",
    "valid_from": "2026-12-03",
-   "valid_to": "2026-12-06"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 18,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11#page=18",
-   "evidence_text": "2+1 GRATIS | E* | KARTĄ | MQLe | ENERGETYCZNE | DZIK** | 500 ML | 2+1 | CHMZE | GRATIS | e) | | | g | 1 |  | Najtańszy produkt gratis | Limit dzienny 4 szt. | na kartę MB. | gratis | [E* | WSZYSTKIE NAPOJE | KARTA | MQA | COCA-COLA, FANTA, | DRUGI | SPRITE, KINLEY**, 1,75 L | 75% | TANIEJ | Drugi !",
-   "valid_from": "2026-11-30",
-   "valid_to": "2026-12-06"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 21,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11#page=21",
-   "evidence_text": "2+1 GRATIS | E | MQJA | QUEEN TOTAL ABSORPTION | 3-WARSTWOWY; 70 M | 2+1 | Cenaza 1opak. | 11,49 | poza promocja: | O1em | GRATIS | Queen | 350 | Total | 7Om | absorption | Ręcznik kuchenny | MtRX | Kuchynska utierka | ECREk | ODOLN | Limit dzienny 2 opak. gratis na kartę MB.",
-   "valid_from": "2026-11-30",
-   "valid_to": "2026-12-06"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "3+3 GRATIS",
-   "page_number": 67,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11#page=67",
-   "evidence_text": "3+3 GRATIS | B | Moe | CzrMAE | 3+3 | CZEKOLADY | GRATIS| | 85-100G | Limit dzienny 6 szt_ | 3najtansze | produkty gratis | gratis | na | kartę MB.",
-   "valid_from": "2026-11-30",
-   "valid_to": "2026-12-06"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "4+2 GRATIS",
-   "page_number": 74,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11#page=74",
-   "evidence_text": "4+2 GRATIS | [#HARTA [Mone | APKĄ | 4+2 | GRATIS | 2najtansze | produkty gratis | 5 | ZKARTĄ | Moa",
-   "valid_from": "2026-11-30",
-   "valid_to": "2026-12-06"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "4+2 GRATIS",
-   "page_number": 74,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11#page=74",
-   "evidence_text": "4+2 GRATIS | 5 | ZKARTĄ | Moa | 4+2 | GRATIS | 2najtansze | produkty gratis",
-   "valid_from": "2026-11-30",
-   "valid_to": "2026-12-06"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "4+2 GRATIS",
-   "page_number": 75,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3mfoewm8,title,codziennie-niskie-ceny-p-oferta-od-30-11#page=75",
-   "evidence_text": "4+2 GRATIS | [RL | 4+2 | GRATIS",
-   "valid_from": "2026-11-30",
    "valid_to": "2026-12-06"
   },
   {
@@ -339,8 +405,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 48,
-   "source_url": "https://marketdino.pl/gazetka/374#strona-48",
+   "page_number": 47,
+   "source_url": "https://marketdino.pl/gazetka/374#strona-47",
    "evidence_text": "1+1 GRATIS | cynamonem 2 suszone 2 Natury | 150 g | Cena przy zakupie 1 szt. 8,99 zł (59,93 zł/kg) Cena za szt. przy zakupie 2 szt. 4,49 2{ (29,93 zł/kg) Najniższa cena z 30 dni przed obniżką: 6,97 20",
    "valid_from": "2026-12-02",
    "valid_to": "2026-12-08"
@@ -350,8 +416,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "5+1 GRATIS",
-   "page_number": 55,
-   "source_url": "https://marketdino.pl/gazetka/374#strona-55",
+   "page_number": 54,
+   "source_url": "https://marketdino.pl/gazetka/374#strona-54",
    "evidence_text": "5+1 GRATIS",
    "valid_from": "2026-12-02",
    "valid_to": "2026-12-08"
