@@ -1,22 +1,11 @@
 {
- "generated_at": "2026-12-08T05:42:27+01:00",
+ "generated_at": "2026-12-09T05:57:53+01:00",
  "items": [
   {
    "store": "Aldi",
    "reason": "brak terminu w sekcji",
    "evidence": "Bellasan | Oliwa z oliwek virgin | 1+1 GRATIS | 29,99 | butelka 750 ml | Cena regularna: 29,99 zł/szt.",
    "url": "https://www.aldi.pl/produkt-szczegoly/oliwa-z-oliwek-virgin-7150000.html"
-  },
-  {
-   "store": "Lidl",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "1+1 GRATIS",
-   "page_number": 1,
-   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-07-12-pon-kw50/ar/0",
-   "evidence_text": "1 + 1 gratis",
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09"
   },
   {
    "store": "Lidl",
@@ -30,12 +19,67 @@
    "valid_to": "2026-12-09"
   },
   {
+   "store": "Lidl",
+   "status": "needs_review",
+   "reason": "nie rozpoznano opisu produktu",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 1,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-10-12-czw-kw50/ar/0",
+   "evidence_text": "Aktywuj kupon i zeskanuj aplikację 1 + 1 gratis",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Lidl",
+   "status": "needs_review",
+   "reason": "nie rozpoznano opisu produktu",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 1,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-10-12-czw-kw50/ar/0",
+   "evidence_text": "Aktywuj kupon i zeskanuj aplikację 1 + 1 gratis",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Lidl",
+   "status": "needs_review",
+   "reason": "nie rozpoznano opisu produktu",
+   "promo_label": "2+1 GRATIS",
+   "page_number": 17,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-10-12-czw-kw50/ar/0",
+   "evidence_text": "FIN CARRÉ Czekolada mleczna z całymi orzechami 100 g Cena poza promocją: 6,89/opak. 2 + 1 gratis 6,89",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Lidl",
+   "status": "needs_review",
+   "reason": "nie rozpoznano opisu produktu",
+   "promo_label": "9+3 GRATIS",
+   "page_number": 18,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-10-12-czw-kw50/ar/0",
+   "evidence_text": "9 + 3 gratis*",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Lidl",
+   "status": "needs_review",
+   "reason": "nie rozpoznano opisu produktu",
+   "promo_label": "9+3 GRATIS",
+   "page_number": 71,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-10-12-czw-kw50/ar/0",
+   "evidence_text": "9 + 3 gratis*",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-13"
+  },
+  {
    "store": "Biedronka",
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "3+3 GRATIS",
-   "page_number": 13,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=13",
+   "page_number": 15,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=15",
    "evidence_text": "3+3 GRATIS | 3,29, 1L | 3+3 | CenazaIszt. | 4,49 | poza promocja: | GRATIS | UDUL | 8 | 8 | 9 | 9 | 32 | 3,2 | ttuszczu | ttuszczu | Limit dzienny 6 szt. | gratis | na kartę MB.",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-13"
@@ -45,8 +89,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 16,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=16",
+   "page_number": 18,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=18",
    "evidence_text": "1+1 GRATIS | EL | Moia | 250-300G | RÓŻNE RODZAJE | 1 | 1 | MESZA | DOWOZNIE - | GRATIS | Onikannnay | eeeWoeug | Tańszy produkt gratis | ailke Lnx | Onuka | NEW | Outlka_Zu | Bsotf | Geeae | Grado otade( | Limit dzienny 4szt. gratis na kartę MB. | EL | WSZYSTKIE | Moa | CZEKOLADY E.WEDEL",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-13"
@@ -56,8 +100,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 25,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=25",
+   "page_number": 26,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=26",
    "evidence_text": "2+1 GRATIS | ZABAWKI, KSIĄŻKI 2+1 GRATIS\" .",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-13"
@@ -67,8 +111,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 33,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=33",
+   "page_number": 35,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=35",
    "evidence_text": "1+1 GRATIS | 1+1 GRATIS | KAZDA Z 2 SZTUK | 349 | Awokado Hass, szt. | Cenaza1szt. | przedobniżka/ | 6,99 | pozapromocja:",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-09"
@@ -78,8 +122,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 35,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=35",
+   "page_number": 37,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=37",
    "evidence_text": "1+1 GRATIS | 1+1 | GRATIS",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-09"
@@ -89,8 +133,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "5+5 GRATIS",
-   "page_number": 61,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=61",
+   "page_number": 63,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=63",
    "evidence_text": "5+5 GRATIS | DOWOLNIE - | 5+5 | GRATIS | Snajtańszych | produktów | 'gratis",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-13"
@@ -100,8 +144,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 75,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=75",
+   "page_number": 77,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=77",
    "evidence_text": "2+1 GRATIS | 2+1 | [GRATIS | Najtanszy produkt gratis | Original Tastc",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-13"
@@ -111,8 +155,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "4+2 GRATIS",
-   "page_number": 76,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=76",
+   "page_number": 78,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=78",
    "evidence_text": "4+2 GRATIS | [HartĄ [Moe | APIĄ | 4+2 | GRATIS | 2najtansze | produkty | 'gratis | anar",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-13"
@@ -122,8 +166,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 89,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=89",
+   "page_number": 91,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=91",
    "evidence_text": "2+1 GRATIS | 2+1 | Judiuo | GRATIS | 6au6igo | 3W1 ŻEL | DO MYCIA | 92 | CIAŁA / WŁOSÓW | BAMBINO | DZIECIAKI, 1L | RÓŻNE RODZAJE",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-13"
@@ -337,34 +381,12 @@
    "store": "Dino",
    "status": "needs_review",
    "reason": "brak nazwy",
-   "promo_label": "3+3 GRATIS",
-   "page_number": 13,
-   "source_url": "https://marketdino.pl/gazetka/374#strona-13",
-   "evidence_text": "3+3 GRATIS",
-   "valid_from": "2026-12-02",
-   "valid_to": "2026-12-08"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "1+1 GRATIS",
-   "page_number": 47,
-   "source_url": "https://marketdino.pl/gazetka/374#strona-47",
-   "evidence_text": "1+1 GRATIS | cynamonem 2 suszone 2 Natury | 150 g | Cena przy zakupie 1 szt. 8,99 zł (59,93 zł/kg) Cena za szt. przy zakupie 2 szt. 4,49 2{ (29,93 zł/kg) Najniższa cena z 30 dni przed obniżką: 6,97 20",
-   "valid_from": "2026-12-02",
-   "valid_to": "2026-12-08"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "5+1 GRATIS",
-   "page_number": 54,
-   "source_url": "https://marketdino.pl/gazetka/374#strona-54",
-   "evidence_text": "5+1 GRATIS",
-   "valid_from": "2026-12-02",
-   "valid_to": "2026-12-08"
+   "promo_label": "2+2 GRATIS",
+   "page_number": 65,
+   "source_url": "https://marketdino.pl/gazetka/380#strona-65",
+   "evidence_text": "2+2 GRATIS |  |  | Cena przy zakupie 6,59 z0 (11,97 zł/kg) bez koesewansuku | 67929 (5,97 zł/kg) przed obniżką: 6,29z} LSLLER",
+   "valid_from": "2026-12-09",
+   "valid_to": "2026-12-15"
   }
  ]
 }
