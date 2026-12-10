@@ -718,6 +718,10 @@ def stokrotka_name(text: str) -> tuple[str | None, str | None]:
     mp = ST_PACK.search(head)
     if mp:
         pack = mp.group(1).strip(" ,.")
+        mu = re.match(r"^[\d,\-–. x]*?\s?(?:\d+(?:,\d+)?\s?(?:g|kg|ml|l|szt\.?|t\.|opak\.?|rolk[ai]|rolek|kaps\.?|tabl\.?))"
+                      r"(?:\s?[-–x]\s?\d+(?:,\d+)?\s?(?:g|kg|ml|l|szt\.?|t\.?))*", pack, re.I)
+        if mu:
+            pack = mu.group(0).strip(" ,.-–")  # „1 kg 444” -> „1 kg”, „500 ml PŁYN VAN” -> „500 ml”
         head = head[: mp.start()]
     name = head.strip(" ,.-–")
     words = name.split()

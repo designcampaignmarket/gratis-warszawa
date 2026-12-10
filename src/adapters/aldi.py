@@ -10,7 +10,7 @@ NIE jest traktowane jako darmowy produkt.
 from __future__ import annotations
 
 import re
-from datetime import date
+from datetime import date, timedelta
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
@@ -35,10 +35,24 @@ def _brand(brand: str) -> str:
 
 
 def section_dates(section_id: str, year: int) -> tuple[date | None, date | None]:
-    # „pon--niedz--30-11-6-12-…” -> 30.11–6.12
-    m = re.search(r"(\d{1,2})-(\d{1,2})-(\d{1,2})-(\d{1,2})", section_id or "")
-    if m:
+    """Termin z identyfikatora sekcji strony ALDI.
+
+    - „pon--niedz--30-11-6-12-…”  -> 30.11–6.12 (dzień-miesiąc-dzień-miesiąc),
+    - „pon--niedz--7-13-12-…”, „sob--niedz--12-13-12-…”, „nowosci-7-13-12-…” -> 7–13.12,
+    - „Od-sr--9-12-…” (oferta od dnia, do wyczerpania zapasów) -> 9.12 do najbliższej niedzieli.
+    """
+    sid = section_id or ""
+    m = re.search(r"(?<!\d)(\d{1,2})-(\d{1,2})-(\d{1,2})-(\d{1,2})(?!\d)", sid)
+    if m and 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(4)) <= 12:
         return parse_pl_range(f"{m.group(1)}.{m.group(2)} - {m.group(3)}.{m.group(4)}", year)
+    m = re.search(r"(?<!\d)(\d{1,2})-(\d{1,2})-(\d{1,2})(?!\d)", sid)
+    if m and 1 <= int(m.group(3)) <= 12 and int(m.group(1)) <= int(m.group(2)):
+        return parse_pl_range(f"{m.group(1)}.{m.group(3)} - {m.group(2)}.{m.group(3)}", year)
+    m = re.match(r"^od-[a-ząćęłńóśźż]+--(\d{1,2})-(\d{1,2})(?!\d)", sid, re.I)
+    if m and 1 <= int(m.group(2)) <= 12:
+        start, _ = parse_pl_range(f"{m.group(1)}.{m.group(2)} - {m.group(1)}.{m.group(2)}", year)
+        if start:
+            return start, start + timedelta(days=6 - start.weekday())
     return None, None
 
 

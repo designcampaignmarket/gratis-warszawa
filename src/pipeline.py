@@ -20,6 +20,7 @@ from .adapters.base import AdapterResult, to_record
 from .discover import build_adapters, load_sources
 from .http_client import SourceBlocked
 from .normalize import TZ, dedupe, offer_status, today_warsaw
+from .quality import clean_product_name, merge_near_duplicates
 from .validate import ValidationFailed, validate_document
 
 log = logging.getLogger("gratis")
@@ -99,6 +100,17 @@ def build_document(store_runs: list[tuple[dict, AdapterResult | None, str | None
         publish = cfg.get("publish", True)
         store_offers = []
         for raw in result.offers:
+            cleaned = clean_product_name(raw.product_name_pl)
+            if cleaned and raw.promo.discount_pct is not None and raw.source_type == "official_ocr" \
+                    and len(cleaned.split()) < 2:
+                cleaned = None  # rabat z OCR z jednowyrazową nazwą to zwykle napis z opakowania
+            if cleaned is None:
+                review.append({"store": name, "status": "needs_review", "reason": "nieczytelna nazwa produktu",
+                               "product_name_pl": raw.product_name_pl, "promo_label": raw.promo.label,
+                               "valid_from": str(raw.valid_from), "valid_to": str(raw.valid_to),
+                               "source_url": raw.source_url, "evidence_text": raw.evidence_text[:400]})
+                continue
+            raw.product_name_pl = cleaned
             rec = to_record(raw, now_iso, allow_images=allow_images)
             st = offer_status(raw.valid_from, raw.valid_to, today)
             if st == "expired":
@@ -110,7 +122,7 @@ def build_document(store_runs: list[tuple[dict, AdapterResult | None, str | None
                                                       "valid_to", "source_url", "evidence_text")}})
                 continue
             store_offers.append(rec)
-        store_offers = dedupe(store_offers)
+        store_offers = merge_near_duplicates(dedupe(store_offers))
         review += result.review
         offers += store_offers
         status = result.status if result.status in ("ok", "partial") else "ok"

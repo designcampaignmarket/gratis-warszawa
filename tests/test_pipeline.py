@@ -151,3 +151,54 @@ def test_image_paths_in_schema():
     bad["offers"][0]["image_url"] = "img/../../etc.jpg"
     with pytest.raises(ValidationFailed):
         validate_document(bad)
+
+
+# --- kontrola jakości (przegląd 10.12.2026: błędy znalezione w opublikowanych danych) ---
+
+def test_clean_product_name_fixes_and_rejects():
+    from src.quality import clean_product_name as c
+    assert c("LUB MASŁO EKSTRA ŁACIATE 200 G") == "MASŁO EKSTRA ŁACIATE 200 G"
+    assert c("MLEKO UHT WYPASIONE 3,29") == "MLEKO UHT WYPASIONE"
+    assert c("PIWOHEINEKEN 3 99") == "PIWO HEINEKEN"
+    assert c("ŚRODKI DO PRANIA PERSIL Proszek:") == "ŚRODKI DO PRANIA PERSIL"
+    assert c("Banany luzem; kraj pochodzenia zalezności od danej part") == "Banany luzem"
+    assert c("WODA MINERALNA CISOWIANKA**") == "WODA MINERALNA CISOWIANKA"
+    for junk in ("PRZ KO", "KUP MIN", "OPAKOWANIE", "PRZY ZAKUPIE 6-PAKU", "Serek", "cynamonem 2 suszone"):
+        assert c(junk) is None, junk
+    assert c("Kokarda wym. 13 cm") == "Kokarda wym. 13 cm"
+
+
+def test_merge_near_duplicates_joins_pages_and_leaflets():
+    from src.quality import merge_near_duplicates
+    def o(name, vf, vt, label="8+8 GRATIS", store="Lidl", **kw):
+        return {"store": store, "product_name_pl": name, "promo_label": label, "valid_from": vf, "valid_to": vt,
+                "regular_unit_price_grosz": kw.get("reg"), "image_url": kw.get("img"), "confidence": 0.8}
+    got = merge_near_duplicates([
+        o("Harnaś Jasne Pełne 500 ml", "2026-12-10", "2026-12-13"),
+        o("Harnaś Jasne Pełne 500 ml", "2026-12-07", "2026-12-13", reg=399),
+        o("PIWO KSIĄŻĘCE W PUSZCE", "2026-12-07", "2026-12-13", label="3+1 GRATIS", store="Biedronka"),
+        o("PIWO KSIĄŻĘCE W PUSZCE 500 ML", "2026-12-07", "2026-12-13", label="3+1 GRATIS", store="Biedronka"),
+        o("Kokarda wym. 13 cm", "2026-12-03", "2026-12-16", label="-50%", store="Kaufland"),
+        o("Kokarda wym. 17 cm", "2026-12-03", "2026-12-16", label="-50%", store="Kaufland"),
+    ])
+    assert len(got) == 4
+    harnas = next(x for x in got if x["product_name_pl"].startswith("Harnaś"))
+    assert (harnas["valid_from"], harnas["regular_unit_price_grosz"]) == ("2026-12-07", 399)
+    assert any(x["product_name_pl"] == "PIWO KSIĄŻĘCE W PUSZCE 500 ML" for x in got)
+
+
+def test_aldi_section_dates_all_formats():
+    from src.adapters.aldi import section_dates
+    assert section_dates("pon--niedz--7-13-12-Tanio-i-swiezo", 2026) == (date(2026, 12, 7), date(2026, 12, 13))
+    assert section_dates("pon--niedz--30-11-6-12-x", 2026) == (date(2026, 11, 30), date(2026, 12, 6))
+    assert section_dates("Od-sr--9-12-Zabawki-dla-kazdego-", 2026) == (date(2026, 12, 9), date(2026, 12, 13))
+    assert section_dates("sob--niedz--12-13-12-Super-okazje", 2026) == (date(2026, 12, 12), date(2026, 12, 13))
+
+
+def test_rossmann_brand_wide_promo():
+    from src.adapters.rossmann import match_promos_to_products
+    text = ("NIVEA, dwufazowy płyn do demakijażu oczu, 125 ml 100 ml = 7,99 zł 2+1 GRATIS 999 3299 "
+            "na produkty NIVEA Cena regularna: 1599")
+    m, amb = match_promos_to_products(text, [{"title": "NIVEA, dwufazowy płyn do demakijażu oczu, 125 ml",
+                                              "photoSharingUrl": "https://x/y.jpg"}])
+    assert not amb and m[0][1]["title"] == "Produkty NIVEA" and m[0][0].label == "2+1 GRATIS"
