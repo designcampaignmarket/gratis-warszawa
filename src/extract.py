@@ -295,6 +295,53 @@ def _tile_bbox(boxes, g, top, y_end, lim_box, page_w, page_h):
     return [int(max(0, x0)), int(max(0, y0)), int(min(page_w, max(x1, g.x1 + 0.1 * page_w))), int(min(page_h, max(y1, g.y1 + 0.05 * page_h)))]
 
 
+BIED_DESC = re.compile(r"^[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]{2,}[a-ząćęłńóśźż\s,'’.\-]*")
+BIED_DESC_JUNK = re.compile(r"^(limit|cena|najta|tańsz|tansz|miesz|dowol|oferta|kup|przy|każd|kazd|teraz|tylko|od\b|do\b|"
+                            r"codzien|biedronk|super|nowo|hit|zobacz|sprawd|aplik|karta|moja|wybran|różne|rozne)", re.I)
+UP_STOP = re.compile(STOP_WORDS.pattern.replace("produkt|", ""), re.I)
+PACK_ONLY = re.compile(r"^\s*\d+([.,]\d+)?\s?(ml|g|l|kg|szt\.?)\s*$", re.I)
+
+
+def _bied_fallback_name(cell, g, top, page_w, page_h):
+    """Nazwa, gdy pod znaczkiem nie ma nagłówka WIELKIMI LITERAMI.
+
+    1) nagłówek WIELKIMI LITERAMI nad znaczkiem / obok niego („SOK JABŁKOWY | RIVIVA 1L”),
+    2) opis drobnym drukiem z gramaturą („Śledzik na raz Lisner; 100g”) — napisy z opakowań
+       na zdjęciach (bez gramatury) są pomijane.
+    """
+    good = [o for o in cell if o.conf >= 0.3]
+    ups = [o for o in good if o.conf >= 0.5 and _is_upper_name(o.text) and o.y0 <= g.y1 + 0.01 * page_h
+           and o.h < 0.035 * page_h and not UP_STOP.search(o.text)
+           and not re.search(r"rodzaj|\b(od|do)\b\s*\d|taniej|%|^\W*(e|em|mo|moj)\W|produkty?\s*grat|^\W*polsk",
+                             o.text, re.I)
+           and not JUNK_NAME.search(clean_text(o.text)) and len(re.sub(r"\W", "", o.text)) >= 4]
+    upper_name = None
+    grp = _aligned_group(ups, 2.2)
+    if grp:
+        name = re.sub(r"\*+", "", " ".join(clean_text(o.text) for o in grp))
+        name = re.sub(r"\s+([,;:])", r"\1", re.sub(r"\s+", " ", name)).strip(" ,;:|")
+        if re.fullmatch(r"WSZYSTKIE|PRODUKTY|WSZYSTKIE PRODUKTY", name):
+            name = ""
+        if plausible_name(name) and len(name) >= 6:
+            if len(name.split()) >= 2:
+                return name
+            upper_name = name  # pojedynczy wyraz (np. „STRONG”) — wolimy opis z gramaturą, jeśli jest
+    desc = [o for o in good if BIED_DESC.match(clean_text(o.text)) and not BIED_DESC_JUNK.match(clean_text(o.text))
+            and not STOP_WORDS.search(o.text) and len(re.findall(r"[a-ząćęłńóśźż]", o.text)) >= 4
+            and o.h < 0.03 * page_h]
+    for first in sorted(desc, key=lambda o: o.y0):
+        parts = [clean_text(first.text)]
+        nxt = [o for o in good if o is not first and abs(o.x0 - first.x0) <= 25
+               and 0 < o.y0 - first.y0 <= 1.9 * max(first.h, 14)
+               and not STOP_WORDS.search(o.text) and not BIED_DESC_JUNK.match(clean_text(o.text))
+               and not PRICE_RE.search(o.text.replace(" ", ""))]
+        if nxt:
+            parts.append(clean_text(min(nxt, key=lambda o: o.y0).text))
+        name = re.sub(r"\s+", " ", " ".join(parts)).strip(" ,;:|")
+        if re.search(r"\d\s?(g|ml|l|kg)\b|\d+x\d|rolk|na wagę|szt", name, re.I) and plausible_name(name):
+            return re.sub(r"\s*(przed\s*obni\S*|/).*$", "", name).strip(" ,;:")
+    return upper_name
+
 def _bied_tile(boxes, g, top, page_w, page_h, min_h):
     """Szczegóły kafelka Biedronki od kotwicy g (słowo „GRATIS” albo „DRUGI ZA”)."""
     # granice kafelka: kolumna znaczka; dół = następny znaczek „GRATIS” poniżej albo +30% strony
@@ -327,6 +374,8 @@ def _bied_tile(boxes, g, top, page_w, page_h, min_h):
         name = None  # nagłówek bez „WSZYSTKIE” bywa elementem dekoracji — nie zgadujemy
     if name and not plausible_name(name):
         name = None
+    if name is None:
+        name = _bied_fallback_name(cell, g, top, page_w, page_h)
     cell_text = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: (round(o.y0 / 12), o.x0)))
     lim_box = next((o for o in cell if re.search(r"limit", o.text, re.I) and o.y0 > g.y1), None)
     y_lim = lim_box.y0 if lim_box else y_end
@@ -619,13 +668,13 @@ def auchan_section_dates(boxes: list[OBox], x: float, y: float, page_w: float, y
 
 ST_PLUS = re.compile(r"^([1-9])\+([1-9])$")
 ST_PCT = re.compile(r"^[-–](\d{2})%$")
-ST_SECOND_WORD = re.compile(r"^(drug[iae]|trzeci\w*|czwart\w*|kolejn\w*)$", re.I)
+ST_SECOND_WORD = re.compile(r"^(drug(?:i|a|ie)|trzeci\w*|czwart\w*|kolejn\w*)$", re.I)
 ST_DATES = re.compile(r"(\d{1,2})(?:\.(\d{1,2}))?\s*[-–]\s*(\d{1,2})\.(\d{1,2})(?!\d)")
 ST_NAME_CUT = re.compile(r";|\s(?:Gratis|Rabat) nalicza|\sNajniższa cena|\sCena nie|\sLimit|\sNie dotyczy|\s[Pp]rzy zakupie|"
                          r"\s\d+,\d+(?:-\d+,\d+)?\s*zł/")
 ST_PACK = re.compile(r"\s(\d[\d,\-–. x]*\s?(?:g|kg|ml|l|szt\.?|t\.|opak\.?|rolk[ai]|rolek|kaps\.?|tabl\.?)(?:\W.*)?)$", re.I)
 ST_JUNK = re.compile(r"^(SUPERCENA|TYLKO|SPRZEDAŻ|PROMOCJE|PROMOCJA|HITY|CENA|NOWOŚĆ|LIMIT|GRATIS|OD|DO|KUPON|"
-                     r"1/2|WWW|OFERTA|Z APLIKACJĄ|BEZ APLIKACJI|PRZY|NAJNIŻSZA)\b")
+                     r"1/2|LITRA|WWW|OFERTA|ALKOHOL|Z APLIKACJĄ|BEZ APLIKACJI|PRZY|NAJNIŻSZA)\b")
 ST_OK_CHARS = re.compile(r"[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźżÉéÈèÄäÖöÜüÔôÁá0-9\s,.;:%/()&'’!+\-–\"„”*®]")
 _UP_START = re.compile(r"^[A-ZĄĆĘŁŃÓŚŹŻÉÄÖÜ][A-ZĄĆĘŁŃÓŚŹŻÉÄÖÜ’'&!.\-]{2,}")
 
@@ -643,7 +692,7 @@ def _merge_desc_blocks(blocks: list[Block]) -> list[Block]:
         if i in used:
             continue
         cur = Block(b.x0, b.y0, b.x1, b.y1, b.text)
-        while ";" not in cur.text and "nalicza" not in cur.text:
+        while _UP_START.match(clean_text(cur.text)) and ";" not in cur.text and "nalicza" not in cur.text:
             nxt = next((j for j, c in enumerate(bl) if j not in used and j != i and 0 <= c.y0 - cur.y1 <= 3
                         and min(c.x1, cur.x1) - max(c.x0, cur.x0) > 0), None)
             if nxt is None:
@@ -658,7 +707,9 @@ def _merge_desc_blocks(blocks: list[Block]) -> list[Block]:
 def stokrotka_name(text: str) -> tuple[str | None, str | None]:
     """Opis kafelka -> (nazwa, gramatura). Zwraca (None, None), gdy blok nie wygląda na opis produktu."""
     t = clean_text(text)
-    t = re.sub(r"^[\d\s,/]+(?=[A-ZĄĆĘŁŃÓŚŹŻ]{3})", "", t)
+    if re.match(r"^1/2\s|^\d+\s*(?:/|LITR)", t):
+        return None, None
+    t = re.sub(r"^[\d\s,]+(?=[A-ZĄĆĘŁŃÓŚŹŻ]{3})", "", t)
     if not _UP_START.match(t) or ST_JUNK.match(t) or not _readable(t[:80]):
         return None, None
     m = ST_NAME_CUT.search(t)
@@ -670,6 +721,8 @@ def stokrotka_name(text: str) -> tuple[str | None, str | None]:
         head = head[: mp.start()]
     name = head.strip(" ,.-–")
     words = name.split()
+    if len(words) < 2 and not pack:
+        return None, None  # pojedyncze słowo bez gramatury to zwykle urwany fragment opisu
     if len(name) < 4 or len(words) > 12 or not any(re.search(r"[A-ZĄĆĘŁŃÓŚŹŻ]{3}", w) for w in words):
         return None, None
     return name, pack
@@ -715,9 +768,9 @@ def stokrotka_offers_from_page(words: list[Block], blocks: list[Block]) -> list[
         t = w.text.strip()
         m = ST_PLUS.match(t)
         if m:
-            g = next((v for v in ws if v is not w and v.text.upper().startswith("GRATIS") and abs(v.y0 - w.y1) <= 14
-                      and abs(v.cx - w.cx) <= 40 or (v is not w and v.text.upper().startswith("GRATIS")
-                                                      and abs(v.cy - w.cy) <= 6 and 0 <= v.x0 - w.x1 <= 15)), None)
+            g = next((v for v in ws if v is not w and v.text.upper().startswith("GRATIS") and (
+                (w.y0 < v.y0 <= w.y1 + 14 and abs(v.cx - w.cx) <= 40)
+                or (abs(v.cy - w.cy) <= 6 and 0 <= v.x0 - w.x1 <= 15))), None)
             if g is not None:
                 anchors.append((Block(min(w.x0, g.x0), min(w.y0, g.y0), max(w.x1, g.x1), max(w.y1, g.y1),
                                       f"{t} GRATIS"), Promo(int(m.group(1)), int(m.group(2)), f"{t} GRATIS")))
@@ -743,8 +796,8 @@ def stokrotka_offers_from_page(words: list[Block], blocks: list[Block]) -> list[
     pairs = []
     for ai, (a, promo) in enumerate(anchors):
         for di, (b, name, pack) in enumerate(descs):
-            if b.y0 > a.y1 + 10:
-                continue
+            if b.y0 > a.y0:
+                continue  # opis kafelka stoi nad znaczkiem lub na jego wysokości
             vy = max(0.0, a.y0 - b.y1)
             hx = max(0.0, b.x0 - a.x1, a.x0 - b.x1)
             if vy > 200 or hx > 170:
@@ -769,3 +822,185 @@ def stokrotka_offers_from_page(words: list[Block], blocks: list[Block]) -> list[
             out.append({"promo": promo, "name": None, "pack": None, "anchor": a.text, "desc": None,
                         "dates_text": _section_dates_text(blocks, a), "evidence": a.text, "bbox": None})
     return out
+
+
+# --------------------------------------------------------------------------
+# Dino: strony gazetki to obrazy (PDF bez warstwy tekstu), ale API sklepu podaje
+# „hotspoty” — dokładne nazwy produktów z pozycją (%) na stronie. OCR szuka znaczka
+# „N+M GRATIS”; nazwę bierzemy z hotspotu, którego nazwa najlepiej pasuje do tekstu
+# wokół znaczka (opis kafelka: „Figurka Mikołaj Deliss 60 g … przy zakupie 6 szt.”).
+# --------------------------------------------------------------------------
+
+DINO_PLUS = re.compile(r"^\W*([1-9]\d?)\s*\+\s*([1-9]\d?)\W*$")
+DINO_STOP = {"cena", "przy", "zakupie", "szt", "najnizsza", "dni", "przed", "obnizka", "rodzaje", "gratis",
+             "promocji", "bez", "opak", "zl", "kg", "mix", "ml", "the", "dla", "pusz", "puszka"}
+
+
+def _dino_words(t: str) -> set[str]:
+    from .normalize import norm_name
+    return {w for w in norm_name(t).split() if len(w) >= 3 and not any(c.isdigit() for c in w) and w not in DINO_STOP}
+
+
+def dino_clean_name(name: str) -> str:
+    t = clean_text(name)
+    t = re.sub(r"\s+(?:BN|ZI|WI|LA|JE)\d{2}\b", "", t)
+    t = re.sub(r"\s*\((?:P|K)\)\s*$", "", t)
+    return re.sub(r"\s+szt\.?$", "", t).strip()
+
+
+DINO_JUNK_LINE = re.compile(r"^(cena|najni|przed|obni|cena bez|promocji|za szt|przy zakupie|mieszaj|dowoln|\W*$)", re.I)
+
+
+def _dino_block(boxes, anchor, page_w):
+    """Linie opisu nad „Cena przy zakupie …” wyrównane do tej samej lewej krawędzi."""
+    col = [o for o in boxes if abs(o.x0 - anchor.x0) <= 0.03 * page_w and o.y1 <= anchor.y0 + 4 and o is not anchor]
+    lines, cur = [], anchor
+    for o in sorted(col, key=lambda o: -o.y0):
+        if cur.y0 - o.y1 > 1.2 * max(cur.h, 30):
+            break
+        if DINO_JUNK_LINE.match(clean_text(o.text)):
+            break
+        if re.search(r"[@#{}\[\]<>|~^]", o.text):
+            break  # logo / napis z opakowania nad opisem
+        lines.insert(0, o)
+        cur = o
+        if len(lines) >= 4:
+            break
+    below = [o for o in boxes if o.y0 >= anchor.y0 - 4 and o.y0 <= anchor.y0 + 6 * anchor.h
+             and o.x0 >= anchor.x0 - 0.03 * page_w and o.x0 <= anchor.x0 + 0.35 * page_w]
+    return lines, below
+
+
+def dino_offers_from_page(boxes: list[OBox], page_w: float, page_h: float, hotspots: list[dict],
+                          read_badge=None) -> list[dict]:
+    """Kafelki „N+M GRATIS” ze strony Dino. hotspots: [{name, price, x, y}] (x, y w % strony).
+
+    Znaczek: „N+M” nad słowem „GRATIS”. Opis kafelka: linie nad „Cena przy zakupie 1 szt.”
+    (nazwa, gramatura), dalej „Cena za szt. przy zakupie K szt.”, gdzie K = N+M.
+    Nazwa: z hotspotu sklepu, jeśli jednoznacznie pasuje do odczytanego opisu, inaczej z OCR.
+    """
+    out = []
+    for g in boxes:
+        if not re.search(r"^\W*gr?at[i1l]s\W*$", g.text, re.I) or g.h < 0.010 * page_h:
+            continue
+        above = [o for o in boxes if o is not g and DINO_PLUS.match(o.text) and o.y1 <= g.y0 + 0.6 * g.h
+                 and g.y0 - o.y1 <= 1.5 * g.h and min(o.x1, g.x1) - max(o.x0, g.x0) > 0.3 * (g.x1 - g.x0)]
+        m = DINO_PLUS.match(min(above, key=lambda o: g.y0 - o.y1).text) if above else None
+        if not m and read_badge is not None:
+            bw = g.x1 - g.x0
+            txt = read_badge(int(g.x0 - 0.15 * bw), int(g.y0 - 2.6 * g.h), int(g.x1 + 0.15 * bw), int(g.y0 + 0.1 * g.h))
+            m = DINO_PLUS.match(txt or "")
+        if not m:
+            continue
+        paid, free = int(m.group(1)), int(m.group(2))
+        if paid > 20 or free > 20 or free > paid:
+            continue
+        badge = min([g] + above, key=lambda o: o.y0)
+        k = paid + free
+        # „Cena przy zakupie” należąca do znaczka: na prawo/pod znaczkiem, najbliżej
+        cands = []
+        for o in boxes:
+            if not re.match(r"^\W*cena\s+przy\s+zakup", clean_text(o.text), re.I):
+                continue
+            if not (g.x0 - 0.1 * page_w <= o.x0 <= g.x1 + 0.35 * page_w and badge.y0 - 0.06 * page_h <= o.y0 <= g.y1 + 0.22 * page_h):
+                continue
+            lines, below = _dino_block(boxes, o, page_w)
+            btxt = " ".join(clean_text(b.text) for b in sorted(below, key=lambda b: (round(b.y0 / 15), b.x0)))
+            confirm = bool(re.search(rf"zakupie\s*{k}\s*(szt|opak)|\b{k}\s*(szt|opak)", btxt, re.I))
+            d = ((o.x0 - g.x1) ** 2 + (o.y0 - g.y0) ** 2) ** 0.5
+            cands.append((not confirm, d, o, lines, btxt))
+        cands.sort(key=lambda c: (c[0], c[1]))
+        rec = {"paid": paid, "free": free, "name": None, "pack": None, "hotspot": None, "regular": None,
+               "cheapest_free": False, "evidence": f"{paid}+{free} GRATIS", "bbox": [badge.x0, badge.y0, g.x1, g.y1]}
+        if cands:
+            _, _, o, lines, btxt = cands[0]
+            texts = [clean_text(b.text) for b in lines]
+            if len(texts) >= 2 and re.fullmatch(r"[A-ZĄĆĘŁŃÓŚŹŻ0-9]+", texts[0]):
+                texts = texts[1:]  # pojedynczy wyraz z logo nad opisem
+            pack = None
+            if texts and re.search(r"\d\s?(g|kg|ml|l|szt)\b|rodzaj", texts[-1], re.I):
+                pack = texts.pop()
+            ocr_name = re.sub(r"\s*-\s*-?\s*", "-", re.sub(r"[\"“”„]", "", " ".join(texts))).strip(" ,;-")
+            mr = re.search(r"przy\s*zakupie\s*1\s*(?:szt|opak)\.?\s*[-–~]?\s*\(?(\d{1,3}[,.]\d{2})", btxt, re.I)
+            rec["regular"] = mr.group(1).replace(".", ",") if mr else None
+            rec["cheapest_free"] = bool(re.search(r"najta[nń]sz", btxt, re.I))
+            rec["evidence"] = f"{paid}+{free} GRATIS | {ocr_name} | {pack or ''} | {btxt[:200]}"
+            multi = bool(re.search(r"rodzaj", pack or "", re.I)) and len(_dino_words(ocr_name)) >= 3
+            best = None if multi else _dino_match_hotspot(ocr_name, pack, hotspots)
+            ow = _dino_words(ocr_name)
+            if not re.match(r"[A-ZĄĆĘŁŃÓŚŹŻ]", ocr_name):
+                ow = set()  # urwany opis (zaczyna się małą literą) — nie zgadujemy
+            if best is not None:
+                rec["name"], rec["hotspot"] = dino_clean_name(best["name"]), best
+            elif len(ow) >= 1 and len(ocr_name) >= 6 and sum(c.isalpha() for c in ocr_name) >= 0.7 * len(ocr_name.replace(" ", "")):
+                rec["name"], rec["pack"] = ocr_name, pack
+            ys = [b.y1 for b in lines] + [o.y1]
+            rec["bbox"] = [max(0, min(badge.x0, o.x0) - 0.25 * page_w), max(0, min([badge.y0] + [b.y0 for b in lines]) - 0.04 * page_h),
+                           min(page_w, max(g.x1, max(b.x1 for b in lines + [o])) + 0.02 * page_w), min(page_h, max(ys) + 0.10 * page_h)]
+        if rec["name"] is None and not cands:
+            hsp = _dino_hotspot_by_text(boxes, g, badge, page_w, page_h, hotspots)
+            if hsp is not None:
+                rec["name"], rec["hotspot"] = dino_clean_name(hsp["name"]), hsp
+                hx, hy = hsp["x"] * page_w / 100, hsp["y"] * page_h / 100
+                rec["bbox"] = [max(0, min(badge.x0, hx) - 0.12 * page_w), max(0, min(badge.y0, hy) - 0.10 * page_h),
+                               min(page_w, max(g.x1, hx) + 0.12 * page_w), min(page_h, max(g.y1, hy) + 0.12 * page_h)]
+        out.append(rec)
+    return out
+
+
+def _dino_pack(t: str | None):
+    m = re.search(r"(\d+(?:[.,]\d+)?)\s?(kg|g|ml|l)\b", t or "", re.I)
+    if not m:
+        return None
+    return m.group(1).replace(",", ".").lstrip("0") + m.group(2).lower()
+
+
+def _dino_match_hotspot(ocr_name: str, pack: str | None, hotspots: list[dict]):
+    """Hotspot pasujący do odczytanego opisu: słowa nazwy + zgodna gramatura."""
+    ow = _dino_words(ocr_name)
+    op = _dino_pack(pack) or _dino_pack(ocr_name)
+    cands = []
+    for hsp in hotspots:
+        hw = _dino_words(hsp["name"])
+        hp = _dino_pack(hsp["name"])
+        if op and hp and op != hp:
+            continue  # inna gramatura -> inny produkt
+        common = len(hw & ow) if hw and ow else 0
+        jac = common / len(hw | ow) if hw and ow else 0.0
+        cover = common / len(hw) if hw else 0.0
+        cands.append((jac, common, cover, op is not None and op == hp, hsp))
+    cands.sort(key=lambda c: (-c[0], -c[1]))
+    if cands and cands[0][0] >= 0.5 and (len(cands) == 1 or cands[0][0] > cands[1][0]):
+        return cands[0][4]
+    strong = [c for c in cands if c[1] >= 2 and c[2] >= 0.5]
+    if len(strong) == 1:
+        return strong[0][4]
+    same_pack = [c for c in cands if c[3]]
+    if len(same_pack) == 1 and (same_pack[0][1] >= 1 or not ow or len(ocr_name) < 12):
+        return same_pack[0][4]
+    return None
+
+
+def _dino_hotspot_by_text(boxes, g, badge, page_w, page_h, hotspots):
+    """Zapasowo: hotspot, którego nazwa najlepiej pokrywa się z tekstem wokół znaczka (z wagą odległości)."""
+    gcx, gcy = (g.x0 + g.x1) / 2, (g.y0 + g.y1) / 2
+    near = [o for o in boxes if abs((o.x0 + o.x1) / 2 - gcx) <= 0.4 * page_w
+            and badge.y0 - 0.10 * page_h <= (o.y0 + o.y1) / 2 <= g.y1 + 0.25 * page_h]
+    scored = []
+    for hsp in hotspots:
+        hw = _dino_words(hsp["name"])
+        if not hw:
+            continue
+        score, seen = 0.0, set()
+        for o in sorted(near, key=lambda o: ((o.x0 + o.x1) / 2 - gcx) ** 2 + ((o.y0 + o.y1) / 2 - gcy) ** 2):
+            common = (hw & _dino_words(o.text)) - seen
+            if not common:
+                continue
+            seen |= common
+            d = (((o.x0 + o.x1) / 2 - gcx) ** 2 + ((o.y0 + o.y1) / 2 - gcy) ** 2) ** 0.5
+            score += sum(len(w) for w in common) / (1 + d / (0.12 * page_w)) ** 2
+        scored.append((score, hsp))
+    scored.sort(key=lambda t: -t[0])
+    if scored and scored[0][0] >= 2.5 and (len(scored) == 1 or scored[0][0] >= 1.5 * scored[1][0]):
+        return scored[0][1]
+    return None

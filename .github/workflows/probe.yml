@@ -3,27 +3,11 @@ on:
   push:
     branches: [probe]
 permissions:
-  contents: write
+  contents: read
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-pol
-          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
-          pip install -q easyocr requests pillow pytesseract
-      - uses: actions/cache/restore@v4
-        with:
-          path: ~/.EasyOCR
-          key: easyocr-models-pl-en-v1
+      - run: pip install -q requests beautifulsoup4 pyyaml
       - run: python probe/probe.py
-        env:
-          OMP_NUM_THREADS: "4"
-      - run: |
-          git config user.name Maria; git config user.email designcampaignmarket@users.noreply.github.com
-          git add -f out24; git commit -qm "probe out24"; git push -q origin HEAD:probe

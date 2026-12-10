@@ -137,3 +137,19 @@ stores:
     options:
       max_leaflets: 6
       skip_pattern: "kupon|kalendarz"
+
+  - id: dino
+    name: Dino
+    adapter: dino
+    enabled: true
+    publish: true
+    note: "Odczyt automatyczny z obrazów gazetki — nazwy z danych Dino, sprawdź szczegóły w gazetce."
+    url: https://marketdino.pl/gazetki/lista/standard
+    source_type: API gazetek (api.marketdino.pl/api/v1/promo_news/promo-news/) + OCR obrazów stron
+    region: ogólnopolska
+    verification_status: verified
+    restrictions: "PDF bez warstwy tekstu — znaczki N+M GRATIS czytane OCR; rabaty „drugi tańszy -50%” pomijane."
+    last_checked: 2026-12-03
+    options:
+      max_leaflets: 6
+      time_budget_min: 30
