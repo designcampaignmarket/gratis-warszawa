@@ -202,3 +202,26 @@ def test_rossmann_brand_wide_promo():
     m, amb = match_promos_to_products(text, [{"title": "NIVEA, dwufazowy płyn do demakijażu oczu, 125 ml",
                                               "photoSharingUrl": "https://x/y.jpg"}])
     assert not amb and m[0][1]["title"] == "Produkty NIVEA" and m[0][0].label == "2+1 GRATIS"
+
+
+def test_complete_name_adds_noun_from_tile_text():
+    from src.quality import complete_name
+    assert complete_name("BIAŁY, 1 KG: DIAMANT, KRÓLEWSKI", "6+4 | BIAŁY; 1 KG: | POLSKI CUKIER; | 6+4") == \
+        "CUKIER BIAŁY, 1 KG: DIAMANT, KRÓLEWSKI"
+    assert complete_name("DELIKATESOWY MADERO, 400 ML", "1+1 | MADERO, 400 ML | MAJONEZ") == "MAJONEZ DELIKATESOWY MADERO, 400 ML"
+    assert complete_name("HALIBUT", "x | MASŁO") == "HALIBUT"
+    assert complete_name("MASŁO EKSTRA ŁACIATE", "MLEKO") == "MASŁO EKSTRA ŁACIATE"
+
+
+def test_merge_keeps_different_pack_sizes_apart():
+    from src.quality import merge_near_duplicates
+    base = {"store": "Stokrotka", "product_name_pl": "NAPÓJ PEPSI, MIRINDA", "promo_label": "2+1 GRATIS",
+            "valid_from": "2026-12-10", "valid_to": "2026-12-16", "regular_unit_price_grosz": None, "confidence": 0.75}
+    got = merge_near_duplicates([{**base, "pack_size": "330 ml"}, {**base, "pack_size": "500 ml"}])
+    assert len(got) == 2
+
+
+def test_dino_regular_from_promo_unit_price():
+    from src.adapters.dino import regular_from_promo_unit
+    assert regular_from_promo_unit("2.66", 4, 2) == 399   # Figurka Mikołaj Deliss: 3,99 zł / 2,66 zł przy 6 szt.
+    assert regular_from_promo_unit("1.79", 2, 2) == 359   # Millano: 3,59 zł

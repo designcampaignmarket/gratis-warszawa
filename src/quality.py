@@ -16,7 +16,7 @@ from .normalize import clean_text, norm_name
 JUNK_NAMES = re.compile(
     r"^(kup\s+min\.?|opakowanie|przy\s+zakupie\b.*|magnetic|nasz[ae]?\s+spi[zż]ar\w*|spi[zż]arnia|w[eę]dlin|"
     r"zarbpie|plony\s+natur\W*|ser(?:ek)?|produkty?|wszystkie(?:\s+produkty)?|gratis|cena\b.*|najni[zż]sza\b.*|"
-    r"limit\b.*|oferta\b.*|promocja\b.*)$", re.I)
+    r"limit\b.*|oferta\b.*|promocja\b.*|do\s+wygrania\b.*|wygraj\b.*)$", re.I)
 GLUED = re.compile(r"^(PIWO|NAPÓJ|SOK|SER|MLEKO|KAWA|HERBATA|WODA|CZEKOLADA)(?=[A-ZĄĆĘŁŃÓŚŹŻ]{4})")
 
 
@@ -71,6 +71,9 @@ def merge_near_duplicates(offers: list[dict]) -> list[dict]:
         for k in out:
             if k["store"] != o["store"] or k["promo_label"] != o["promo_label"] or not _overlap(k, o):
                 continue
+            pk, po = (k.get("pack_size") or "").lower(), (o.get("pack_size") or "").lower()
+            if pk and po and re.sub(r"\W", "", pk) != re.sub(r"\W", "", po):
+                continue  # ten sam produkt w innej gramaturze (Pepsi 330 ml / 500 ml) — osobne oferty
             ck = set(_core(k["product_name_pl"]))
             if co == ck or (min(len(co), len(ck)) >= 2 and (co <= ck or ck <= co)):
                 hit = k
@@ -85,3 +88,36 @@ def merge_near_duplicates(offers: list[dict]) -> list[dict]:
         if not hit.get("image_url") and o.get("image_url"):
             hit["image_url"] = o["image_url"]
     return out
+
+
+PRODUCT_NOUNS = ("CUKIER", "MAJONEZ", "KETCHUP", "MUSZTARDA", "SOK", "NAPÓJ", "NAPOJE", "MLEKO", "PIWO", "KAWA", "HERBATA",
+                 "CZEKOLADA", "KARMA", "PŁYN", "PROSZEK", "SER", "SERKI", "JOGURT", "MASŁO", "MARGARYNA", "CHIPSY",
+                 "WODA", "BATON", "BATONY", "CIASTKA", "PAPIER", "RĘCZNIK", "SZAMPON", "ŻEL", "MAKARON", "KONSERWA",
+                 "PASTA", "KREM", "MYDŁO", "PIELUCHY", "OLEJ", "OLIWA", "MĄKA", "RYŻ", "KASZA", "PIERNIKI", "WAFLE",
+                 "CUKIERKI", "PRALINY", "KAPSUŁKI", "TABLETKI", "DEZODORANT", "PASZTET", "PARÓWKI", "KIEŁBASA",
+                 "SZYNKA", "BOCZEK", "ŚMIETANA", "TWARÓG", "PŁATKI", "MUSLI", "LODY", "DŻEM", "MIÓD", "ORZECHY")
+ADJ_FIRST = re.compile(r"^[A-ZĄĆĘŁŃÓŚŹŻ]+(?:OWY|OWA|OWE|NY|NA|NE|SKI|SKA|SKIE|CKI|CKA|ŁY|ŁA|ŁE|WY|WA|TY|TA)\b[,;]?\s")
+_NOUN_RE = re.compile(r"(?<![A-ZĄĆĘŁŃÓŚŹŻ])(" + "|".join(sorted(PRODUCT_NOUNS, key=len, reverse=True)) + r")(?![A-ZĄĆĘŁŃÓŚŹŻ])")
+
+
+def complete_name(name: str, evidence: str | None) -> str:
+    """Odczyt OCR bywa bez rzeczownika: „BIAŁY, 1 KG: DIAMANT…” przy „POLSKI CUKIER”,
+    „DELIKATESOWY MADERO” przy „MAJONEZ”. Dodaje rzeczownik z tekstu kafelka, gdy nazwa
+    zaczyna się od przymiotnika albo jest samą marką (jedno słowo + gramatura)."""
+    if not name or not evidence:
+        return name
+    up = name.upper()
+    if _NOUN_RE.search(up):
+        return name
+    words = re.findall(r"[A-Za-ząćęłńóśźżĄĆĘŁŃÓŚŹŻ]+", name)
+    if not (ADJ_FIRST.match(up + " ") or (len(words) <= 1 and re.search(r"\d", name))):
+        return name
+    ev = evidence.upper()
+    pos = ev.find(words[0].upper()) if words else -1
+    nouns = [(abs(m.start() - pos) if pos >= 0 else m.start(), m.group(1)) for m in _NOUN_RE.finditer(ev)]
+    if not nouns:
+        return name
+    dist, noun = min(nouns)
+    if pos >= 0 and dist > 120:
+        return name  # rzeczownik daleko — pewnie z innego kafelka
+    return f"{noun} {name}" if name.isupper() else f"{noun.capitalize()} {name}"

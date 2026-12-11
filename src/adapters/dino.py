@@ -54,6 +54,23 @@ def parse_leaflets(data: dict) -> list[dict]:
     return out
 
 
+def regular_from_promo_unit(price, paid: int, free: int) -> int | None:
+    """Hotspot Dino podaje cenę za sztukę w promocji („Cena za szt. przy zakupie 6 szt. – 2,66 zł”).
+    Cena regularna = cena promocyjna × (N+M) / N; ceny w sklepie kończą się zwykle na 9 gr,
+    więc zaokrąglamy do najbliższej takiej (±2 gr), np. 2,66 zł przy 4+2 -> 3,99 zł."""
+    try:
+        unit = round(float(str(price).replace(",", ".")) * 100)
+    except (TypeError, ValueError):
+        return None
+    if unit <= 0 or paid <= 0:
+        return None
+    raw = round(unit * (paid + free) / paid)
+    for d in (0, 1, -1, 2, -2):
+        if (raw + d) % 10 == 9:
+            return raw + d
+    return raw
+
+
 class DinoAdapter(Adapter):
     store_id = "dino"
     store_name = "Dino"
@@ -158,6 +175,8 @@ class DinoAdapter(Adapter):
                         except Exception:
                             img_rel = None
                     reg = to_grosz(t["regular"]) if t.get("regular") and not t["cheapest_free"] else None
+                    if reg is None and not t["cheapest_free"] and t.get("hotspot") and t["hotspot"].get("price"):
+                        reg = regular_from_promo_unit(t["hotspot"]["price"], t["paid"], t["free"])
                     res.offers.append(RawOffer(
                         store="Dino", product_name_pl=t["name"], promo=promo,
                         valid_from=lf["valid_from"], valid_to=lf["valid_to"], source_url=page_url,
