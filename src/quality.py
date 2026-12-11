@@ -26,6 +26,7 @@ def clean_product_name(name: str | None) -> str | None:
     t = re.sub(r"[;,]?\s*kraj\s+pochodzenia.*$", "", t, flags=re.I)
     t = re.sub(r"^(lub|oraz|albo|i)\s+", "", t, flags=re.I)
     t = GLUED.sub(r"\1 ", t)
+    t = re.sub(r"(?<!\d)100\s?9(?=\s|,|$)", "100%", t)                # OCR: „SOK 1009 POMARAŃCZA”
     t = re.sub(r"\s+\d{1,3}[,.]\d{2}\s*(zł)?$", "", t)          # „MLEKO UHT WYPASIONE 3,29”
     t = re.sub(r"\s+\d\s\d{2}$", "", t)                          # „PIWO HEINEKEN 3 99”
     t = re.sub(r"\s+[A-Za-ząćęłńóśźżĄĆĘŁŃÓŚŹŻ]+:$", "", t)      # „… PERSIL Proszek:”
