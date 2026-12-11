@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:07:13+01:00",
+ "generated_at": "2026-12-11T13:53:33+01:00",
  "items": [
   {
    "store": "Lidl",
@@ -49,11 +49,22 @@
    "store": "Biedronka",
    "status": "needs_review",
    "reason": "nieczytelna nazwa produktu",
+   "product_name_pl": "NASZA SPIZARNIA",
+   "promo_label": "1+1 GRATIS",
+   "valid_from": "2026-12-11",
+   "valid_to": "2026-12-13",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3y7aw8iu,title,tani-weekend-od-11-12#page=4",
+   "evidence_text": "1+1 GRATIS | [Exat4 (Mole_ | APKA | 1+1 | GRATIS] | NASZA | SPIZARNIA | SPIZARNIA | Aao | Ogorki konserwowe | Nasza Spizarnia; | Gopa | 9/450g | 48epwone | 870 | 6,99 | Cecaulat | poraprontocig | 13o30 | Limit dzienny | szt. gratis na kartę MB | PIĄTEK | ART; PRZEMYSŁ@WE; TEKSTYLIA; | ZABAWKIIKSIĄPKI | KUP MIN. L PRODUKTY PROMOCYJNE, | OTRZYMAJ NA KAŻDY"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "nieczytelna nazwa produktu",
    "product_name_pl": "SPIZARNIA",
    "promo_label": "DRUGI ZA 1 ZŁ",
    "valid_from": "2026-12-10",
    "valid_to": "2026-12-13",
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=6",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=4",
    "evidence_text": "DRUGI ZA 1 ZŁ | Moja | APKĄ | OGÓRKI NASZA | SPIŻARNIA | DRUGI ZA | Limit dzienny 4 szt.za 1zł | na kartę MB . | MIESZAJ | DOWOLNIE < | Drugitańszy | produktzaizł | SPYASZAIA | NASZA - | SPIZARNIA | 8c0*8w[ | Ogoaki | Konserwowe"
   },
   {
@@ -64,7 +75,7 @@
    "promo_label": "2+2 GRATIS",
    "valid_from": "2026-12-10",
    "valid_to": "2026-12-13",
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=21",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=19",
    "evidence_text": "2+2 GRATIS | APKĄ | KUKURYDZE | IGROSZKI | 2+2 | NASZA | SPIŻARNIA | GRATIS | Limit dzienny 2szt. gratis | na kartę MB. | MIESZAJ ~ | 2najtańsze | DOWOLNIE - | produkty gratis | NASZA - | SPIŻARNIA | Hne | GRosZek | KonseRwo | SPIZSZAIA | NASZ | RydZA | SPIZARA | NASZ , | 2k4 | SPIZARA | NASZA - | AuuRyc | Slodk | SPIZARNIA | KukuRyd | Slodre | Kukurydza | Siod"
   },
   {
@@ -75,7 +86,7 @@
    "promo_label": "2+1 GRATIS",
    "valid_from": "2026-12-10",
    "valid_to": "2026-12-13",
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=22",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=20",
    "evidence_text": "2+1 GRATIS | APKĄ | 2+1 | GRATIS | MAGNETIC | Olkalki korzenne | Sualualnykinai | Najtańszy produktgratis | WSZYSTKIE | PRODUKTY | ŚWIĄTECZNE | MAGNETIC | Oferta nie dotyczy produktów sprzedawanych na wagę | {HARTA (Moel | APKĄ | Sndt"
   },
   {
@@ -163,7 +174,7 @@
    "promo_label": "2+1 GRATIS",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-09",
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=32",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=34",
    "evidence_text": "2+1 GRATIS | PRODUKT | POLSKI | 2+1 GRATIS | KAZDE Z3 OPAKOWAŃ | 366 | Buraki gotowane | BIO, opak 500 | 7,32 zł/kg | Cenazu 1opak | 5,49 | przedobniźka / | pozapromocja: | 10,98/kg | Tylko | Wwytranych | selcpac"
   },
   {
@@ -174,7 +185,7 @@
    "promo_label": "2+1 GRATIS",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-09",
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=32",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=34",
    "evidence_text": "2+1 GRATIS | PRODUKT | POLSKI | 2+1 GRATIS | KAŻDE Z 3 OPAKOWAŃ | 4oo | Kukurydza polska | gotowana, opak. 450 9 | 8,89 zł/kg | Cena za 1opak. | 5,99 | przedobniżkal | 13,31/9 | pozapromocja"
   },
   {
@@ -192,9 +203,31 @@
    "store": "Biedronka",
    "status": "needs_review",
    "reason": "brak nazwy",
+   "promo_label": "-50%",
+   "page_number": 4,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3y7aw8iu,title,tani-weekend-od-11-12#page=4",
+   "evidence_text": "-50% | KUP MIN. L PRODUKTY PROMOCYJNE, | OTRZYMAJ NA KAŻDY | RABATU* | camrauk | Podukioostecn Dounc{aDonQIOLOSO4",
+   "valid_from": "2026-12-11",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 7,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=7",
+   "page_number": 5,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3y7aw8iu,title,tani-weekend-od-11-12#page=5",
+   "evidence_text": "1+1 GRATIS | 1+1 GRATIS | 349 | Awokado; szt. | cenaza Iszt. | przedobniżkąl | 6,99 | poza promocją | 509 TANIEJ | 499",
+   "valid_from": "2026-12-11",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 5,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=5",
    "evidence_text": "1+1 GRATIS | ROŻNE RODZAJE | CpdhoiNIE | MIESZAJ | 1+1 | Limit dzienny 3 szt.gratis na kartę MB. | GRATIS | Tanszy produktgratis | merci | merci | Cspa S?l-zn | {HARTĄ [MoJA | APKĄ",
    "valid_from": "2026-12-10",
    "valid_to": "2026-12-13"
@@ -204,8 +237,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "6+6 GRATIS",
-   "page_number": 8,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=8",
+   "page_number": 6,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=6",
    "evidence_text": "6+6 GRATIS | APKA | 1,5 L:LEKKO GAZOWANA, | NIEGAZOWANA | 0+ | GRATIS| | MAŁ | 6najtańszych | NAYĘCZOWIANKA | produktów gratis | MIESZAJ | DOWOLNIE - | NI | Limit dzienny 6 szt. | gratis na kartę MB. | NAŁĘCZOWIANKA | MIESZAJ ~ | DOWOLNIE <",
    "valid_from": "2026-12-10",
    "valid_to": "2026-12-13"
@@ -215,8 +248,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 10,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=10",
+   "page_number": 8,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=8",
    "evidence_text": "1+1 GRATIS | LUB | Moe | APKĄ | Lodronk | 1+1 | GRATIS | MQPEKZWAWIEDZE | GRATIS | Cenoz01009 | 6,49 | przedobnizkal | pozu promocjo: | 64904 | Limit dzienny 2opak. 0 mniejszej | wadze gratis na kartę MB | KaRP | Peat Ze Sr6ra | ZKARTĄ | LUB | MoJA",
    "valid_from": "2026-12-10",
    "valid_to": "2026-12-13"
@@ -225,10 +258,21 @@
    "store": "Biedronka",
    "status": "needs_review",
    "reason": "brak nazwy",
+   "promo_label": "-50%",
+   "page_number": 33,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=33",
+   "evidence_text": "-50% | ARBUZ MINI | Soczysty arbuz W mnieiszym | soczyste | Idealnie słodki, z delikatnym | miąższem | pestek. Doskonały | orzeźwiającą przekąskę. | na | Sięgnij po słodkiego, | kolory | soczystego arbuza | nieco | orzeźwienie zimą!",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-10"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 13,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=13",
-   "evidence_text": "1+1 GRATIS | 1+1 | GRATIS",
+   "page_number": 34,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=34",
+   "evidence_text": "1+1 GRATIS | 1+1 GRATIS | 349 | Awokado; szt. | cenaza Iszt. | przedobniżkąl | 6,99 | poza promocją | 509 TANIEJ | 499",
    "valid_from": "2026-12-10",
    "valid_to": "2026-12-13"
   },
@@ -236,12 +280,12 @@
    "store": "Biedronka",
    "status": "needs_review",
    "reason": "brak nazwy",
-   "promo_label": "-50%",
+   "promo_label": "1+1 GRATIS",
    "page_number": 35,
    "source_url": "https://www.biedronka.pl/pl/press,id,j3yld2hsa,title,codziennie-niskie-ceny-p-oferta-od-10-12#page=35",
-   "evidence_text": "-50% | ARBUZ MINI | Soczysty arbuz W mnieiszym | soczyste | Idealnie słodki, z delikatnym | miąższem | pestek. Doskonały | orzeźwiającą przekąskę. | na | Sięgnij po słodkiego, | kolory | soczystego arbuza | nieco | orzeźwienie zimą!",
+   "evidence_text": "1+1 GRATIS | 1+1 | GRATIS",
    "valid_from": "2026-12-10",
-   "valid_to": "2026-12-10"
+   "valid_to": "2026-12-13"
   },
   {
    "store": "Biedronka",
@@ -275,6 +319,17 @@
    "evidence_text": "1+1 GRATIS | Moje | 1+1 | GRATIS | {TGr | MONINI | {EsSanola) | Tańszy produkt gratis | Classico | DOISZME | oxfCSn | Limit dzienny 1szt. gratis na kartę MB. | EErA coy | WSZYSTKIE PRODUKTY PEDIGREE",
    "valid_from": "2026-12-10",
    "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+2 GRATIS",
+   "page_number": 3,
+   "source_url": "https://www.biedronka.pl/pl/press,id,1wsdocgzt,title,festiwal-nabiau-od-8-12#page=3",
+   "evidence_text": "2+2 GRATIS | 7g | Bouronke | 10,00 zł/kg | Cena | iza1: | szt | 2+2 | przedobniżką | poza promocją: | Limit dzienny 4 szt. | GRATIS | KAŻDA Z 4 SZTUK | 250 | Kasia",
+   "valid_from": "2026-12-08",
+   "valid_to": "2026-12-09"
   },
   {
    "store": "Biedronka",
@@ -314,8 +369,19 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 35,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=35",
+   "page_number": 32,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=32",
+   "evidence_text": "1+1 GRATIS | 1+1 GRATIS | 349 | Awokado; szt. | cenaza Iszt. | przedobniżkąl | 6,99 | poza promocją | 509 TANIEJ | 499",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 33,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j3uxppgx3,title,codziennie-niskie-ceny-p-oferta-od-07-12#page=33",
    "evidence_text": "1+1 GRATIS | 1+1 GRATIS | KAZDA Z 2 SZTUK | 349 | Awokado Hass, szt. | Cenaza1szt. | przedobniżka/ | 6,99 | pozapromocja:",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-09"
@@ -374,17 +440,6 @@
    "evidence_text": "2+1 GRATIS | 2+1 | Judiuo | GRATIS | 6au6igo | 3W1 ŻEL | DO MYCIA | 92 | CIAŁA / WŁOSÓW | BAMBINO | DZIECIAKI, 1L | RÓŻNE RODZAJE",
    "valid_from": "2026-12-07",
    "valid_to": "2026-12-13"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+2 GRATIS",
-   "page_number": 3,
-   "source_url": "https://www.biedronka.pl/pl/press,id,1wsdocgzt,title,festiwal-nabiau-od-8-12#page=3",
-   "evidence_text": "2+2 GRATIS | 7g | Bouronke | 10,00 zł/kg | Cena | iza1: | szt | 2+2 | przedobniżką | poza promocją: | Limit dzienny 4 szt. | GRATIS | KAŻDA Z 4 SZTUK | 250 | Kasia",
-   "valid_from": "2026-12-08",
-   "valid_to": "2026-12-09"
   },
   {
    "store": "Auchan",
@@ -666,9 +721,9 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
-   "page_number": 63,
-   "source_url": "https://marketdino.pl/gazetka/380#strona-63",
-   "evidence_text": "2+2 GRATIS |  |  | Cena przy zakupie 6,59 z0 (11,97 zł/kg) bez koesewansuku | 67929 (5,97 zł/kg) przed obniżką: 6,29z} LSLLER",
+   "page_number": 64,
+   "source_url": "https://marketdino.pl/gazetka/380#strona-64",
+   "evidence_text": "2+2 GRATIS |  |  | Cena przy zakupie 6,59 z0 (11,97 zł/kg) bez kopserwanszku @7929 (5,97 zł/kg) przed obniżką: 6,29z} 1FSLLER",
    "valid_from": "2026-12-09",
    "valid_to": "2026-12-15"
   }
