@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T10:11:18+01:00",
+ "generated_at": "2026-12-14T20:23:29+01:00",
  "items": [
   {
    "store": "Lidl",
@@ -264,6 +264,17 @@
    "evidence_text": "1+1 GRATIS | Moje | 1+1 | GRATIS | {TGr | MONINI | {EsSanola) | Tańszy produkt gratis | Classico | DOISZME | oxfCSn | Limit dzienny 1szt. gratis na kartę MB. | EErA coy | WSZYSTKIE PRODUKTY PEDIGREE",
    "valid_from": "2026-12-10",
    "valid_to": "2026-12-13"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+2 GRATIS",
+   "page_number": 3,
+   "source_url": "https://www.biedronka.pl/pl/press,id,1wt20qnbl,title,festiwal-wdlin-od-15-12#page=3",
+   "evidence_text": "2+2 GRATIS | MQJA | APKĄ | TARCZYŃSKI | 2+2 | GRATIS| | TARCZYŃSKI | PAROWKI | Proaitańszratis | Z SZYNKI | MIESZAJ | gis9x^ | DOWOLNIE< | BEZ",
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-19"
   },
   {
    "store": "Auchan",
@@ -545,8 +556,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
-   "page_number": 63,
-   "source_url": "https://marketdino.pl/gazetka/380#strona-63",
+   "page_number": 64,
+   "source_url": "https://marketdino.pl/gazetka/380#strona-64",
    "evidence_text": "2+2 GRATIS |  |  | Cena przy zakupie 6,59 z0 (11,97 zł/kg) bez kopserwanszku @7929 (5,97 zł/kg) przed obniżką: 6,29z} 1FSLLER",
    "valid_from": "2026-12-09",
    "valid_to": "2026-12-15"
