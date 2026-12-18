@@ -383,6 +383,21 @@ def _bied_tile(boxes, g, top, page_w, page_h, min_h):
               and not re.search(r"\b(od|do)\b|\d[.,]\d{1,2}\s*[-–]", o.text, re.I) and o.x0 <= g.x0 + 0.2 * page_w
               and o.h < 0.03 * page_h]
     regular = PRICE_RE.search(min(prices, key=lambda o: o.y0).text).group(1).replace(".", ",") if prices else None
+    if regular is None:
+        # „Cena za 1 szt. poza promocją: 4,99” — OCR często: „Cenaza Iszt.”, „pozapromocja:”
+        labels = [o for o in cell if re.search(r"cena\s*za\s*[1il]\s*(szt|opak)|poza\s*promoc", o.text, re.I)]
+        cand = []
+        for lab in labels:
+            for o in cell:
+                mp = PRICE_RE.search(o.text)
+                if not mp or "/" in o.text or re.search(r"\b(od|do)\b|z\s*30", o.text, re.I) or o.h >= 0.03 * page_h:
+                    continue
+                dy = abs((o.y0 + o.y1) / 2 - (lab.y0 + lab.y1) / 2)
+                dx = max(0.0, o.x0 - lab.x1, lab.x0 - o.x1)
+                if dy <= 3.5 * max(lab.h, 12) and dx <= 0.12 * page_w:
+                    cand.append((dy + dx, mp.group(1)))
+        if cand:
+            regular = min(cand)[1].replace(".", ",")
     after = " | ".join(clean_text(o.text) for o in sorted(cell, key=lambda o: o.y0) if o.y0 > g.y0)
     lim = re.search(r"limit\s*dzienny\s*(\d+)\s*(szt|opak)", after, re.I)
     return {"name": name, "regular": regular,
@@ -718,6 +733,10 @@ def stokrotka_name(text: str) -> tuple[str | None, str | None]:
     mp = ST_PACK.search(head)
     if mp:
         pack = mp.group(1).strip(" ,.")
+        mu = re.match(r"^[\d,\-–. x]*?\s?(?:\d+(?:,\d+)?\s?(?:g|kg|ml|l|szt\.?|t\.|opak\.?|rolk[ai]|rolek|kaps\.?|tabl\.?))"
+                      r"(?:\s?[-–x]\s?\d+(?:,\d+)?\s?(?:g|kg|ml|l|szt\.?|t\.?))*", pack, re.I)
+        if mu:
+            pack = mu.group(0).strip(" ,.-–")  # „1 kg 444” -> „1 kg”, „500 ml PŁYN VAN” -> „500 ml”
         head = head[: mp.start()]
     name = head.strip(" ,.-–")
     words = name.split()

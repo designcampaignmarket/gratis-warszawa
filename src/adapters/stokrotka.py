@@ -104,7 +104,7 @@ class StokrotkaAdapter(Adapter):
             slug, vf, vt = lf["slug"], lf["valid_from"], lf["valid_to"]
             viewer = VIEW.format(slug=slug)
             res.leaflets.append({"id": slug, "url": viewer, "valid_from": str(vf), "valid_to": str(vt)})
-            key = f"v2:{slug}:{vf}:{vt}"
+            key = f"v3:{slug}:{vf}:{vt}"
             keep.add(key)
             cached = cache.get(key)
             if cached is None or any(f.get("img") and not os.path.exists(os.path.join("site", f["img"]))

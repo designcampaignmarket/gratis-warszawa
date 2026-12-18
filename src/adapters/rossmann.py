@@ -32,6 +32,39 @@ def leaflet_dates(text: str):
     return date(y1, m1, d1), date(y2, m2, d2)
 
 
+BRAND_RE = re.compile(r"na\s+(wybrane\s+)?produkty\s+", re.I)
+BRAND_STOP = re.compile(r"^(cena|najniższa|tylko|100|\d)", re.I)
+
+
+def brand_promo_near(text: str, start: int, end: int, window: int = 130):
+    """„na (wybrane) produkty Marka1, Marka2 i Marka3” w pobliżu hasła promocji -> (tytuł, [marki])."""
+    best = None
+    for m in BRAND_RE.finditer(text):
+        dist = m.start() - end if m.start() >= end else start - m.end()
+        if dist > window or dist < -5:
+            continue
+        toks, words = [], []
+        for tok in text[m.end(): m.end() + 80].split():
+            core = tok.strip(",.;:")
+            if BRAND_STOP.match(core) or not core:
+                break
+            if core.lower() in ("i", "oraz", "&"):
+                toks.append(core)
+                continue
+            if not (core[0].isupper() or core[0] == "&"):
+                break
+            toks.append(tok)
+            words.append(core)
+        if not words:
+            continue
+        brands = " ".join(toks).strip(" ,;:")
+        brands = re.sub(r"\s+(i|oraz|&)$", "", brands)
+        title = ("Wybrane produkty " if m.group(1) else "Produkty ") + brands
+        if best is None or dist < best[0]:
+            best = (dist, title, words)
+    return (best[1], best[2]) if best else None
+
+
 def match_promos_to_products(page_text: str, products: list[dict]) -> tuple[list[tuple], list[str]]:
     """Hasło promocji -> produkt o najbliższej (w tekście strony) nazwie. Zwraca (dopasowania, niejednoznaczne)."""
     text = clean_text(page_text)
@@ -53,6 +86,14 @@ def match_promos_to_products(page_text: str, products: list[dict]) -> tuple[list
         phrase = m.group(0)
         promo = parse_promo(phrase) or parse_second_for(phrase)
         if not promo:
+            continue
+        brand = brand_promo_near(text, m.start(), m.end())
+        if brand:
+            # „2+1 GRATIS na produkty Rimmel, Max Factor i Bourjois” — promocja na całą markę
+            title, words = brand
+            photo = next((p for p in products if any(w.lower() in (p.get("title") or "").lower() for w in words)), None)
+            matches.append((promo, {"title": title, "photoSharingUrl": (photo or {}).get("photoSharingUrl"),
+                                    "webshopUrl": None, "_brand": True}, phrase))
             continue
         near = sorted(((abs(pos - m.start()), p) for pos, p in anchors if pos >= 0), key=lambda x: x[0])
         if near and near[0][0] <= 250 and (len(near) == 1 or near[1][0] - near[0][0] > 40):
