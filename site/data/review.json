@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:26:57+01:00",
+ "generated_at": "2026-12-19T10:55:08+01:00",
  "items": [
   {
    "store": "Kaufland",
@@ -153,6 +153,17 @@
    "source_url": "https://www.biedronka.pl/pl/press,id,j462m19aa,title,tani-weekend-od-18-12#page=2",
    "evidence_text": "1+1 GRATIS | [r | Moa | grania | 1+1 | Kasia | [GRATIS] | Z Kasiq Cisie upiccr | Margarynd Kasia, | 7180199 | 250 | Kasia",
    "valid_from": "2026-12-18",
+   "valid_to": "2026-12-19"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+2 GRATIS",
+   "page_number": 3,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j462m19aa,title,tani-weekend-od-18-12#page=3",
+   "evidence_text": "2+2 GRATIS | CIASTKA | 2+2 | CDIESZME | GRATIS",
+   "valid_from": "2026-12-19",
    "valid_to": "2026-12-19"
   },
   {
@@ -589,8 +600,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "7+3 GRATIS",
-   "page_number": 5,
-   "source_url": "https://marketdino.pl/gazetka/385#strona-5",
+   "page_number": 7,
+   "source_url": "https://marketdino.pl/gazetka/385#strona-7",
    "evidence_text": "7+3 GRATIS |  |  | Cena przy zakupie Cena przy zakupie 1 szt. 4,29 zł) (8,58 zł/I) Cena za szt. przy zakupie Cena za szt. przy zakupie 10 szt. 3,00 zł) (6,00 zł/l) Najniższa cena z 30 dni Najniższa cena z 30 dni przed o",
    "valid_from": "2026-12-18",
    "valid_to": "2026-12-20"
