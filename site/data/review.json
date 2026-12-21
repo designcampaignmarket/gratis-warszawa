@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:43:37+01:00",
+ "generated_at": "2026-12-21T11:40:25+01:00",
  "items": [
   {
    "store": "Kaufland",
@@ -46,78 +46,12 @@
    "evidence_text": "Cena z kartą | Kup 1+1 gratis"
   },
   {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "LIPTON | Herbata czarna | 1+1 GRATIS | 24,99 | opak. 92 x 1.5 g | CENA REGULARNA: 24,99 zł/szt. ( 0,27 zł/szt.)",
-   "url": "https://www.aldi.pl/produkt-szczegoly/herbata-czarna-80072740000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "LIPTON | Herbata czarna Earl Grey | 1+1 GRATIS | 24,99 | opak. 92 x 2 g | CENA REGULARNA: 24,99 zł/szt. (0,27 zł/szt.)",
-   "url": "https://www.aldi.pl/produkt-szczegoly/herbata-czarna-earl-grey-80186870000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "LIPTON | Herbata czarna Yellow Label | 1+1 GRATIS | 19,99 | opak. 92 x 2 g | CENA REGULARNA: 19,99 zł/sz. ( 0,22 zł/szt. )",
-   "url": "https://www.aldi.pl/produkt-szczegoly/herbata-czarna-yellow-label-89080002.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "PRINGLES | Chipsy | 2+2 GRATIS | 9,99 | opak. 165 g | CENA REGULARNA: 9,99 zł./szt. ( 60,55 zł/kg)",
-   "url": "https://www.aldi.pl/produkt-szczegoly/chipsy-28440000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "PRINGLES | Chipsy | 2+2 GRATIS | 9,99 | opak. 185 g | CENA REGULARNA: 9,99 zł/szt. ( 54,00 zł/kg)",
-   "url": "https://www.aldi.pl/produkt-szczegoly/chipsy-80210810000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "PRINGLES | Chipsy | 2+2 GRATIS | 9,99 | opak. 165 g | CENA REGULARNA: 9,99 zł/szt. (60,55 zł/kg)",
-   "url": "https://www.aldi.pl/produkt-szczegoly/chipsy-80167550000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "Nutella | 1+1 GRATIS | 18,99 | słoik 350 g",
-   "url": "https://www.aldi.pl/produkt-szczegoly/nutella-29170000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "Ptasie Mleczko | 1+1 GRATIS | 18,89 | opak. 340 g | CENA REGULARNA: 18,89 zł/szt. ( 55,56 zł/kg )",
-   "url": "https://www.aldi.pl/produkt-szczegoly/ptasie-mleczko-36640000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "Lody jak dawniej | 1+1 GRATIS | 20,99 | opak. 900 ml | CENA REGULARNA: 20,99 zł/szt. ( 23,32 zł/l )",
-   "url": "https://www.aldi.pl/produkt-szczegoly/lody-jak-dawniej-80066080000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "Olej rzepakowy | 1+1 GRATIS | 9,99 | butelka 1 l | CENA REGULARNA: 9,99 zł/szt. (9,99 zł/l)",
-   "url": "https://www.aldi.pl/produkt-szczegoly/olej-rzepakowy-7010000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "Piwo Žatecký Světlý Ležák | 8+8 GRATIS | 4,49 | puszka 0,5 l | CENA REGULARNA: 4,49 zł/szt. ( 8,98 zł/l )",
-   "url": "https://www.aldi.pl/produkt-szczegoly/piwo-zatecky-svetly-lezak-80218340000.html"
-  },
-  {
    "store": "Biedronka",
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 17,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=17",
+   "page_number": 19,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=19",
    "evidence_text": "2+1 GRATIS | APKĄ | Blaronka | 2+1 | GRATIS | Najtańszy produkt gratis | kartę MB | gratis | na",
    "valid_from": "2026-12-20",
    "valid_to": "2026-12-21"
@@ -126,9 +60,20 @@
    "store": "Biedronka",
    "status": "needs_review",
    "reason": "brak nazwy",
+   "promo_label": "2+2 GRATIS",
+   "page_number": 36,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=36",
+   "evidence_text": "2+2 GRATIS | ZABAWKI 2+2 GRATIS\" .",
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-23"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 35,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=35",
+   "page_number": 37,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=37",
    "evidence_text": "2+1 GRATIS | koszy | 2+1 GRATIS\" .",
    "valid_from": "2026-12-20",
    "valid_to": "2026-12-23"
@@ -138,8 +83,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
-   "page_number": 65,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=65",
+   "page_number": 67,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=67",
    "evidence_text": "2+2 GRATIS | APKĄ | 2+2 | GRATIS| | 2naitańsze | produkty | 'gratis",
    "valid_from": "2026-12-20",
    "valid_to": "2026-12-23"
@@ -149,8 +94,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "9+3 GRATIS",
-   "page_number": 68,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=68",
+   "page_number": 70,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=70",
    "evidence_text": "9+3 GRATIS | CMESZ | DOWOINIE - | polaris; | 9+3 | polaris; | SUPERCENA",
    "valid_from": "2026-12-20",
    "valid_to": "2026-12-23"
@@ -160,11 +105,22 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 81,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=81",
+   "page_number": 83,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=83",
    "evidence_text": "2+1 GRATIS | 2+1 | GRATIS| | Najtańszy produktgratis | Ge | er | Gerber: | Ge | '12 | Gerber | Warzywa | 2kurczakiem | ikasza",
    "valid_from": "2026-12-20",
    "valid_to": "2026-12-23"
+  },
+  {
+   "store": "Stokrotka",
+   "status": "needs_review",
+   "reason": "nieczytelna nazwa produktu",
+   "product_name_pl": "PRZ KO",
+   "promo_label": "3+1 GRATIS",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-28",
+   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/katalog-boze-narodzenie-1069.html",
+   "evidence_text": "3+1 GRATIS | PRZ KO 35 g; Gratis 3+1 GRATIS"
   },
   {
    "store": "Stokrotka",
@@ -380,33 +336,11 @@
    "status": "needs_review",
    "reason": "nie rozpoznano opisu produktu",
    "promo_label": "1+1 GRATIS",
-   "page_number": 16,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1505.html",
+   "page_number": 51,
+   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/katalog-boze-narodzenie-1069.html",
    "evidence_text": "1+1 GRATIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 41,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1505.html",
-   "evidence_text": "2+1 GRATIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "6+2 GRATIS",
-   "page_number": 54,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1505.html",
-   "evidence_text": "6+2 GRATIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-20"
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-28"
   },
   {
    "store": "Stokrotka",
@@ -414,43 +348,21 @@
    "reason": "nie rozpoznano opisu produktu",
    "promo_label": "2+1 GRATIS",
    "page_number": 62,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1505.html",
+   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/katalog-boze-narodzenie-1069.html",
    "evidence_text": "2+1 GRATIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-20"
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-28"
   },
   {
    "store": "Stokrotka",
    "status": "needs_review",
    "reason": "nie rozpoznano opisu produktu",
    "promo_label": "1+1 GRATIS",
-   "page_number": 63,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1505.html",
-   "evidence_text": "1+1 GRATIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "DRUGI ZA 1 ZŁ",
    "page_number": 67,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1505.html",
-   "evidence_text": "drugi za 1 zł",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "7+3 GRATIS",
-   "page_number": 7,
-   "source_url": "https://marketdino.pl/gazetka/385#strona-7",
-   "evidence_text": "7+3 GRATIS |  |  | Cena przy zakupie Cena przy zakupie 1 szt. 4,29 zł) (8,58 zł/I) Cena za szt. przy zakupie Cena za szt. przy zakupie 10 szt. 3,00 zł) (6,00 zł/l) Najniższa cena z 30 dni Najniższa cena z 30 dni przed o",
-   "valid_from": "2026-12-18",
-   "valid_to": "2026-12-20"
+   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/katalog-boze-narodzenie-1069.html",
+   "evidence_text": "1+1 GRATIS",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-28"
   },
   {
    "store": "Dino",
@@ -493,17 +405,6 @@
    "page_number": 75,
    "source_url": "https://marketdino.pl/gazetka/383#strona-75",
    "evidence_text": "6+4 GRATIS | Piwo |  | Cena przy zakupie 1 szt. (3,99 zł (7,98 zł/I) Cena za szf. przy zakupie 10 szt. 2,39 z0 (4,78 zł/I) Najniższa cena z 30 dni przed obniżką: 2,49 zł Nie łączy się z ofertą 11 za 10",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 113,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-113",
-   "evidence_text": "2+1 GRATIS",
    "valid_from": "2026-12-16",
    "valid_to": "2026-12-22"
   }
