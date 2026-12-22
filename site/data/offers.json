@@ -1,440 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-22T11:42:37+01:00",
- "last_success_at": "2026-12-22T11:42:37+01:00",
+ "generated_at": "2026-12-23T00:37:22+01:00",
+ "last_success_at": "2026-12-23T00:37:22+01:00",
  "offers": [
-  {
-   "id": "77d1843b0ccfe549",
-   "store": "Dino",
-   "product_name_pl": "Ananas suszony 150g",
-   "category": "Inne",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "1+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "1+1",
-   "is_equal_promo": true,
-   "paid_qty": 1,
-   "free_qty": 1,
-   "regular_unit_price_grosz": 1099,
-   "bundle_price_grosz": 1099,
-   "effective_unit_price_grosz": 550,
-   "savings_grosz": 1099,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-50",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 50,
-   "evidence_text": "1+1 GRATIS | Ananas suszony | 150 g | Cena przy zakupie 1 sZt. 10,99 zł) (73,27 zł/kg) Cena za szt. przy zakupie 2 szt. 5,49 zł (36,60 zł/kg) Najniższa cena z 30 dni przed obniżką: 8,49 zł",
-   "image_url": "img/dino/54ea114b848e2862.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "9097d87e13feb7da",
-   "store": "Dino",
-   "product_name_pl": "Chrupeczki marchewkowe serduszka Gerber 28g",
-   "category": "Owoce i warzywa",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "1+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "1+1",
-   "is_equal_promo": true,
-   "paid_qty": 1,
-   "free_qty": 1,
-   "regular_unit_price_grosz": 699,
-   "bundle_price_grosz": 699,
-   "effective_unit_price_grosz": 350,
-   "savings_grosz": 699,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-15",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 15,
-   "evidence_text": "1+1 GRATIS | Chrupki marchewkowe serduszka Gerber | | Cena przy zakupie 6,99 z/ (249,64 zł/kg) 1 szt. Cena za szt. przy zakupie Deser kaszka mleczna 2 szt. 3,49 zł (124,64 zł/kg) 2 Najniższa cena z 30 dni Ijabłkami przed obniżką: (,99 2ł 190 g 31,53 zł/k",
-   "image_url": "img/dino/57b29fcf78e328f2.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "6a793e928cba6c6b",
-   "store": "Dino",
-   "product_name_pl": "Czekolada mleczna Wedel 90g",
-   "category": "Słodycze i przekąski",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "2+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "2+1",
-   "is_equal_promo": false,
-   "paid_qty": 2,
-   "free_qty": 1,
-   "regular_unit_price_grosz": 799,
-   "bundle_price_grosz": 1598,
-   "effective_unit_price_grosz": 533,
-   "savings_grosz": 799,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-8",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 8,
-   "evidence_text": "2+1 GRATIS | Czekolada Wedel | | Cena przy zakupie 1 szt. 7,99 zł 99,88 zł/kg) (79,90 Cena za szt. przy zakupie 3 szt. 5,32 zł (53,20 66,50 zł/kg) Najniższa cena z 30 dni",
-   "image_url": "img/dino/e633cce32aa9ea56.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "6fa76cea8bf7ffe4",
-   "store": "Dino",
-   "product_name_pl": "Drops Mentos",
-   "category": "Inne",
-   "pack_size": "różne rodzaje, 37,5",
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "2+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "2+1",
-   "is_equal_promo": false,
-   "paid_qty": 2,
-   "free_qty": 1,
-   "regular_unit_price_grosz": 269,
-   "bundle_price_grosz": 538,
-   "effective_unit_price_grosz": 179,
-   "savings_grosz": 269,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": "Można łączyć różne rodzaje",
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-5",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 5,
-   "evidence_text": "2+1 GRATIS | Drops Mentos | różne rodzaje, 37,5 | Cena przy zakupie 1 szt. 2,69 zł (70,79 71,73 zł /kg) zakupie 3 szt. Cena za szt. przy 1,79 2ł (47,11 47,73 zł/kg) Najniższa cena z 30 dniprzed obniżką: 2,69 zł Chunky 2+2 Ssie GRaTIS",
-   "image_url": "img/dino/cbbf51db90710db4.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "cd476cc2b412414f",
-   "store": "Dino",
-   "product_name_pl": "Kabanosy drobiowe Gryzzale Tarczyński 90g",
-   "category": "Mięso i ryby",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "1+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "1+1",
-   "is_equal_promo": true,
-   "paid_qty": 1,
-   "free_qty": 1,
-   "regular_unit_price_grosz": 499,
-   "bundle_price_grosz": 499,
-   "effective_unit_price_grosz": 250,
-   "savings_grosz": 499,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-66",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 66,
-   "evidence_text": "1+1 GRATIS",
-   "image_url": "img/dino/ae0ab18f4a3e6810.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "6fe4d3f5f0aa6f7c",
-   "store": "Dino",
-   "product_name_pl": "Kukurydza konserwowa Warzyw Moc 340/285g",
-   "category": "Owoce i warzywa",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "2+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "2+1",
-   "is_equal_promo": false,
-   "paid_qty": 2,
-   "free_qty": 1,
-   "regular_unit_price_grosz": 399,
-   "bundle_price_grosz": 798,
-   "effective_unit_price_grosz": 266,
-   "savings_grosz": 399,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-35",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 35,
-   "evidence_text": "2+1 GRATIS | Kukurydza konserwowa Warzyw Moc | | Cena przy zakupie 3,99 27 (14,00 zł/kg) 1 szt. Cena za szt. przy zakupie 3 szt. 2,66 zł (9,33 zł/kg) Najniższa cena z 30 dni przed obniżką: (2,99 2ł MOlYL",
-   "image_url": "img/dino/d1b978663100e1cb.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "f31f12f57921392f",
-   "store": "Dino",
-   "product_name_pl": "Piwo Corona extra 330ml 4,5% but. bzzw",
-   "category": "Alkohol",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "4+2 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "4+2",
-   "is_equal_promo": false,
-   "paid_qty": 4,
-   "free_qty": 2,
-   "regular_unit_price_grosz": 599,
-   "bundle_price_grosz": 2396,
-   "effective_unit_price_grosz": 399,
-   "savings_grosz": 1198,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-73",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 73,
-   "evidence_text": "4+2 GRATIS | Nie łączy się z ofertą 11 za 10 Piwo Corona Extra | | Cena przy zakupie Fiwo 1 szt. 5,99 zł (18,15 zł/l) Cena za szt. przy zakupie 6 szt. 3,99 zł (12,09 zł/l) Najniższa cena z 30 dni przed obniżką: (4,99 2ł Nie łączy się Z ofertą 11 za 10",
-   "image_url": "img/dino/8f0d274b2f2b296e.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "dc44c04cdb8fc8f8",
-   "store": "Dino",
-   "product_name_pl": "Piwo Warka jasne pełne 0,5l 5,2% puszka",
-   "category": "Alkohol",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "7+5 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "7+5",
-   "is_equal_promo": false,
-   "paid_qty": 7,
-   "free_qty": 5,
-   "regular_unit_price_grosz": 419,
-   "bundle_price_grosz": 2933,
-   "effective_unit_price_grosz": 244,
-   "savings_grosz": 2095,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-77",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 77,
-   "evidence_text": "7+5 GRATIS | Piwo Warka Jasne Pełne | | 4 Cena przy zakupie odówce, 3ROWARDE 1 szt. 4,19 z7 (8,38 zł/I) Cena za szt. przy zakupie coiemnoe 12 szt. 2,44 zł (4,88 zł/l) 0,551 Najniższa cena z 30 dni przed obniżką: 2,75 2ł Croduk%",
-   "image_url": "img/dino/4d3d19cf793ccf2f.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "5a72397ae042509d",
-   "store": "Dino",
-   "product_name_pl": "Sok pomarańczowy Wosana 1l",
-   "category": "Napoje",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "3+3 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "3+3",
-   "is_equal_promo": true,
-   "paid_qty": 3,
-   "free_qty": 3,
-   "regular_unit_price_grosz": 399,
-   "bundle_price_grosz": 1197,
-   "effective_unit_price_grosz": 200,
-   "savings_grosz": 1197,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-3",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 3,
-   "evidence_text": "3+3 GRATIS | Sok pomarańczowy Wosana | 1l | Cena przy zakupie 1 szt. 3,99 zł Cena za szt. przy zakupie 6 szt. 1,99 zł Najniższa cena z 30 dni obniżką: (,49 2ł przed Woda gazowana mineralna niskonasycona Muszynianka",
-   "image_url": "img/dino/c921865ef8450279.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "51542cf6e96831c7",
-   "store": "Dino",
-   "product_name_pl": "Wkład olejowy regulowany BIO9 Płomyk 260g 4 dni",
-   "category": "Inne",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "2+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "2+1",
-   "is_equal_promo": false,
-   "paid_qty": 2,
-   "free_qty": 1,
-   "regular_unit_price_grosz": 599,
-   "bundle_price_grosz": 1198,
-   "effective_unit_price_grosz": 399,
-   "savings_grosz": 599,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-100",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 100,
-   "evidence_text": "2+1 GRATIS | Wkład olejowy regulowany BIO9 Płomyk czas | | Cena przy zakupie 1 szt. 5,99 z7 (23,04 zł/kg) Cena za szt. przy zakupie 3 szt. 3,99 27 (15,35 zł/kg) Najniższa cena z 30 dni przed obniżką: (,49 z7",
-   "image_url": "img/dino/fb18f28e85c1ae70.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "c02e6f50e451031f",
-   "store": "Dino",
-   "product_name_pl": "Zabawka pojazd Hot Wheels",
-   "category": "Inne",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "2+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "2+1",
-   "is_equal_promo": false,
-   "paid_qty": 2,
-   "free_qty": 1,
-   "regular_unit_price_grosz": 799,
-   "bundle_price_grosz": 1598,
-   "effective_unit_price_grosz": 533,
-   "savings_grosz": 799,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-85",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 85,
-   "evidence_text": "2+1 GRATIS | Zabawka pojazd Hot Wheels | | Cena przy zakupie 1 szt. 7,99 z0 Cena za szt. przy zakupie 5,32 zł 3 szt Najniższa cena z 30 dni przed obniżką: 6,39 z9",
-   "image_url": "img/dino/f5d25e5d6d5882b5.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "d1f9021290884a0c",
-   "store": "Dino",
-   "product_name_pl": "Zupa barszcz czerwony instant Winiary 60g",
-   "category": "Inne",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "2+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "2+1",
-   "is_equal_promo": false,
-   "paid_qty": 2,
-   "free_qty": 1,
-   "regular_unit_price_grosz": 299,
-   "bundle_price_grosz": 598,
-   "effective_unit_price_grosz": 199,
-   "savings_grosz": 299,
-   "currency": "PLN",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/383#strona-112",
-   "source_type": "official_ocr",
-   "leaflet_id": "383",
-   "page_number": 112,
-   "evidence_text": "2+1 GRATIS",
-   "image_url": "img/dino/622395592f744a64.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
   {
    "id": "1f07dd58b4afbb75",
    "store": "Aldi",
@@ -469,7 +37,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/09_pantry/09-54_processed-foods/09-54-05_whole-foods/pl/80170560000/0/80170560000-0-2-ALL_SEASONS_PODGRZYBEK_SUSZONY_40G_1.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d4a513cb6cb18b0f",
@@ -505,7 +73,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/10_non-alcoholic-beverages/10-80_carbonates/10-80-01_softdrinks-fruit-carbonates/pl/80206410000/0/80206410000-0-2-K._COCA_COLA_ZERO_2L_PET.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3c6ade5921898486",
@@ -541,7 +109,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/03_breakfast/03-45_coffee-cocoa/03-45-01_instant-coffee/pl/80077080000/0/8007708_dallmayr_kawa_rozpuszczalna_01.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1b0b0dec1baeb66d",
@@ -577,43 +145,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/pds-asset-migration/6855/pl/6855_5.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
-  },
-  {
-   "id": "96f2071b8f1a7224",
-   "store": "Aldi",
-   "product_name_pl": "Kaki",
-   "category": "Inne",
-   "pack_size": "sztuka",
-   "region": "PL (oferta ogólnopolska)",
-   "promo_label": "-50%",
-   "promo_kind": "discount",
-   "discount_pct": 50,
-   "promo_type": "rabat-50",
-   "is_equal_promo": false,
-   "paid_qty": 1,
-   "free_qty": 0,
-   "regular_unit_price_grosz": 499,
-   "bundle_price_grosz": 249,
-   "effective_unit_price_grosz": 249,
-   "savings_grosz": 250,
-   "currency": "PLN",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-23",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://www.aldi.pl/produkt-szczegoly/kaki-62060000.html",
-   "source_type": "official_structured",
-   "leaflet_id": "aldi-pon--sr--21-23-12-Swieze-warzywa-i-owoce",
-   "page_number": null,
-   "evidence_text": "Kaki | 50% TANIEJ | 2,49 | sztuka | 4,99 zł to najniższa cena sprzed pierwszej obniżki.",
-   "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-07_exotic-fruits/pl/62060000/0/62060000-0-1-KAKI_SZT.png",
-   "confidence": 0.95,
-   "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "30d2942712268cd3",
@@ -649,7 +181,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/16_household/16-06_detergents-cleaners/16-06-09_automotive-care/pl/72770000/0/7277_6.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1728e8a8f233ca53",
@@ -677,15 +209,15 @@
    "purchase_limit": "2 opak",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 2 opak; Można łączyć różne rodzaje; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=80",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=86",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 80,
+   "page_number": 86,
    "evidence_text": "1+1 GRATIS | gE\"c@e | RÓŻNE RODZAJE | 1+1 | Creatine | GRATIS | Creatine | G0 | WVE | ACTIVE | Tańszy produktgratis | Limit dzienny 2 opak. gratis na kartę MB. | Ważny jest zrównoważony sposób żywienia oraz zdrowy tryb życia. | WSZYSTKIE ZNICZE | HrtĄ (Mole | NĄ | CHOINKA",
    "image_url": "img/biedronka/7b788f2829375fc3.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1e9eb4dab49e329d",
@@ -721,7 +253,7 @@
    "image_url": "img/biedronka/021aa1b656fee0b5.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fa7a16d8bff6d7da",
@@ -749,15 +281,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=59",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=65",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 59,
+   "page_number": 65,
    "evidence_text": "2+1 GRATIS | AnAnAS | PlastRY | 2+1 | 2+1 | GRATIS | GRATIS | ANANAS PLASTRY W SYROPIE | BRZOSKWINIA POŁÓWKI W SYROPIE | NASZA SPIŻARNIA, 565 G/340G | NASZA SPIŻARNIA, 820 G/480 G | Cenaza Iszt. | 6,99 | Cenaza Iszt. | poza promocja | 20,E4kg | pozapromocja | Bakello",
    "image_url": "img/biedronka/2fa13f7353ba6a3d.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "e6959229666e642b",
@@ -793,7 +325,7 @@
    "image_url": "img/biedronka/61c21816ef0b4b36.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "67019c2df0ae3087",
@@ -829,7 +361,7 @@
    "image_url": "img/biedronka/93233e870d2133fd.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "e58cfd2440a6c0b5",
@@ -865,7 +397,7 @@
    "image_url": "img/biedronka/0fd1a717fc08d393.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f1cc4e7cd9d0260e",
@@ -893,15 +425,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=59",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=65",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 59,
+   "page_number": 65,
    "evidence_text": "2+1 GRATIS | SPIŻARNIA | BRZOSKWINIE | 2+1 | 2+1 | W SYRopie | GRATIS | GRATIS| | BRZOSKWINIA POŁÓWKI W SYROPIE | SELER WIÓRKI NASZA SPIŻARNIA, | NASZA SPIŻARNIA, 820 G/480 G | 320 G/170 G | Cenaza Iszt. | 7,75 | Cenaza Iszt. | pozapromocja | 16,18kg | pozapromocja | (Bakello",
    "image_url": "img/biedronka/ad2d20a0bcf25d9e.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "27830723bda60863",
@@ -937,7 +469,7 @@
    "image_url": "img/biedronka/c9bc8f40ba5ad9d1.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d6d178abf495c328",
@@ -973,7 +505,7 @@
    "image_url": "img/biedronka/e5c819c837ab0fbf.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "6502f9b119e5eafb",
@@ -1009,7 +541,7 @@
    "image_url": "img/biedronka/1d501819146bc699.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b33ac58fcec24c32",
@@ -1045,7 +577,7 @@
    "image_url": "img/biedronka/17d6d9392b0c0316.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "666a0218491ba2f0",
@@ -1081,7 +613,7 @@
    "image_url": "img/biedronka/d6c9cffc1d010870.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f1f981044785be1c",
@@ -1109,15 +641,15 @@
    "purchase_limit": null,
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=25",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=27",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 25,
+   "page_number": 27,
    "evidence_text": "1+1 GRATIS | APKĄ | DEZODORANTY | IANTYPERSPIRANTY | 1+1 | Limit dzienny 2 szt. gratis | na kartę MB | MIESZAJ | GRATIS | DOWOLNIE < | Tańszy produktgratis | abhr Fheshness | CeoruvechAT | GARNICR | Moerc | OuSnc | Riginal | KLFormal | ADIDAS | Rexona | XL FoRMAT | Dove | SPORT | FRESH | NIVEA | ori",
    "image_url": "img/biedronka/024b0e020a2a723a.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3b10205df0c731f1",
@@ -1153,7 +685,7 @@
    "image_url": "img/biedronka/db9343b06e1d9398.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "bd7461a50c526c0f",
@@ -1189,7 +721,7 @@
    "image_url": "img/biedronka/74f1e8418a63cc4a.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b09bbb0993b0575d",
@@ -1225,7 +757,7 @@
    "image_url": "img/biedronka/ffea4c6a30fe7b7d.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1c02abc18f8b1940",
@@ -1253,15 +785,15 @@
    "purchase_limit": null,
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=14",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=16",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 14,
+   "page_number": 16,
    "evidence_text": "1+1 GRATIS | APKĄ | EXCLUSIVE, 250 | 1+1 | Cena za Iszt. | 29,99 | poza promocją: | 119,96/kg | Limit dzienny 2 szt. gratis | na kartę MB. | GRATIS| | Tchibc | Exclusive | Tchibc | Exclusive | ORIgINAl | Well Balanced TASTE | 000000 | ORIgiNAl | 25090 | WelL Balanced TaStE | 000000 | 250g0 '",
    "image_url": "img/biedronka/36b2fef154405b0a.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f20042bd0930a468",
@@ -1297,7 +829,7 @@
    "image_url": "img/biedronka/fec1d828584300dd.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f59a4b3102b85dbf",
@@ -1325,15 +857,15 @@
    "purchase_limit": "3 szt",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 3 szt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=54",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=60",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 54,
+   "page_number": 60,
    "evidence_text": "DRUGI ZA 1 ZŁ | Mo2e | MARINERO | DRUGI ZA | FILET Z SaNDACZA | skora | FILETY Z SANDACZA ZE SKÓRĄ | MARINERO, 405 G | 4059 | Cenaza Iszt. | 29,99 | przedobniżka/ | poza promocjF | 74,05/kg | Limit dzienny 3 szt. za 1zł na kartę MB. | V10 | I1/1664 | MARINERO | KREWETKI BIAŁE | vannamei | ilaa | DrU",
    "image_url": "img/biedronka/452869ae8054cee4.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "498458e9f49acac9",
@@ -1361,15 +893,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=59",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=65",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 59,
+   "page_number": 65,
    "evidence_text": "2+1 GRATIS | SPIŻARNIA | Aslak | Adryhoa | 2+1 | GRATIS| | GRZYBY MARYNOWANE | NASZA SPIŻARNIA, 280 G/150 G: | MAŚLAK ZWYCZAJNY, PODGRZYBEK BRUNATNY | 9,99 | Cenaza Iszt. | poza promocja: | c6co/kg | NASZA",
    "image_url": "img/biedronka/9cad658c1cd89d0d.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7df1a51554c9b873",
@@ -1397,15 +929,15 @@
    "purchase_limit": null,
    "conditions_pl": "Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=24",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=26",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 24,
+   "page_number": 26,
    "evidence_text": "2+2 GRATIS | KOSMETYKI | 2+2 | DO MAKIJAŻU | ISTYLIZACJI | GRATIS | PAZNOKCI | NIUQI | MIESZAJ _ | Prsitańszratis | DOWOLNIE - | 0e071 | Ml QI | MIU QI | VUO | BAZA | COLOR | Uv/LED | IIUQ | UVILED | 9 | 8; | VI | SKIN | VIUQI | DAP | zs | MATT | DKŁAD | , | [sunAc | PRESSED Fro) | NIUQI | 5 | KLAC ",
    "image_url": "img/biedronka/1fc673ada1366c61.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a86c997b41998c46",
@@ -1441,7 +973,7 @@
    "image_url": "img/biedronka/eb9f27fb6fd2c9f7.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d67b30ed6a198c7e",
@@ -1477,7 +1009,7 @@
    "image_url": "img/biedronka/d6a59eaa3702d18f.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3f944c8e83b0bc66",
@@ -1513,7 +1045,7 @@
    "image_url": "img/biedronka/b0cc9a5ff19a738d.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a6fd8916030a7081",
@@ -1541,15 +1073,15 @@
    "purchase_limit": null,
    "conditions_pl": "Można łączyć różne rodzaje",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=81",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=87",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 81,
+   "page_number": 87,
    "evidence_text": "DRUGI ZA 1 ZŁ | DRUGI ZA | ZAKUPIE 2 | KITTY | KAŻDA Z 2 SZTUK | 2\" | 1075 | 2*99 | KARMA DLA KOTA | Sucha karma | W SASZETKACH KITTY; 4XIOO G: | dla kota Kitty; 2 kg | W SOSIE, W GALARETCE | różne rodzaje | 5,38 zł/kg | Cenaza 1opak. | 5,99 | pozapromocja: | Nainizszacena | 14,98/kg | 23Odni przed ",
    "image_url": "img/biedronka/1f2de8f014e359be.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "106e68d7cfa75cc9",
@@ -1577,15 +1109,15 @@
    "purchase_limit": null,
    "conditions_pl": "Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=22",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=24",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 22,
+   "page_number": 24,
    "evidence_text": "3+1 GRATIS | KARMA DLA PSA | 3+1 | PUFFI; 1250 G: | ZWOŁOWINĄ, | GRATIS | ZJAGNIĘCINĄ, | Z CIELĘCINĄ, Z DROBIEM | Najtańszy produkt gratis | ereon | 1hno J0u | Tcea | MIESZAJ | DOWOLNIE = | aoj | 1ie9nk | 1cors | aonl | 2wovowine | PuFF | PuFFi | PuFFi) | dielecina | relacinou | sjegniecinq | wolovz",
    "image_url": "img/biedronka/d3f93f89f364a1df.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a7543da998b76c51",
@@ -1613,15 +1145,15 @@
    "purchase_limit": null,
    "conditions_pl": "Można łączyć różne rodzaje",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=81",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=87",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 81,
+   "page_number": 87,
    "evidence_text": "2+2 GRATIS | Bedigree | 2+2 | Bedigree | GRATIS] | 05502 | KARMA DLA PSA W SASZETKACH | PEDIGREE, 6X1OO | RÓŻNE RODZAJE | 12,99 | Cena zalopak | poza promocja: | 2165kg | apurad | ONI | Himiishal | SENSITIVE | Apurinn | DRUGI | DNE | 68% TANIEJ | Himiishall | KAŻDA Z 2 SZTUK | 1499 | \"an5e | ADULT |",
    "image_url": "img/biedronka/acfdff1d75a844b8.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "6505b8e95e12581d",
@@ -1657,7 +1189,7 @@
    "image_url": "img/biedronka/356431e2bed04345.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "61fd400731536882",
@@ -1685,15 +1217,15 @@
    "purchase_limit": null,
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=24",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=26",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 24,
+   "page_number": 26,
    "evidence_text": "1+1 GRATIS | APKĄ | Ddronho | KOSMETYKI | WŁOSÓW | DO | 1+1 | ELSEVE | Limit dzienny 2szt. gratis | na kartę MB | GRATIS | MIESZAJ _ | DOWOLNIE | Tańszy produktgratis | LR = AL | Loe | ELSEVE | ELSEVE | LOREAL | ELSEVE | LOREAL | COREA | color-Vive | ELSEVE | Cot | ELSEVE | 51008 | HYALURON | FaRBSC",
    "image_url": "img/biedronka/e53457e2a66ff745.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9c3943db27655628",
@@ -1729,7 +1261,7 @@
    "image_url": "img/biedronka/6affe558b3504b12.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1ffe9f9fa847efb3",
@@ -1765,7 +1297,7 @@
    "image_url": "img/biedronka/3368b17879bda381.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "274589e126085143",
@@ -1793,15 +1325,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=59",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=65",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 59,
+   "page_number": 65,
    "evidence_text": "2+1 GRATIS | KukuryDZA | SlodkA | 2+1 | K | 2+1 | GRATIS | GRATIS] | OGÓRKI KONSERWOWE | KUKURYDZA SŁODKA | NASZA SPIŻARNIA, 340 6/285 G | NASZA SPIŻARNIA, 870 G/450 G | CenazaIszt. | 3,99 | Cenaza Iszt. | poza promocja: | 14co/kg | pozapromocjr | NASZA - | SPIŻARNIA",
    "image_url": "img/biedronka/d10af03c571fc8f5.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "0cb91acec75f3a0a",
@@ -1837,7 +1369,7 @@
    "image_url": "img/biedronka/6aa9bac9ade8dc2d.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "af753e3248972bf7",
@@ -1873,7 +1405,7 @@
    "image_url": "img/biedronka/de3bd5c11821f1b1.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ca39563ba127e1f0",
@@ -1909,7 +1441,7 @@
    "image_url": "img/biedronka/33bac2292fcd0f94.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "8d4689649da78fd3",
@@ -1945,7 +1477,7 @@
    "image_url": "img/biedronka/c71e70126f32767a.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b0c18809360ca535",
@@ -1981,7 +1513,7 @@
    "image_url": "img/biedronka/26745a7dad49b3f3.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "68fe0c65cdb287c9",
@@ -2017,7 +1549,7 @@
    "image_url": "img/biedronka/a563ff4ea3f64d69.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9bfa90d82b5c3a0e",
@@ -2045,15 +1577,15 @@
    "purchase_limit": "4 szt",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 4 szt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=6",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=8",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 6,
+   "page_number": 8,
    "evidence_text": "-82% | 82% | MASŁO EKSTRA | POLSKIE | MLEKOVITA, 200 G | LUB MASŁO | EKSTRA ŁACIATE, | 200 G | Limit dzienny 4 szt: gratis | na | 1kartę MB.",
    "image_url": "img/biedronka/037824b0144369cf.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b81d9f31c066320a",
@@ -2081,15 +1613,15 @@
    "purchase_limit": "2 szt",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 2 szt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=14",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=16",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 14,
+   "page_number": 16,
    "evidence_text": "1+1 GRATIS | TCHIBO | APKĄ | EXCLUSIVE, 1 KG: | MEDIUM ROAST, | 1+1 | ORIGINAL | [Penapcomsocją; | 79,99 | GRATIS | Limit dzienny 2 szt:. gratis | na | kartę MB. | Tchibc | Tchibc | Exclusive | Exclusive | ORIGINAL | Well Balanccd Tastc | MEDIUM ROAST | 000p00 | Rich TaStE | Chocolate Notes | 000000",
    "image_url": "img/biedronka/40b42959c9181ffc.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "bf4920cb2add89b1",
@@ -2117,15 +1649,15 @@
    "purchase_limit": "4 szt",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 4 szt; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=80",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=86",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 80,
+   "page_number": 86,
    "evidence_text": "2+2 GRATIS | HrtĄ (Mole | NĄ | CHOINKA | 2+2 | GRATIS| | 2najtansze | produkty gratis | MIESZA | DOWOLNIE< | Limit dzienny 4 szt. | gratis na kartę MB. | MEGA PACK | 36 | 06 | PACHETMEGA | alwal | PADS | ABSORBANTE | Ultra Securc Night | SUPERCENA | SUPERCENA | always | Wae | Daen | 2799 | 1999 | 39",
    "image_url": "img/biedronka/24b0390f6dd1422f.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "585e1dff7ec637d9",
@@ -2153,15 +1685,15 @@
    "purchase_limit": null,
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=6",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=8",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 6,
+   "page_number": 8,
    "evidence_text": "4+2 GRATIS | APRĄ | MQJA | POLSKIE | MLEKOVITA, 200 G | LUB MASŁO | 4+2 | EKSTRA ŁACIATE, | 200 G | Limit dzienny 4 szt: gratis | GRATIS | na | 1kartę MB. | MASŁO | Polskie | Butter | Maslo ekstra bez dodatków | 82, | ZawarioscTuszclu c Tai Coyieni | 2009 | łaciate | extra butter | zawortose | A | 8",
    "image_url": "img/biedronka/59cb2f9368d5f624.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "8cb3e83b6506d648",
@@ -2189,15 +1721,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=31",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=37",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 31,
+   "page_number": 37,
    "evidence_text": "-50% | 50% | T,NIEJ | Mandarynka; opak. 1kg | 55% TANIEJ | Cena za1opak; | przedobniżka/ | poza promocja | 399 | lopak. | Ikg | 6,99 | 0,76/100g",
    "image_url": "img/biedronka/39caa8bfbeea6865.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "c821c95e40454b56",
@@ -2225,15 +1757,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=31",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=37",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 31,
+   "page_number": 37,
    "evidence_text": "-55% | Mandarynka; opak. 1kg | 55% TANIEJ | Cena za1opak; | przedobniżka/ | 8,99 | poza promocja | 399 | IYLKOZ | lopak. | APZIKACJĄ | 70% TANIEJ | 299 | Ikg | Mandarynka | na wagę | 30 zł/100 g | Cenaza 1kg | 9,99 | przedobniźka / | pozapromocja: | 1,oo/100g | Limit łączny w okresie | romocji | Ikg",
    "image_url": "img/biedronka/3a63b7636784cd05.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1860fadb39864949",
@@ -2269,7 +1801,7 @@
    "image_url": "img/biedronka/83216dd0f83e6684.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "100be682c3d52cd1",
@@ -2297,15 +1829,15 @@
    "purchase_limit": null,
    "conditions_pl": "Można łączyć różne rodzaje; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=69",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=75",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 69,
+   "page_number": 75,
    "evidence_text": "3+1 GRATIS | 230dni przed | pozapromocjr | 906/1 | 230 dniprzed | obniżka; | obniżka: | NAPOJE | 3+1 | ENERGETYCZNE | MONSTER** | GRATIS| | 500 ML | VRl46 | RÓŻNE RODZAJE | Najtańszy produkt gratis | #MIESZN | DOWOLNIE - | MPNs7@R",
    "image_url": "img/biedronka/18f6057116e72a56.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "609d43b57ac3cd64",
@@ -2341,7 +1873,7 @@
    "image_url": "img/biedronka/30cf445b4f0613ca.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1a99385dd3d0c780",
@@ -2369,15 +1901,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=69",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=75",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 69,
+   "page_number": 75,
    "evidence_text": "2+1 GRATIS | 8RZOS | BIEZI | YMBARR | Jabrko | 2100 | 2+1 | BIEZ | GRATIS| | NAPÓJ NIEGAZOWANY | TYMBARK** 1,75L: | JABŁKO-WIŚNIA, JABŁKO-MIĘTA, JABŁKO - | BRZOSKWINIA | Cenaza Iszt. | 4,09 | pozapromocja | 2344 | MESI | Magne | DOWOLNIE = | wnbiotyy | OSI | OSH | ZARBfke_ | Vitain | Foingeco | Vita",
    "image_url": "img/biedronka/e4cd5aeebc5463cb.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "e862dc7a6ea38b59",
@@ -2405,15 +1937,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=54",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=60",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 54,
+   "page_number": 60,
    "evidence_text": "-50% | NAszE SMAKI | 50% TANIEJ | 499 | ZKAPUSTĄ ! CRZYBAMI | USZKa | Iszt. | Uszka z kapustą | igrzybami | Nasze Smaki; 750 g | 6,65 zł/kg | 7509 | Cenaza1szt. | 9,99 | przedobniżka / | pozapromocja: | 13,32/k9",
    "image_url": "img/biedronka/39b8e17084038d14.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9272929a992c16dd",
@@ -2449,7 +1981,7 @@
    "image_url": "img/biedronka/b5cddf564880ff8c.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a6ae9a9b337906fe",
@@ -2477,15 +2009,15 @@
    "purchase_limit": "3 szt",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 3 szt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=56",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=62",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 56,
+   "page_number": 62,
    "evidence_text": "1+1 GRATIS | HHARTA [Moa_ | APKĄ | 1+1 GRATIS | KAŻDA Z2 SZTUK | 375 | Uszka | NAszE SMAKI | 2 | kapustą | grzybami | Nasze Smaki; | USZKA | Zkasticrzireu | 350 g | 10,71 | zł/kg | Cena za Iszt- | przedobniżkąl | 7,49 | poza promocją: | 21,4O/kg | 3509 | Limit dzienny 3 szt.gratis na kartę MB. | Gra",
    "image_url": "img/biedronka/1f41b7b5325d866f.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "91a06f085014959a",
@@ -2521,7 +2053,7 @@
    "image_url": "img/biedronka/f64cad7ee9cb3f2e.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "6ed55d28c9ecc936",
@@ -2549,15 +2081,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=59",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=65",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 59,
+   "page_number": 65,
    "evidence_text": "2+1 GRATIS | NASZA | SPIŻARNIA | 2+1 | ogork | 2+1 | Kohserwo4e | GRATIS] | GRATIS| | OGÓRKI KONSERWOWE | GRZYBY MARYNOWANE | NASZA SPIŻARNIA, 870 G/450 G | NASZA SPIŻARNIA, 280 G/150 G: | MAŚLAK ZWYCZAJNY, PODGRZYBEK BRUNATNY | Cenaza Iszt. | 6,99 | pozapromocjr | 15,53/kg | Cenaza Iszt. | poza pro",
    "image_url": "img/biedronka/03111d1540f43be1.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "8ebdcb5a0a87a84f",
@@ -2593,7 +2125,7 @@
    "image_url": "img/biedronka/66c8cb916bfe04c7.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ecb2db18e0f6194e",
@@ -2629,7 +2161,7 @@
    "image_url": "img/biedronka/f0c9c85e5833bce5.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7459cc07bf05b138",
@@ -2657,15 +2189,15 @@
    "purchase_limit": "2 szt",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 2 szt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=10",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=12",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 10,
+   "page_number": 12,
    "evidence_text": "1+1 GRATIS | APKĄ | aoO | Ddrordo | 1+1 | GRATIS | Z FILETA Z DorsZa | KAŻDA Z2 SZTUK | 999 | 300g | PALUSZKI | Z FILETA Z DORSZA | PANIEROWANE | ZFILETA Z dorsZa | MARINERO, 300 G | 33,30 zł/kg | Cenaza 1szt. | 3009 | 19,99 | przedobniżką] | 66 | ,63/kg | poza promocją: | Limit dzienny 2szt. gratis",
    "image_url": "img/biedronka/b925d5c2c2976d11.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d6d64e6ea94bcf1d",
@@ -2693,15 +2225,15 @@
    "purchase_limit": null,
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=23",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=25",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 23,
+   "page_number": 25,
    "evidence_text": "DRUGI ZA 1 ZŁ | EML@ | PERWOLL | DRUGI ZA | Limit dzienny 2 szt. za 1zł na kartę MB. | Drugitańszy | produktza 1zł | MIESZAJ | Rrwoll | DOWOLNIE - | Brwoll | color detergent | Blac detergent | renew | renew | Snl | A | TaPAovorao FoThas",
    "image_url": "img/biedronka/bfc14265f5f10424.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fa04098919484c5f",
@@ -2737,7 +2269,7 @@
    "image_url": "img/biedronka/1a47f3d143b00bad.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fd7da7ed67959829",
@@ -2773,7 +2305,7 @@
    "image_url": "img/biedronka/139c3720b8239279.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "96a532beecef5f2a",
@@ -2809,7 +2341,7 @@
    "image_url": "img/biedronka/2cc3b32f4bbf8b5d.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "2a228e5eda34432c",
@@ -2837,15 +2369,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=58",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=64",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 58,
+   "page_number": 64,
    "evidence_text": "DRUGI ZA 1 ZŁ | POMIDORY W PUSZKACH | DRUGI ZA | NASZA SPIŻARNIA | 7 | SPXASRAIA | NASZA | SPIZARN | Drugitańszy | ASZA - | produkt za1zł | ZARNIA | Poaidof | SPI | Kaoion | MIESZA | DOWOLNIE | Pulea | P | idorowa | o7] | U17 | Fooi | roiKI",
    "image_url": "img/biedronka/b94252b8e99176ae.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "0805b6a375995af6",
@@ -2873,15 +2405,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=25",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=27",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 25,
+   "page_number": 27,
    "evidence_text": "DRUGI ZA 1 ZŁ | DRUGI ZA | POPIERTOWY | Iz | QUEEN SUPREME, | 9 ROLEK | Cenaza 1opak. | 19,99 | poza promocją: | 2,22/szt. | Queen | Supreme | prenion comfort | numer | jeden | NEW | muth <6y | Queen | Proreln;",
    "image_url": "img/biedronka/aa8b1475e787d82f.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b81a93e5b04e0030",
@@ -2909,15 +2441,15 @@
    "purchase_limit": "2 szt",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 2 szt; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=82",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=88",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 82,
+   "page_number": 88,
    "evidence_text": "1+1 GRATIS | ELe | PRODUKTY CIF | 1DOMESTOS | 1/ | GRATIS | Tańszy produkt gratis | 4MIESZAJ | DOWOLNIE | Limit dzienny 2szt | gratis = | na kartę MB. | 62 / 63",
    "image_url": "img/biedronka/844b688ef484471c.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7566161ffda3d0c3",
@@ -2945,15 +2477,15 @@
    "purchase_limit": null,
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=24",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=26",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 24,
+   "page_number": 26,
    "evidence_text": "1+1 GRATIS | APKĄ | Paset | Droronhg | PRODUKTY | DO GOLENIA | 1+1 | GILLETTE | Limit dzienny 2opak. gratis | na kartę MB | GRATIS | MIESZAJ ~ | DOWOLNIE - | Tańszy produkt gratis | A0? Gratis' | 40% GRATIS} | [Gilketle | 3+T | Emaa; Gflkel | Gillette | SERIES | Blues | coe | Bxtre | comi | SHAVE GE",
    "image_url": "img/biedronka/86cb80f7ec6c1de8.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "90b0621837bfc302",
@@ -2981,15 +2513,15 @@
    "purchase_limit": null,
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=23",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=25",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 23,
+   "page_number": 25,
    "evidence_text": "1+1 GRATIS | [m[on | PRODUKTY EINISH | Limit dzienny 2 opak | na kartę MB. | gratis | 1+1 | Oe valg | shGrFFEECG | CYCLE | GRATIS] | 8 ECo | iisi | FoWeTena | Tańszy produktgratis | QUANTUM | MESZA | DOWOLNIE - | JacAnl | 2222 | @nsb | Power | iish | @58e, | 1oo | 4opb | epfective@nf | Ese | fnsh",
    "image_url": "img/biedronka/22fed9fd8358eb11.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "4da44a26ccabae73",
@@ -3025,7 +2557,7 @@
    "image_url": "img/biedronka/cd569b848a3e8cc2.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a1ffda3b7604a4df",
@@ -3053,15 +2585,15 @@
    "purchase_limit": null,
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=23",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=25",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 23,
+   "page_number": 25,
    "evidence_text": "1+1 GRATIS | E | Moie | PRODUKTY VIZIR | Limit dzienny 2 opak, | gratis , | na kartę MB. | 1+1 | GRATIS | XL OPAKOWANIE EKONOMICZNE | Tańszy produkt gratis | >MIESZAJ | DOWOLNIE - | fziL | Dokoi | (Vjzir | Margaoszcz{Dnosc' | 12D2 | iaayHniok",
    "image_url": "img/biedronka/829f27c830204b2f.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "88e1f62cea87b873",
@@ -3097,7 +2629,7 @@
    "image_url": "img/biedronka/8b78f089b6b960a7.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ed851b4aa12652ae",
@@ -3133,7 +2665,7 @@
    "image_url": "img/biedronka/b92bf4bd650c8308.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d736571d7cebae44",
@@ -3169,7 +2701,7 @@
    "image_url": "img/biedronka/e1eca54e66d76d4e.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "84dcbdb8843bbc85",
@@ -3205,7 +2737,7 @@
    "image_url": "img/biedronka/2a325376bc93023d.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "07635c9357448462",
@@ -3233,15 +2765,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=59",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=65",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 59,
+   "page_number": 65,
    "evidence_text": "2+1 GRATIS | NASZA | SPIZARNIA | 2+1 | o | Wiora | GRATIS| | SELER WIÓRKI NASZA SPIŻARNIA, | 320 G/170 G | Cenaza Iszt. | 3,99 | pozapromocja | 19,95/kg | Cu7eah",
    "image_url": "img/biedronka/d8606019e55bb77b.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "4ac8b24955e354b7",
@@ -3269,15 +2801,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=59",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=65",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 59,
+   "page_number": 65,
    "evidence_text": "DRUGI ZA 1 ZŁ | oczysZCZoNA | DRUGI ZA | DRUGI ZA | zI | SODA OCZYSZCZONA | CHRZAN TRADYCYJNY TARTY | BAKELLO; 100 G | MADERO; 160 G | Cenaza Iszt. | 1,49 | Cena za Iszt, | pozapromocja | 14,90k9 | pozapromocja:",
    "image_url": "img/biedronka/01caf1e70f3ddf5a.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9276d8206bc0e4ff",
@@ -3305,15 +2837,15 @@
    "purchase_limit": "3 szt",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 3 szt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=68",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=74",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 68,
+   "page_number": 74,
    "evidence_text": "3+3 GRATIS | Moua | 3+3 | GRATIS | Hortex | 4* 1008 | SOK 1009 JABŁKO HORTEX**; 1L | JABŁKO | CenazaIszt. | 3,79 | poza promocja: | sceC | Limit dzienny 3szt. gratis na kartę MB. | oritor | WInNT | Red | Bulll | SUPERCENA | ;ition | SUPERCENA | 5 | Pae | 2 € | 499 | 499 | ~ | Gy | e242e | Onaacek | ",
    "image_url": "img/biedronka/af6a0968ee58d6ae.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "53e37096de824038",
@@ -3341,15 +2873,15 @@
    "purchase_limit": null,
    "conditions_pl": "Można łączyć różne rodzaje",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=58",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=64",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 58,
+   "page_number": 64,
    "evidence_text": "3+2 GRATIS | PIECZENIOWY | SOS | CIeMNY | 3+2 | 3+2 | GRATIS | GRATIS] | SOS CULINEO, 30 G/34 G: | ZUPA GORĄCA CHWILA CULINEO, | RÓŻNE RODZAJE | 116-21G: | RÓŻNE RODZAJE | CenazaIszt. | 1,39 | poza promocja: |46,33/40,e8/k4 | Cenaza1szt. | poza promocja: | 46 / 47",
    "image_url": "img/biedronka/22aad63026e77555.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b7918c846e424dc9",
@@ -3377,15 +2909,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=58",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=64",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 58,
+   "page_number": 64,
    "evidence_text": "1+1 GRATIS | 1ooow | chcmolc | MADERO | 1+1 | [HAMBdrGeR | 410g0 | GRATIS | 410a€ | SOS MADERO, 410 G: | HAMBURGER; 1000 WYSP | CenazaIszt. | 5,49 | poza promocja: | 13,39/k9 | eTchun | | GIqM | DRUGI | 28% TANIEJ | KAZDA Z2 SZTUK | 599 | óiiśt | KETCHUP | Ketchup Roleski | Premium; 465g: | SYCYLIJS",
    "image_url": "img/biedronka/358096c7c19d9dbe.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "392d35363eb44e4a",
@@ -3413,15 +2945,15 @@
    "purchase_limit": null,
    "conditions_pl": "Można łączyć różne rodzaje; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=58",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=64",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 58,
+   "page_number": 64,
    "evidence_text": "2+2 GRATIS | SOSY GOTOWE CULINEO, 520 G | 2+2 | RÓŻNE RODZAJE | boteyarn € Culineo Uhet | GRATIS | culineo | one] | ProA | Culinc | 2najtansze | produkty gratis | 'BOLOŃS_ Culineo_IIEKSYKAIS_ Culineo | 98 | MIESZAJ | DOWOLNIE- | 8 | 'SpaGheTTI_",
    "image_url": "img/biedronka/cbd7c1180c0d9408.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "462848c637c0a872",
@@ -3457,7 +2989,7 @@
    "image_url": "img/biedronka/583a45bb69d97d33.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "5c60fb9d175b5b4f",
@@ -3485,15 +3017,15 @@
    "purchase_limit": null,
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Można łączyć różne rodzaje; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=22",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=24",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 22,
+   "page_number": 24,
    "evidence_text": "2+2 GRATIS | gHMa | W SASZETKACH | SHEBA, 4X85 G | 2+2 | RÓŻNE RODZAJE | Limit dzienny 8 opak. gratis na kartę MB. | GRATIS | Shcbe | 2najtańsze | produkty | 'gratis | | MIESZAJ | [Shcba | DOWOLNIE | 8 | Shicba | [Słicba",
    "image_url": "img/biedronka/d1a5a046f21c1f36.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fbb22c2d1f4f6c90",
@@ -3529,7 +3061,7 @@
    "image_url": "img/biedronka/717cca7fe4157b1e.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fef694e75b4714a4",
@@ -3565,7 +3097,7 @@
    "image_url": "img/biedronka/a63a3792ad82084c.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "8c39cdb1bf1a5e76",
@@ -3601,7 +3133,7 @@
    "image_url": "img/biedronka/1825fdd22482bef0.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7ef52de054b89a51",
@@ -3637,7 +3169,7 @@
    "image_url": "img/biedronka/c3b2d3fc25e76947.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "c076f6a1924ed340",
@@ -3665,15 +3197,15 @@
    "purchase_limit": "6 szt",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 6 szt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=80",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=86",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 80,
+   "page_number": 86,
    "evidence_text": "3+3 GRATIS | HHRTA [Mole | APKĄ | 3+3 | GRATIS] | LUMIA | LUMA | 144 | WKŁAD OLEJOWY | 144 | DO ZNICZY LUMIA, | 400G | 8,49 | Cenaza Iszt. | pozapromocja: | 21,23/k9 | Limit dzienny 6 szt.gratis na kartę MB. | ==:= | | Velver | Hegapo | 16 | MWi_5 | roler | Aaae | 150 | Original | 2i 1 | protcclon |",
    "image_url": "img/biedronka/128fe72f7bbe845d.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "30e79b84b2d18f3d",
@@ -3709,7 +3241,7 @@
    "image_url": "img/biedronka/cac99aef7a6c133c.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "59114a87835b919b",
@@ -3745,7 +3277,7 @@
    "image_url": "img/biedronka/ff0c5cbf62d87da3.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b8240d9b561b60d0",
@@ -3781,7 +3313,7 @@
    "image_url": "img/biedronka/94035ddb19bbac4e.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "564b7bd713c28f82",
@@ -3809,15 +3341,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=68",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=74",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 68,
+   "page_number": 74,
    "evidence_text": "7+5 GRATIS | MIESZAJ | DOWOLNIE - | [ooa | EYWIECZDI | +5 | Euii | ZAKUPIE 5 | KAŻDA Z5 SZTUK | 197 | GRATIS | [YWIE( | ZDRÓJ | WODA ŹRÓDLANA | Mus owocowy Kubuś, 100g: | ŻYWIEC ZDRÓJ**, | MocnY GAZ | banan; jabłko; truskawka | 19,70 zł/kg | 1,75 L: | MOCNY GAZ, NIEGAZOWANA | Najnizsza cena | 230 dn",
    "image_url": "img/biedronka/e0a260ae93fe8d27.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f867e1439e71c4fd",
@@ -3853,7 +3385,7 @@
    "image_url": "img/biedronka/b737791495de3c66.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "8a8b8aa2a3ab4261",
@@ -3889,7 +3421,7 @@
    "image_url": "img/biedronka/906eac75bee5194f.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "25237d39a2dcd372",
@@ -3925,7 +3457,7 @@
    "image_url": "img/biedronka/ff45b030bbb6dc6f.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9412986185366980",
@@ -3961,7 +3493,7 @@
    "image_url": "img/biedronka/627ab172a738996f.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "0dca505b71e6d187",
@@ -3997,7 +3529,7 @@
    "image_url": "img/biedronka/de5842dfb55b4e5e.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3fd1331f8e333ea0",
@@ -4033,7 +3565,7 @@
    "image_url": "img/biedronka/e2b00937e9335ea7.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "dd8a4f7c1d3ee875",
@@ -4069,7 +3601,7 @@
    "image_url": "img/biedronka/dc8a8639165cf083.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d4ef1f3265acb665",
@@ -4105,7 +3637,7 @@
    "image_url": "img/biedronka/38e099240925ad66.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "530298cf216800e9",
@@ -4141,7 +3673,43 @@
    "image_url": "img/biedronka/50557808d66cd6f1.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "df588cdd1ff8068a",
+   "store": "Biedronka",
+   "product_name_pl": "WSZYSTKIE LUNCHBOXY VITAL FRESH",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-23",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=33",
+   "source_type": "official_ocr",
+   "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
+   "page_number": 33,
+   "evidence_text": "1+1 GRATIS | WSZYSTKIE | 1+1 | LUNCHBOXY | VITAL FRESH | GRATIS",
+   "image_url": "img/biedronka/3bc89faaabd37c66.jpg",
+   "confidence": 0.65,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a334354079e2a617",
@@ -4169,15 +3737,15 @@
    "purchase_limit": null,
    "conditions_pl": "Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=74",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=80",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 74,
+   "page_number": 80,
    "evidence_text": "2+1 GRATIS | WSZYSTKIE | NIUQI | MASECZKI NIUQI | 2+1 | GRATIS| | Kaskanflachgiagsaoocireci | Najtańszy produkt gratis | PAND | ToAHAGA | eof | >MIESZA | DOWOLNIE.",
    "image_url": "img/biedronka/4b1319a2b88cfd47.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d11b438c9f822afe",
@@ -4213,7 +3781,7 @@
    "image_url": "img/biedronka/d1dbeab01285af9b.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "2304efd085a2522a",
@@ -4249,7 +3817,7 @@
    "image_url": "img/biedronka/03559e0567a7c91e.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f814d3e355609388",
@@ -4277,15 +3845,15 @@
    "purchase_limit": null,
    "conditions_pl": "Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=58",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=64",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 58,
+   "page_number": 64,
    "evidence_text": "2+1 GRATIS | WSZYSTKIE PESTO GUSTO BELLO | 2+1 | GRATIS | GUSTOBELLO | Gustobello | Najtańszy produkt gratis | PESTO | MIESZA | Calabrbst | CON RUCOLA | DOWOLNIE | Culingo | Culiner | PIECZAH_Culineo | SoS | PIECZENIOWY | SOS",
    "image_url": "img/biedronka/d6ff8a3a9b908c19.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "905c3dbe27a67fac",
@@ -4321,7 +3889,7 @@
    "image_url": "img/biedronka/8a7a39e1bf1f2295.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3e875058467e5a1f",
@@ -4357,7 +3925,7 @@
    "image_url": "img/biedronka/b4a771c48d7ae519.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "02f980dcfe1f64e7",
@@ -4385,15 +3953,15 @@
    "purchase_limit": null,
    "conditions_pl": "Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=23",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=25",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 23,
+   "page_number": 25,
    "evidence_text": "2+1 GRATIS | WSZYSTKIE PRODUKTY | 2+1 | AGENT MAX | GRATIS] | Najtanszyprodukt gratis | MIESZA | A | DOWOLNIE= | 'ASI{N' | AGFNT AGE | AG5N7 | RoGROME | Pogronen | tounoc | '20522240 5222 200 | 2 | V | dN | Jif | 45si | 43 | ASFY | A{FN | 5l | aa7",
    "image_url": "img/biedronka/2fe759df0864dbd4.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "c39287f62b598912",
@@ -4429,7 +3997,7 @@
    "image_url": "img/biedronka/115e135bc8f99784.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "8400a9dbee82bb54",
@@ -4465,7 +4033,7 @@
    "image_url": "img/biedronka/30a25c79b2313594.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "2f5af37582a8b249",
@@ -4493,15 +4061,15 @@
    "purchase_limit": null,
    "conditions_pl": "Można łączyć różne rodzaje",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=81",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=87",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 81,
+   "page_number": 87,
    "evidence_text": "DRUGI ZA 1 ZŁ | WSZYSTKIE | DRUGI ZA | PRZYSMAKI | DLA KOTA | KITTY | Drugitańszy | produkt za 1zł | 629 TANIEJ | MIESZA | KITT | DOWOLNIE < | KAZDE Z 2 OPAKOWAŃ | 1199 | KITTY | Przysmaki dla kota Dreamies, 180g | KITTY | różne rodzaje | 66,61 zł/kg | Najnizsza cena | z30 dniprzed | obnizką; | EM |",
    "image_url": "img/biedronka/b5ceb44e2c360d15.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "41df7aacd9993e13",
@@ -4529,15 +4097,15 @@
    "purchase_limit": "4 opak",
    "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 4 opak; Można łączyć różne rodzaje; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=81",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=87",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 81,
+   "page_number": 87,
    "evidence_text": "2+2 GRATIS | {hRTA (MQls | WSZYSTKIE | FPKĄ | PRZYSMAKI | 2+2 | PEDIGREE | DENTASTIX | 2+2 | GRATIS| | Redig | GRATIS] | Dentas | ohg | tat [ | 2najtansze | dentasn | produkty gratis | Pu1lc4n | KARMA DLA PSA W SASZETKACH | MEGAPAKA | PEDIGREE, 6X1OO | MIESZAJ | DOWOLNIE- | RÓŻNE RODZAJE | Cena zalo",
    "image_url": "img/biedronka/b9ede278ce9df6e6.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ca7632d2009fa48c",
@@ -4573,7 +4141,7 @@
    "image_url": "img/biedronka/08721df2ac043e49.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "947e3f4e0a207afb",
@@ -4601,15 +4169,15 @@
    "purchase_limit": null,
    "conditions_pl": "Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=10",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=12",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 10,
+   "page_number": 12,
    "evidence_text": "2+1 GRATIS | 2+1 | GRATIS | Najtańszy produkt gratis | WSZYSTKIE | FiSKE | PALUSZKI RYBNE | RYBY | RYBIE PRSTY | MROŻONE | 0\"|-22: | (FROSTA | MIESZAJ | DOWOLNIE - | 1008/ | STEKI | RYBNE | ZXARTĄ | MQJA",
    "image_url": "img/biedronka/b31b84c82817c677.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "63a4315333a8c892",
@@ -4645,7 +4213,7 @@
    "image_url": "img/biedronka/2a6ac2f8c782d449.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "bc46b20afcb07571",
@@ -4681,7 +4249,7 @@
    "image_url": "img/biedronka/a8e351cbb2564a44.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "2daa82887ead6cce",
@@ -4717,7 +4285,7 @@
    "image_url": "img/biedronka/5ed605bf254f1cf9.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "4283886c8fcbc204",
@@ -4753,7 +4321,7 @@
    "image_url": "img/biedronka/6328b858fbd2bcad.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "812d3db987d2257a",
@@ -4781,15 +4349,15 @@
    "purchase_limit": null,
    "conditions_pl": "Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=24",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=26",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 24,
+   "page_number": 26,
    "evidence_text": "1+1 GRATIS | WSZYSTKIE | 1+1 | ZESTAWY | KOSMETYCZNE | GRATIS | MIESZAJ ~ | DOWOLNIE - | Tańszy produkt gratis | Old Spices | tołpa: | dchoost:] | 'apE | oe | awaken | untang | Dove | Niver | DIohe8nFonu | WEET FORE | RETINOL | with BAKUCHIOL | Gifts ? | AXE",
    "image_url": "img/biedronka/f60ffbdb88c34ed4.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "4855d4e0824d55ea",
@@ -4825,7 +4393,7 @@
    "image_url": "img/biedronka/2f90a3b48cf199b9.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "c619f1dfa147132e",
@@ -4861,7 +4429,7 @@
    "image_url": "img/biedronka/8246ce62f794237c.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "6f2f55c3b5f7d280",
@@ -4897,7 +4465,7 @@
    "image_url": "img/biedronka/0daf3da4e2bb072f.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7bb656e2ac770523",
@@ -4933,7 +4501,7 @@
    "image_url": "img/biedronka/b576c72ab16cff5e.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "91e56d98fbb84b17",
@@ -4969,7 +4537,7 @@
    "image_url": "img/biedronka/f3e45ffe18527572.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "669cbf762a4b1df4",
@@ -4997,15 +4565,15 @@
    "purchase_limit": null,
    "conditions_pl": "Można łączyć różne rodzaje",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=58",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=64",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 58,
+   "page_number": 64,
    "evidence_text": "3+2 GRATIS | czerwony | SEROWA | ZGRZankAMI | 3+2 | 229 TANIEJ | KAŻDA Z 2 SZTUK | GRATIS] | ZUPA GORĄCA CHWILA CULINEO, | Ocet balsamiczny | z Modeny Gallo, 250 ml | 116-21G: | RÓŻNE RODZAJE | 31,96 2ł/1 | 1,25 | Cenaza1szt. | Najniższacena | poza promocja: | 113,64- | 230dni przed | 595249 | obniż",
    "image_url": "img/biedronka/26ff661a3553fc41.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "171786077456fbdc",
@@ -5033,15 +4601,15 @@
    "purchase_limit": null,
    "conditions_pl": "Można łączyć różne rodzaje; Gratis najtańszy produkt",
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=31",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=37",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 31,
+   "page_number": 37,
    "evidence_text": "1+1 GRATIS | 1+1 | GRATIS| | Tańszy produktgratis | ŚWIEŻE | OWOCE | JAGODOWE | RÓŻNE RODZAJE | MIESZAJ | DOWOLNIE ~ | WSZYSTKIE | MANDARYNKI | MIN | POMARAŃCZE",
    "image_url": "img/biedronka/ccd52f075f54db5b.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3fa73425df7b2e82",
@@ -5077,7 +4645,7 @@
    "image_url": "img/biedronka/1f17f0ff4f2bedee.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3f5e546e4ed605cd",
@@ -5105,15 +4673,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=59",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=65",
    "source_type": "official_ocr",
    "leaflet_id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
-   "page_number": 59,
+   "page_number": 65,
    "evidence_text": "DRUGI ZA 1 ZŁ | ZELATYIA | DRUGI ZA | DRUGI ZA | ŻELATYNA SPOŻYWCZA | SODA OCZYSZCZONA | BAKELLO 50 G | BAKELLO; 100 G | CenazaIszt. | 3,99 | Cenaza Iszt. | poza promocja: | 79,80/k9 | pozapromocja",
    "image_url": "img/biedronka/47b354ec421317ac.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9ddfea326e08c22b",
@@ -5149,7 +4717,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20680800_4?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b03e8f422e347b0e",
@@ -5185,7 +4753,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20886766_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b846374cf01169ca",
@@ -5221,7 +4789,7 @@
    "image_url": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700052_P.jpg?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "bc55cf19feec0aab",
@@ -5257,7 +4825,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20887344-_1?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f0188543d5f3c0d0",
@@ -5293,7 +4861,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20919909_31383_boxprod_v29_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "68054e9aa93785a5",
@@ -5329,7 +4897,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20890166_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fe43b8208a0ae98d",
@@ -5365,7 +4933,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628165916_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "df1f26bd5c7412db",
@@ -5401,7 +4969,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628165893_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "72eba6b9e2fb4723",
@@ -5437,7 +5005,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628165909_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b3ead7e95735c7d9",
@@ -5473,7 +5041,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628165947_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "bc1bf15beaf96e80",
@@ -5509,7 +5077,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987120_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "35083424c66b6dea",
@@ -5545,7 +5113,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986710_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "2c688838916ed260",
@@ -5581,7 +5149,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986734_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "c0e92b887c9e1ba4",
@@ -5617,7 +5185,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986703_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f7dcc05e82971895",
@@ -5653,7 +5221,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986727_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ba5edb7b87f4585c",
@@ -5689,7 +5257,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987199_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "32d0d5453e902231",
@@ -5725,7 +5293,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987168_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9cb790cb1b6412db",
@@ -5761,7 +5329,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987182_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "6c1ca2dde648e6b6",
@@ -5797,7 +5365,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987243_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "940e35d112164d0b",
@@ -5833,7 +5401,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987175_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "06ae77896f10c9be",
@@ -5869,7 +5437,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987014_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ac275c77bdb61e66",
@@ -5905,7 +5473,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987007_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ea6f1d612ef4ce32",
@@ -5941,7 +5509,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986529_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ae7a122d9f0b3b37",
@@ -5977,7 +5545,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986543_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "e3537efa400784a8",
@@ -6013,7 +5581,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628103208_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3a876ce3901b81f6",
@@ -6049,7 +5617,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628103215_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "5b486df4406865cb",
@@ -6085,7 +5653,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987045_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d541bc45165129e1",
@@ -6121,7 +5689,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628179432_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b528b98db10a00c6",
@@ -6157,7 +5725,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628179449_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d898bfbcdbc4d786",
@@ -6193,7 +5761,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628179456_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "76c79d85724fdcc4",
@@ -6229,7 +5797,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628179425_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "c6e0ebee9b4db062",
@@ -6265,7 +5833,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986963_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a64d8e012b6fe720",
@@ -6301,7 +5869,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986987_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "2a80372001910c3f",
@@ -6337,7 +5905,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986970_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a30a3cbce7084b67",
@@ -6373,7 +5941,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986956_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fa27aa8c4f1066ff",
@@ -6409,7 +5977,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628179753_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "bdceaab7c52d79d2",
@@ -6445,7 +6013,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628179777_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a0e49f1ed62b29bf",
@@ -6481,7 +6049,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628179784_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "e21d0054d40ca00a",
@@ -6517,7 +6085,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628179760_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "c444b3287faff3d8",
@@ -6553,7 +6121,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628103192_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7da7079b8aac84c6",
@@ -6589,7 +6157,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986482_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fa8db3ca9dc2e9f5",
@@ -6625,7 +6193,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986505_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "35bb066f203e5894",
@@ -6661,7 +6229,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628142702_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "17ba58f120ab9ebb",
@@ -6697,7 +6265,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628142672_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f25f40cf2dacde03",
@@ -6733,7 +6301,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628146106_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d1896368d7b42d61",
@@ -6769,7 +6337,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628146137_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "99a82ece9b34f425",
@@ -6805,7 +6373,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/a_3D521531_S-B-Holz-Eiswagen-Suessigkeitenladen-2-fach-sevs-v01__23XX1A_FS_GL-KL_NFVP?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fc829de4bd736d9a",
@@ -6841,7 +6409,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628103222_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "22c27470dc4b66d7",
@@ -6877,7 +6445,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628193421_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "e08cf726758a97fd",
@@ -6913,7 +6481,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628179869_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "28d04331863f4516",
@@ -6949,7 +6517,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987076_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "62ffc27924504fcd",
@@ -6985,7 +6553,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628165817_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "4180864d8fe2a9e6",
@@ -7021,7 +6589,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628165824_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "6ef87ac6beb9f11f",
@@ -7057,7 +6625,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/a_3D521531_S-A-Holz-Eiswagen-Suessigkeitenladen-2-fach-sevs-v01__23XX1A_FS_GL-KL_NFVP?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a049a9b845215304",
@@ -7093,7 +6661,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987137_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3f728e1ea1e07026",
@@ -7129,7 +6697,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/a_3D522689_S-B-Kunststoff-Rollenspielkoffer-v01__23IW00_FS_EU-KL_NFVP?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "829363b0f40c24b6",
@@ -7165,7 +6733,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987052_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "288e22d5a6b05a10",
@@ -7201,7 +6769,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987540_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1a01e9215f113b66",
@@ -7237,7 +6805,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066628180698_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "88b482b57dd4bad4",
@@ -7273,7 +6841,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987083_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d52ef770fe90a118",
@@ -7309,7 +6877,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627986499_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f18e7b1a9021f423",
@@ -7345,7 +6913,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4066627987069_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "afc026ce508840bd",
@@ -7381,7 +6949,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20832392?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "51da910f7a6dc141",
@@ -7417,7 +6985,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/2823290000000_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "70832344851924e4",
@@ -7453,7 +7021,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/8693495033985_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "5156ae9e9573a847",
@@ -7489,7 +7057,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20175006?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "90dacd13ef1ac530",
@@ -7525,7 +7093,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/8693495025263_PL_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "6d9f855311e90c59",
@@ -7561,7 +7129,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00039383-638?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1b0bf64e6cf58d81",
@@ -7597,7 +7165,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20830444?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "5204ab9018d6f9df",
@@ -7633,7 +7201,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/09700082a-1?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "0a19d26ec6f27555",
@@ -7669,7 +7237,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/09700010A_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "2cfce43c2108de8f",
@@ -7705,7 +7273,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20887394_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9930c87fd50f57f0",
@@ -7741,7 +7309,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20887347_2?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ae82ef3b8f020893",
@@ -7777,7 +7345,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20984380_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d696660f9104582f",
@@ -7813,7 +7381,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20890165_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "56dd5823004910f4",
@@ -7849,7 +7417,7 @@
    "image_url": "img/lidl/ce03b980e20a52df.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ef45c6fdc49ebdbe",
@@ -7885,7 +7453,7 @@
    "image_url": "img/lidl/19416e536bbbd354.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7bf8a40a18f929d4",
@@ -7921,7 +7489,7 @@
    "image_url": "img/lidl/d129c8d2e0021913.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "6c05203ddf52a878",
@@ -7957,7 +7525,7 @@
    "image_url": "img/lidl/7c75859105a72a3b.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "78463fbedec7c183",
@@ -7993,7 +7561,7 @@
    "image_url": "img/lidl/320e9a9b99494c12.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "37b1203eced9172e",
@@ -8029,7 +7597,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F3eeBVEZD%2Fp-replacement-eYFhHnaU-5.webp&w=600&x1r=0.045&x2r=0.345&y1r=0.203&y2r=0.444&s=a2f02c3e42bc191112c883e1a2f68aee",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a6e90f5c68bf139f",
@@ -8065,7 +7633,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FghR-Kc8w%2Fp-8.webp&w=600&x1r=0.24&x2r=0.46&y1r=0.58&y2r=0.83&s=befcc226664eff867d8cac52b01c3fa4",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "c05d57c0858b2eeb",
@@ -8101,7 +7669,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F3eeBVEZD%2Fp-replacement-eYFhHnaU-30.webp&w=600&x1r=0&x2r=0.5&y1r=0.315&y2r=0.485&s=08be1cb424d63dff5dad183da7cef2a1",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a36f59438fbfb4a8",
@@ -8137,7 +7705,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9ouZUqdq%2Fp-18.webp&w=600&x1r=0.518&x2r=0.958&y1r=0.76&y2r=0.958&s=876a2772791ab032be454ef937a26991",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9a83ffc5d85ce664",
@@ -8173,7 +7741,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9ouZUqdq%2Fp-18.webp&w=600&x1r=0.038&x2r=0.495&y1r=0.76&y2r=0.958&s=1956c571f787e52c5e0cd260fdaf6fc6",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1022e46bff37c7f7",
@@ -8209,7 +7777,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F3eeBVEZD%2Fp-replacement-eYFhHnaU-5.webp&w=600&x1r=0.334&x2r=1&y1r=0.188&y2r=0.45&s=2e2dadbea7310374e1124899ad842b10",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ac1c7b53bca06f73",
@@ -8245,7 +7813,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9ouZUqdq%2Fp-1.webp&w=600&x1r=0.515&x2r=0.985&y1r=0.225&y2r=0.395&s=a716e43de39e47c06549a19d22ed1497",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a8f0ceb1de7dcf43",
@@ -8281,7 +7849,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FghR-Kc8w%2Fp-8.webp&w=600&x1r=0.71&x2r=0.96&y1r=0.58&y2r=0.83&s=e6ab84d5fd7419d21575ac102bf3c4a1",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "782be08dccecc77f",
@@ -8317,7 +7885,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9ouZUqdq%2Fp-4.webp&w=600&x1r=0.415&x2r=0.92&y1r=0.745&y2r=0.865&s=1ab583cea537ca676fbed44251ea96c2",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "db2fe1aa4d7044da",
@@ -8353,7 +7921,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F3eeBVEZD%2Fp-replacement-eYFhHnaU-31.webp&w=600&x1r=0.5&x2r=0.985&y1r=0.048&y2r=0.315&s=27d348272e741f4cfe286ab6c8e721a9",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "18c0fb71a000b244",
@@ -8389,7 +7957,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F3eeBVEZD%2Fp-replacement-eYFhHnaU-13.webp&w=600&x1r=0.5&x2r=0.98&y1r=0.73&y2r=0.96&s=080c593e0503fc01b36b46b7dbe5f85d",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3774f4d0a43e190c",
@@ -8425,7 +7993,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FghR-Kc8w%2Fp-8.webp&w=600&x1r=0.05&x2r=0.25&y1r=0.58&y2r=0.83&s=4f0f9d47006552c2f556d9997890d42f",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "4b8641f9e892cf47",
@@ -8461,7 +8029,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FaMv3f_eQ%2Fp-replacement-hiofYWEL-8.webp&w=600&x1r=0.045&x2r=0.955&y1r=0.087&y2r=0.52&s=7817dbb31a8a47d95319d88ee84cff4a",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7085ebb91dc09d23",
@@ -8497,7 +8065,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F3eeBVEZD%2Fp-replacement-eYFhHnaU-31.webp&w=600&x1r=0.0279&x2r=0.4675&y1r=0.034&y2r=0.233&s=0b5dd9f54349d98bd5b4f5797226c36f",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ec9d1dd787a8a4fe",
@@ -8533,7 +8101,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F3eeBVEZD%2Fp-replacement-eYFhHnaU-3.webp&w=600&x1r=0.66&x2r=0.99&y1r=0.58&y2r=0.95&s=48eaf9e49f87af4180180324f5bb8f10",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9a4a257ef7d35b49",
@@ -8569,7 +8137,7 @@
    "image_url": "img/stokrotka/f016bf33a83a20e9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "8e1a720e1c5391b5",
@@ -8605,7 +8173,7 @@
    "image_url": "img/stokrotka/146a8903f1b57587.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9be0488361580a39",
@@ -8641,7 +8209,7 @@
    "image_url": "img/stokrotka/344a4cd3559f1458.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "8d81506c69dedb13",
@@ -8677,7 +8245,7 @@
    "image_url": "img/lidl/92126c2ac003cfcc.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a9d2f16906e4e57b",
@@ -8713,7 +8281,7 @@
    "image_url": "img/lidl/5a997dc816ac831d.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "5b65fa54e7fe7f2e",
@@ -8749,7 +8317,7 @@
    "image_url": "img/lidl/961d01280b84cbcf.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "cccead7a135c206a",
@@ -8785,7 +8353,7 @@
    "image_url": "img/lidl/231a6f9ccd787044.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1b7bc995d7c36c42",
@@ -8821,7 +8389,7 @@
    "image_url": "img/lidl/5cccb39ab281aa10.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d77c8472622bceea",
@@ -8857,7 +8425,7 @@
    "image_url": "img/lidl/06beddb3a42f8684.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7ad36cd21513e588",
@@ -8893,7 +8461,7 @@
    "image_url": "img/lidl/aef300a292c3befc.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1b5b206b884e555e",
@@ -8929,7 +8497,7 @@
    "image_url": "img/lidl/ef709f671f00c797.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "62360f423b9ba9b2",
@@ -8965,7 +8533,7 @@
    "image_url": "img/lidl/e357b75cea69d737.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9a52cbbc04054018",
@@ -9001,7 +8569,7 @@
    "image_url": "img/lidl/cf94b637e78584a5.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "214692ef803d2a09",
@@ -9037,7 +8605,7 @@
    "image_url": "img/lidl/0fcc96f140c22ae4.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "674bc4d2c09a5061",
@@ -9073,7 +8641,7 @@
    "image_url": "img/stokrotka/77acaf38b83d2afc.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ddf4a2b0694c0834",
@@ -9109,7 +8677,7 @@
    "image_url": "img/stokrotka/40469fd9be751a43.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "11f68903ddf5ed7e",
@@ -9145,7 +8713,7 @@
    "image_url": "img/stokrotka/77b444f4516ce8ff.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d47e7c373b7a6c31",
@@ -9181,7 +8749,7 @@
    "image_url": "img/stokrotka/08c29801fe12c046.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fc87c5cbcf1d379e",
@@ -9217,7 +8785,7 @@
    "image_url": "img/stokrotka/115c905b3e4c8691.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "62402f4186937eaf",
@@ -9253,7 +8821,7 @@
    "image_url": "img/stokrotka/8c09f8820fc0ccae.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "34494c0deca4e7cb",
@@ -9289,7 +8857,7 @@
    "image_url": "img/stokrotka/bebe69f74b79f244.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9a354e50646a66a6",
@@ -9325,7 +8893,7 @@
    "image_url": "img/stokrotka/0d79b81806ad6f86.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "8011d38da6b55c2d",
@@ -9361,7 +8929,7 @@
    "image_url": "img/stokrotka/f46d110c85f1f1c0.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "4159c7e7bfde47c8",
@@ -9397,7 +8965,7 @@
    "image_url": "img/stokrotka/7a320d6516868763.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "784fd5d02c1c61ea",
@@ -9433,7 +9001,7 @@
    "image_url": "img/stokrotka/416bccbb7cdc3621.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "098587133c61bfe8",
@@ -9469,7 +9037,7 @@
    "image_url": "img/stokrotka/7e5218994ae9d5b9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "481cb7cbd1536379",
@@ -9505,7 +9073,7 @@
    "image_url": "img/stokrotka/a1b398a670c2a427.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "759f18130384d01b",
@@ -9541,7 +9109,7 @@
    "image_url": "img/stokrotka/fe8d0c3c01beab94.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "763a0f8346908ddf",
@@ -9577,7 +9145,7 @@
    "image_url": "img/stokrotka/3f607219152b25dd.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "ee65a997651a4b5c",
@@ -9613,7 +9181,7 @@
    "image_url": "img/stokrotka/059c1e11b8de202b.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "c1b1f29440d78301",
@@ -9649,7 +9217,7 @@
    "image_url": "img/stokrotka/c26addfb1731cf75.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "90a63f5dcb5e4518",
@@ -9685,7 +9253,7 @@
    "image_url": "img/stokrotka/38b2b7bec96817d5.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7637a75a4ded2f7e",
@@ -9721,7 +9289,7 @@
    "image_url": "img/stokrotka/6e32e572f8d63730.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "6fe917276b93f29b",
@@ -9757,7 +9325,7 @@
    "image_url": "img/stokrotka/212e8249b35eea79.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "cdcda9fb53067703",
@@ -9793,7 +9361,7 @@
    "image_url": "img/stokrotka/56016203ad081f7c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f97425e5be191e6d",
@@ -9829,7 +9397,7 @@
    "image_url": "img/stokrotka/0341dcf0a11a6826.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "2095258d07fa6c21",
@@ -9865,7 +9433,7 @@
    "image_url": "img/stokrotka/a16cec00db3263ca.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7e7bf651b15a6b26",
@@ -9901,7 +9469,7 @@
    "image_url": "img/stokrotka/e85a6817a9424918.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "64f3acf9d30fa395",
@@ -9937,7 +9505,7 @@
    "image_url": "img/stokrotka/a1000806f8cda77f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "4bac53c3ccfbc647",
@@ -9973,7 +9541,7 @@
    "image_url": "img/stokrotka/3f82ae0576c65dbc.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "0e9969262bf2eea2",
@@ -10009,7 +9577,7 @@
    "image_url": "img/stokrotka/1e4a10fafaf91329.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "186ad2dd9e264cc4",
@@ -10045,7 +9613,7 @@
    "image_url": "img/stokrotka/9e8bf66858bfdafa.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "9f6e97cd1f4ec908",
@@ -10081,7 +9649,7 @@
    "image_url": "img/stokrotka/3387aa1381039761.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "e4307e78bea0a2ea",
@@ -10117,7 +9685,7 @@
    "image_url": "img/stokrotka/fb53ba56663e5c5a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "6f99e16ad2a38646",
@@ -10153,7 +9721,7 @@
    "image_url": "img/stokrotka/b93cc943f0c5c8dd.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3a9d92251d3b456b",
@@ -10189,7 +9757,7 @@
    "image_url": "img/stokrotka/c4d0f906e65bd50f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "198d86d1b8274100",
@@ -10225,7 +9793,7 @@
    "image_url": "img/stokrotka/2a053b0d8215bec1.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "2c4d22838aaa84b0",
@@ -10261,7 +9829,7 @@
    "image_url": "img/stokrotka/007dd168db3d401e.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "fa3582cdf457ae6c",
@@ -10297,7 +9865,7 @@
    "image_url": "img/stokrotka/135cb887e74db8c3.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "c1691104b63ca5a2",
@@ -10333,7 +9901,7 @@
    "image_url": "img/stokrotka/c6b55aac766d6f0f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "0af2324e868ffffe",
@@ -10369,7 +9937,7 @@
    "image_url": "img/stokrotka/b17c57783b6ccce2.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "3059254717e56344",
@@ -10405,7 +9973,7 @@
    "image_url": "img/stokrotka/f69384890813d9ba.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "12701eced04a0490",
@@ -10441,7 +10009,7 @@
    "image_url": "img/stokrotka/d4a9d3a63be5f89e.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b45374c05f674785",
@@ -10477,7 +10045,7 @@
    "image_url": "img/stokrotka/ca9e874c0018ba2f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d68e03c29e30bbbd",
@@ -10513,7 +10081,7 @@
    "image_url": "img/stokrotka/8e7c912aadeefd72.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "a1243687cf91de0d",
@@ -10549,7 +10117,7 @@
    "image_url": "img/stokrotka/69ad46f18b849da9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "0a84a2d141728cca",
@@ -10585,7 +10153,7 @@
    "image_url": "img/stokrotka/10d968c16ccbbe6d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "1c6128267a2d702e",
@@ -10621,7 +10189,7 @@
    "image_url": "img/stokrotka/08aeafee820571b3.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "d17d1bb03bcaa265",
@@ -10657,7 +10225,7 @@
    "image_url": "img/stokrotka/df38cf819fc99b1a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "401959d43f11edfb",
@@ -10693,7 +10261,7 @@
    "image_url": "img/stokrotka/f5b1dfdc42b97d8a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "8c5d1923f67c12fe",
@@ -10729,7 +10297,7 @@
    "image_url": "img/stokrotka/cb693da4de058902.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "07f75637ffedd03c",
@@ -10765,7 +10333,7 @@
    "image_url": "img/stokrotka/e008d0102151728f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "193de878c209fb13",
@@ -10801,7 +10369,7 @@
    "image_url": "img/stokrotka/4fb0065b1678b51a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "f0a9988d10a429df",
@@ -10837,7 +10405,511 @@
    "image_url": "img/stokrotka/d70bf4be66d39eac.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "20c67d296f7aac66",
+   "store": "Dino",
+   "product_name_pl": "Bagietka z masłem i czosnkiem Aryzta Polska 175g",
+   "category": "Pieczywo",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 379,
+   "bundle_price_grosz": 758,
+   "effective_unit_price_grosz": 253,
+   "savings_grosz": 379,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-64",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 64,
+   "evidence_text": "2+1 GRATIS | Bagietka z masłem iczosnkiem Aryzta Polska | | Cena przy zakupie 6797 (21,66 zł /kg) 1 szt 'Cena z0 szt. przy zakupie 3 szt. 25229 (14,40 zł /kg) Najnizszo cena z 30 dni przed obniżką: 2,89 z0",
+   "image_url": "img/dino/b92d640a992b41da.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "53e9f5e9cc40e9c1",
+   "store": "Dino",
+   "product_name_pl": "Karma dla kota mokra drobiowe Smaki Sheba 4x85g",
+   "category": "Zwierzęta",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+2",
+   "is_equal_promo": true,
+   "paid_qty": 2,
+   "free_qty": 2,
+   "regular_unit_price_grosz": 2699,
+   "bundle_price_grosz": 5398,
+   "effective_unit_price_grosz": 1350,
+   "savings_grosz": 5398,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-81",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 81,
+   "evidence_text": "2+2 GRATIS | prohocJi Mokra karma dla kota drobiowe smaki Sheba | | Cena przy zakupie 1 opak. 349z (39,68 zł/kg) Cena za opak przy zakupie 4 opak 67429 (19,82 zł/kg) Najniższa ceno 2 30 dni przed obniżką: (5,49z",
+   "image_url": "img/dino/ba240bda6b76d5aa.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "0132f7fc1b7cd1c9",
+   "store": "Dino",
+   "product_name_pl": "Lizak laska Sweet and Fun 12g",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "3+3 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "3+3",
+   "is_equal_promo": true,
+   "paid_qty": 3,
+   "free_qty": 3,
+   "regular_unit_price_grosz": 99,
+   "bundle_price_grosz": 297,
+   "effective_unit_price_grosz": 50,
+   "savings_grosz": 297,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-9",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 9,
+   "evidence_text": "3+3 GRATIS | promocgi Lizak laska Sweet And Fun | | Cena przy zakupie ZA SZT. 099E (82,50 zł/kg) 1 Szt. Cena za szt. przy zokupie 6 szt. 0492} (40,83 zł/kg) Najnizsza cena 2 30 dni przed obniżka: @69z",
+   "image_url": "img/dino/dc4275e79c55c3ba.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "9527e8542825aa67",
+   "store": "Dino",
+   "product_name_pl": "Lizak o sm. mlecz-kakao. Adikam 15g",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "3+3 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "3+3",
+   "is_equal_promo": true,
+   "paid_qty": 3,
+   "free_qty": 3,
+   "regular_unit_price_grosz": 119,
+   "bundle_price_grosz": 357,
+   "effective_unit_price_grosz": 60,
+   "savings_grosz": 357,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-10",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 10,
+   "evidence_text": "3+3 GRATIS | proMoei Lizak 0 smaku mleczno-kakaowym Adikam | | Cena przy zakupie 1 szt. 9zb (79,35 zł/kg) Cena z0 szt. przy zakupie 6 szt. 0593 (39,33 zł/kg) Nojnizsza cena 2 30 dni przed obniżką: 0792",
+   "image_url": "img/dino/4150dd7769b7229b.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "841cc7be66ebf09f",
+   "store": "Dino",
+   "product_name_pl": "Napój piwny Jazz mango limonka 0,55l 4,5% puszka",
+   "category": "Napoje",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "4+4 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "4+4",
+   "is_equal_promo": true,
+   "paid_qty": 4,
+   "free_qty": 4,
+   "regular_unit_price_grosz": 329,
+   "bundle_price_grosz": 1316,
+   "effective_unit_price_grosz": 165,
+   "savings_grosz": 1316,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-75",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 75,
+   "evidence_text": "4+4 GRATIS",
+   "image_url": "img/dino/c939d6f7da30c17c.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "99a4c688cac42377",
+   "store": "Dino",
+   "product_name_pl": "Piwo Dębowe mocne 0,5l 7% but. zw",
+   "category": "Alkohol",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 489,
+   "bundle_price_grosz": 978,
+   "effective_unit_price_grosz": 326,
+   "savings_grosz": 489,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-74",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 74,
+   "evidence_text": "2+1 GRATIS",
+   "image_url": "img/dino/608a902682ebedc2.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "fdb5108cfb87b48b",
+   "store": "Dino",
+   "product_name_pl": "Piwo Heineken butelka bezzwrotna",
+   "category": "Alkohol",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-75",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 75,
+   "evidence_text": "2+1 GRATIS | Piwo Heineken butelka bezzwrotna | | Cena przy zakupie WIece Qneken 479z0 (9,58 zł/l) 619z (6,38 zł/l) Heineker {",
+   "image_url": "img/dino/401b3b57f2d9d425.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "ff153034b9362a12",
+   "store": "Dino",
+   "product_name_pl": "Piwo Lech pils 0,5l 5,5% puszka",
+   "category": "Alkohol",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "5+3 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "5+3",
+   "is_equal_promo": false,
+   "paid_qty": 5,
+   "free_qty": 3,
+   "regular_unit_price_grosz": 479,
+   "bundle_price_grosz": 2395,
+   "effective_unit_price_grosz": 299,
+   "savings_grosz": 1437,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-74",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 74,
+   "evidence_text": "5+3 GRATIS | Piwo Lech Pils | | Cena przy zakupie 1 szt_ (4,79 z0 (9,58 zł/1) Ceno za szt. przy zakupie 8 szt. 2,99 z0 (5,98 21//) Najniższa cena z 30 dni przed obniżką: 3,35 2ł",
+   "image_url": "img/dino/8d59dba381a84f4d.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "3ce85419ff030a1e",
+   "store": "Dino",
+   "product_name_pl": "Ser mozzarella Formagia 125g",
+   "category": "Nabiał",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 299,
+   "bundle_price_grosz": 598,
+   "effective_unit_price_grosz": 199,
+   "savings_grosz": 299,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-63",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 63,
+   "evidence_text": "2+1 GRATIS | Ser Mozzarella | | Cena przy zakupie 099 20 (23,92 zł/kg) 1 szt. Cena za szt. przy zakupie 5 szt. 299 29 (15,92 z2ł/kg)",
+   "image_url": "img/dino/af7ff5045a85575e.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "44191be7bfc4bde9",
+   "store": "Dino",
+   "product_name_pl": "Ser pleśniowy camembert naturalny Turek 120g",
+   "category": "Nabiał",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 675,
+   "bundle_price_grosz": 1350,
+   "effective_unit_price_grosz": 450,
+   "savings_grosz": 675,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-64",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 64,
+   "evidence_text": "2+1 GRATIS | ser pleśniowy camembert Turek | | Cena przy zakupie 1 szt. 6,75 20 (56,25 zł /kg) Ceno z0 szt. przy zakupie 3 szt. 4502} (37,50 zł/kg) Najnizsza cena 2 30 dni przed obniżkq: @092 Zostawitorgw śwhiszrańskich",
+   "image_url": "img/dino/fec9a0b62273c191.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "978e2c47c97f9713",
+   "store": "Dino",
+   "product_name_pl": "Sok jabłkowy Wosana 1l",
+   "category": "Napoje",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "3+3 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "3+3",
+   "is_equal_promo": true,
+   "paid_qty": 3,
+   "free_qty": 3,
+   "regular_unit_price_grosz": 249,
+   "bundle_price_grosz": 747,
+   "effective_unit_price_grosz": 125,
+   "savings_grosz": 747,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-3",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 3,
+   "evidence_text": "3+3 GRATIS | sok jabłkowy Wosano | 1l | Cena przy zakupie @492ł 1 szt Ceng 20 szt. zakupie przy 1936 6 szt. 24 2 Najnizsza cena z 30 dni przed obniżkq: 1,85 2ł TYMBAR",
+   "image_url": "img/dino/7481eaca8a6ec6ee.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "7fe81ea34a77a341",
+   "store": "Dino",
+   "product_name_pl": "Sok pomidorowy Pudliszki 290ml",
+   "category": "Napoje",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 315,
+   "bundle_price_grosz": 630,
+   "effective_unit_price_grosz": 210,
+   "savings_grosz": 315,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-4",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 4,
+   "evidence_text": "2+1 GRATIS | Sok pomidorowy Pudliszki | | Cena przy zakupie 1 szt. 615 z (10,86 2ł/1) Cena z0 szt. przy zakupie 3 szt. 21029(7,24 zI/1) Najnizsza cena z 30 dni przed obnizką: 255 z} colemnec 221",
+   "image_url": "img/dino/f8428356503caf7e.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "c2ad29c47a90f83d",
+   "store": "Dino",
+   "product_name_pl": "Somersby butelka bezzwrotna, róźne rodzoje",
+   "category": "Inne",
+   "pack_size": "400 ml",
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "4+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "4+2",
+   "is_equal_promo": false,
+   "paid_qty": 4,
+   "free_qty": 2,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-75",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 75,
+   "evidence_text": "4+2 GRATIS | Somersby butelka bezzwrotna, róźne rodzoje | 400 ml | Cena przy zakupie odówc\" 1 szt. 5,99 20 (14,98 zł/l) Cena z0 szt. przy zokupie 6 szt. 6899 z0 (9,98 zł/l) Najniisza cena z 30 dni 1 przed obniżką: @852 0 Nie łgczy sie z ofertg 11 z0 10",
+   "image_url": "img/dino/3d74b11d15028ab3.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
+  },
+  {
+   "id": "3b6deb8fa065bc66",
+   "store": "Dino",
+   "product_name_pl": "Twaróg sernikowy Krasula 1kg",
+   "category": "Nabiał",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 979,
+   "bundle_price_grosz": 979,
+   "effective_unit_price_grosz": 490,
+   "savings_grosz": 979,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-1",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 1,
+   "evidence_text": "1+1 GRATIS",
+   "image_url": "img/dino/e3e630d2e28f0c54.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "af2c60ccc4e289d2",
@@ -10873,7 +10945,7 @@
    "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_square/2119547_340_340_1797199526.png",
    "confidence": 0.75,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b239fc8c953bcbef",
@@ -10909,7 +10981,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20777265_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "b6d1e649f5100a4a",
@@ -10945,7 +11017,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/21005932_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "aebb4ae73fcd84a6",
@@ -10981,7 +11053,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20822102_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "4b2c498d05f0db22",
@@ -11017,7 +11089,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00146710_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   },
   {
    "id": "7ed0b37dc51cb1dd",
@@ -11053,15 +11125,15 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FaMv3f_eQ%2Fp-replacement-hiofYWEL-4.webp&w=600&x1r=0.02&x2r=0.62&y1r=0.08&y2r=0.64&s=14215a62ee2e0d282f445eec595b5e0f",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-22T11:42:37+01:00"
+   "last_seen_at": "2026-12-23T00:37:22+01:00"
   }
  ],
  "sources": [
   {
    "store": "Kaufland",
    "status": "ok",
-   "last_success_at": "2026-12-22T11:42:37+01:00",
-   "checked_at": "2026-12-22T11:15:39+01:00",
+   "last_success_at": "2026-12-23T00:37:22+01:00",
+   "checked_at": "2026-12-23T00:20:27+01:00",
    "error_summary": null,
    "offer_count": 79,
    "review_count": 4,
@@ -11071,19 +11143,19 @@
   {
    "store": "Aldi",
    "status": "ok",
-   "last_success_at": "2026-12-22T11:42:37+01:00",
-   "checked_at": "2026-12-22T11:15:41+01:00",
+   "last_success_at": "2026-12-23T00:37:22+01:00",
+   "checked_at": "2026-12-23T00:20:31+01:00",
    "error_summary": null,
-   "offer_count": 6,
-   "review_count": 4,
+   "offer_count": 5,
+   "review_count": 5,
    "source_url": "https://www.aldi.pl/oferty.html",
    "note": null
   },
   {
    "store": "Netto",
    "status": "ok",
-   "last_success_at": "2026-12-22T11:42:37+01:00",
-   "checked_at": "2026-12-22T11:15:42+01:00",
+   "last_success_at": "2026-12-23T00:37:22+01:00",
+   "checked_at": "2026-12-23T00:20:32+01:00",
    "error_summary": null,
    "offer_count": 16,
    "review_count": 0,
@@ -11093,8 +11165,8 @@
   {
    "store": "Lidl",
    "status": "ok",
-   "last_success_at": "2026-12-22T11:42:37+01:00",
-   "checked_at": "2026-12-22T11:15:53+01:00",
+   "last_success_at": "2026-12-23T00:37:22+01:00",
+   "checked_at": "2026-12-23T00:20:42+01:00",
    "error_summary": null,
    "offer_count": 16,
    "review_count": 0,
@@ -11104,11 +11176,11 @@
   {
    "store": "Biedronka",
    "status": "ok",
-   "last_success_at": "2026-12-22T11:42:37+01:00",
-   "checked_at": "2026-12-22T11:16:05+01:00",
+   "last_success_at": "2026-12-23T00:37:22+01:00",
+   "checked_at": "2026-12-23T00:20:46+01:00",
    "error_summary": null,
-   "offer_count": 124,
-   "review_count": 15,
+   "offer_count": 125,
+   "review_count": 18,
    "source_url": "https://www.biedronka.pl/pl/gazetki",
    "note": "Oferty odczytane automatycznie (OCR) z obrazów gazetki — sprawdź szczegóły w gazetce"
   },
@@ -11126,8 +11198,8 @@
   {
    "store": "Auchan",
    "status": "ok",
-   "last_success_at": "2026-12-22T11:42:37+01:00",
-   "checked_at": "2026-12-22T11:28:12+01:00",
+   "last_success_at": "2026-12-23T00:37:22+01:00",
+   "checked_at": "2026-12-23T00:21:54+01:00",
    "error_summary": null,
    "offer_count": 0,
    "review_count": 0,
@@ -11137,8 +11209,8 @@
   {
    "store": "Rossmann",
    "status": "ok",
-   "last_success_at": "2026-12-22T11:42:37+01:00",
-   "checked_at": "2026-12-22T11:29:13+01:00",
+   "last_success_at": "2026-12-23T00:37:22+01:00",
+   "checked_at": "2026-12-23T00:22:57+01:00",
    "error_summary": null,
    "offer_count": 1,
    "review_count": 0,
@@ -11148,8 +11220,8 @@
   {
    "store": "Stokrotka",
    "status": "ok",
-   "last_success_at": "2026-12-22T11:42:37+01:00",
-   "checked_at": "2026-12-22T11:29:50+01:00",
+   "last_success_at": "2026-12-23T00:37:22+01:00",
+   "checked_at": "2026-12-23T00:23:34+01:00",
    "error_summary": null,
    "offer_count": 53,
    "review_count": 23,
@@ -11159,11 +11231,11 @@
   {
    "store": "Dino",
    "status": "ok",
-   "last_success_at": "2026-12-22T11:42:37+01:00",
-   "checked_at": "2026-12-22T11:30:47+01:00",
+   "last_success_at": "2026-12-23T00:37:22+01:00",
+   "checked_at": "2026-12-23T00:24:42+01:00",
    "error_summary": null,
-   "offer_count": 12,
-   "review_count": 4,
+   "offer_count": 14,
+   "review_count": 9,
    "source_url": "https://marketdino.pl/gazetki/lista/standard",
    "note": "Odczyt automatyczny z obrazów gazetki — nazwy z danych Dino, sprawdź szczegóły w gazetce."
   }
