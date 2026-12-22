@@ -1023,3 +1023,87 @@ def _dino_hotspot_by_text(boxes, g, badge, page_w, page_h, hotspots):
     if scored and scored[0][0] >= 2.5 and (len(scored) == 1 or scored[0][0] >= 1.5 * scored[1][0]):
         return scored[0][1]
     return None
+
+
+# Auchan (od 17.12.2026): duży znaczek „2+1 |GRATIS” (napis GRATIS pionowo — OCR widzi „2+1/”),
+# pod nim cena regularna („cena za 1 szt. poza promocją 7,98”), a opis produktu pod ceną albo obok
+# niej: „Czekolada Wedel | wybrane rodzaje, 80-100 g | cena za 1 szt. przy zakupie 3 szt. – 5,32 zł”.
+AU_BADGE = re.compile(r"^\s*([1-9])\s*\+\s*([1-9])\s*\W?\s*$")
+AU_PRZY = re.compile(r"[zs][a-z]{0,2}kupi[ec]\s*(\d{1,2})\b", re.I)
+AU_LABEL_LINE = re.compile(r"(cena|ceno|cnoz|cna\b|przy|kupi[ec]|sprzed|obni|samoobs|najni|poza\s*promoc|taniej)", re.I)
+AU_NAME_START = re.compile(r"^[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż'’]{2,}")
+
+
+def auchan_badge_offers(boxes: list[OBox], page_w: float, page_h: float) -> list[dict]:
+    cands_all = []
+    for a in boxes:
+        m = AU_BADGE.match(a.text)
+        if not m or a.h < 0.03 * page_h:
+            continue
+        paid, free = int(m.group(1)), int(m.group(2))
+        if free > paid:
+            continue
+        k = paid + free
+        win = [o for o in boxes if a.x0 - 0.04 * page_w <= o.x0 <= a.x1 + 0.40 * page_w
+               and a.y1 - 0.01 * page_h <= o.y0 <= a.y1 + 0.26 * page_h and o.h < 0.02 * page_h]
+        best = None
+        for n in win:
+            t = clean_text(n.text)
+            if not AU_NAME_START.match(t) or AU_LABEL_LINE.search(t):
+                continue
+            col = sorted([o for o in win if abs(o.x0 - n.x0) <= 0.03 * page_w and n.y0 < o.y0 <= n.y0 + 0.14 * page_h],
+                         key=lambda o: o.y0)
+            labs = sorted([o for o in win if n.x0 - 0.03 * page_w <= o.x0 <= n.x0 + 0.25 * page_w
+                           and n.y0 < o.y0 <= n.y0 + 0.14 * page_h and AU_PRZY.search(o.text)], key=lambda o: o.y0)
+            lab = labs[0] if labs else None
+            if lab is None:
+                continue
+            kk = int(AU_PRZY.search(lab.text).group(1))
+            score = (kk != k, (n.y0 - a.y1) + 0.5 * abs(n.x0 - a.x0))
+            if best is None or score < best[0]:
+                best = (score, n, col, lab)
+        if best is None:
+            continue
+        cands_all.append((best[0], a, paid, free, k, best[1], best[2], best[3]))
+    out = []
+    used_names = set()
+    for score, a, paid, free, k, n, col, lab in sorted(cands_all, key=lambda c: c[0]):
+        if id(n) in used_names:
+            continue  # jeden opis = jeden znaczek (najbliższy)
+        used_names.add(id(n))
+        lines = [clean_text(n.text)] + [clean_text(o.text) for o in col if o.y0 < lab.y0]
+        desc = " | ".join(lines + [clean_text(lab.text)])
+        if re.search(r"z[a0o]\s*(1\s*)?grosz|z[a0o]\s*(1\s*)?gr?\b|z[a0o]\s*gro", desc + " " + " ".join(clean_text(o.text) for o in col), re.I):
+            continue  # „trzeci najtańszy produkt za grosz” — to nie GRATIS
+        name_parts, pack = [], None
+        for j, ln in enumerate(lines):
+            if j > 0 and re.match(r"(w\s?puszce|w\s?butelce|wybrane|wybrone|różne|rozne|róźne|alk|dział|oznaczone|lub\s*$)", ln, re.I):
+                break
+            md = re.search(r"\d", ln)
+            if md:
+                if md.start() > 2:
+                    name_parts.append(ln[: md.start()])
+                break
+            name_parts.append(ln)
+            if len(name_parts) >= 3:
+                break
+        packtxt = re.sub(r"\([^)]*\)?", " ", " ".join(ln for ln in lines if not AU_LABEL_LINE.search(ln)))
+        mp = re.search(r"(?<![/\d,.])\d+(?:[,.]\d+)?(?:\s?[-–]\s?\d+(?:[,.]\d+)?)?\s?(?:g|kg|ml|l)(?![a-z])", packtxt, re.I)
+        pack = mp.group(0) if mp else None
+        name = re.sub(r"\s+", " ", " ".join(name_parts)).strip(" ,;")
+        if sum(c.isalpha() for c in name) < 5:
+            continue
+        cheapest = bool(re.search(r"najta|tańsz|tansz", desc, re.I))
+        reg = None
+        below = [o for o in boxes if a.y1 <= o.y0 <= a.y1 + 0.07 * page_h and min(o.x1, a.x1) - max(o.x0, a.x0) > 0
+                 and re.fullmatch(r"\d{3,5}", clean_text(o.text).replace(" ", "")) and o.h >= 0.015 * page_h]
+        if below and not cheapest:
+            digits = clean_text(min(below, key=lambda o: o.y0).text).replace(" ", "")
+            reg = f"{int(digits[:-2])},{digits[-2:]}"
+        out.append({"paid": paid, "free": free, "second_price": None, "discount_pct": None, "name": name,
+                    "pack": pack, "regular": reg, "cheapest_free": cheapest, "method": "badge",
+                    "evidence": f"{paid}+{free} GRATIS | {desc}"[:400],
+                    "bbox": [int(max(0, min(a.x0, n.x0) - 0.02 * page_w)), int(max(0, a.y0 - 0.02 * page_h)),
+                             int(min(page_w, max(a.x1 + 0.25 * page_w, n.x1) + 0.02 * page_w)), int(min(page_h, lab.y1 + 0.01 * page_h))],
+                    "y": a.y0, "x": a.x0})
+    return out

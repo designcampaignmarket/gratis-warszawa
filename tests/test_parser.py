@@ -501,3 +501,17 @@ def test_dino_no_guessing_on_truncated_description():
     names = [x["name"] for x in _dino_tiles("374_46")]
     assert "Daktyle z pestką na tacce Dr. Ensa 200g" in names
     assert not any(n and "makadamia" in n for n in names)   # inny produkt tej samej marki — nie zgadujemy
+
+
+def test_auchan_new_badge_layout_2026_12():
+    # prawdziwy OCR gazetki Auchan 17–23.12.2026: znaczek „2+1 GRATIS”, opis pod ceną regularną
+    from src.extract import auchan_badge_offers
+    d = json.load(open(os.path.join(FX, "auchan_ocr_2026-12-23.json"), encoding="utf-8"))
+    got = {}
+    for c in d.values():
+        for t in auchan_badge_offers([OBox(*b) for b in c["boxes"]], c["w"], c["h"]):
+            got[t["name"]] = (t["paid"], t["free"], t["regular"])
+    assert got["Czekolada Wedel"] == (2, 1, "7,98")
+    assert got["Masło Polskie ekstra, Mlekovita"] == (2, 1, "5,98")
+    assert got["Piwo Beck's"][:2] == (5, 1)
+    assert not any("Torebki" in n or "Chrzan" in n for n in got)   # „trzeci najtańszy za grosz” to nie GRATIS

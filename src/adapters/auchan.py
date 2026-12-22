@@ -109,7 +109,7 @@ class AuchanAdapter(Adapter):
 
     def fetch(self) -> AdapterResult:
         import asyncio
-        from ..extract import OBox, auchan_offers_from_boxes, auchan_section_dates
+        from ..extract import OBox, auchan_badge_offers, auchan_offers_from_boxes, auchan_section_dates
         res = AdapterResult(store=self.store_name, status="ok")
         today = today_warsaw()
         started = time.monotonic()
@@ -143,7 +143,11 @@ class AuchanAdapter(Adapter):
                          "boxes": [[round(b.x0), round(b.y0), round(b.x1), round(b.y1), b.text, round(b.conf, 2)] for b in boxes]}
                     cache.set(key, c)
                 boxes = [OBox(*b) for b in c["boxes"]]
-                for t in auchan_offers_from_boxes(boxes, c["w"], c["h"]):
+                tiles = auchan_badge_offers(boxes, c["w"], c["h"])   # układ od 17.12.2026 (znaczek „2+1 GRATIS”)
+                seen_names = {t["name"].lower() for t in tiles}
+                tiles += [t for t in auchan_offers_from_boxes(boxes, c["w"], c["h"]) if t["name"].lower() not in seen_names]
+                for t in tiles:
+                    t["name"] = re.sub(r"(?<=[a-ząćęłńóśźż])q(?=[a-ząćęłńóśźż])", "ą", t["name"])  # OCR: „kqpieli” -> „kąpieli”
                     sf, st = auchan_section_dates(boxes, t["x"], t["y"], c["w"], (vt or today).year)
                     ofrom, oto = (sf or vf), (st or vt)
                     if not oto or oto < today:
@@ -163,7 +167,7 @@ class AuchanAdapter(Adapter):
                     res.offers.append(RawOffer(
                         store="Auchan", product_name_pl=t["name"], promo=promo, valid_from=ofrom, valid_to=oto,
                         source_url=lf["url"], evidence_text=t["evidence"], source_type="official_ocr",
-                        confidence=0.65, category=guess_category(t["name"]),
+                        confidence=0.65, category=guess_category(t["name"]), pack_size=t.get("pack"),
                         regular_unit_grosz=to_grosz(t["regular"]) if t["regular"] else None,
                         leaflet_id=lf["url"].rsplit("/", 1)[-1], page_number=i, image_url=img_rel,
                         region="PL (gazetka ogólnopolska; hipermarkety/supermarkety wg tytułu)",
