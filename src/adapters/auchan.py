@@ -115,6 +115,12 @@ class AuchanAdapter(Adapter):
         started = time.monotonic()
         budget = float(self.config.get("time_budget_min", 40)) * 60
         leaflets = asyncio.run(self._collect(int(self.config.get("max_leaflets", 3))))
+        if not leaflets or not any(lf.get("pages") for lf in leaflets):
+            # strona auchan.pl nie wczytała się (np. 18.12.2026: plik aplikacji zwracał błąd 502) —
+            # zgłaszamy błąd zamiast „0 ofert”, żeby było to widać w „Status sklepów”
+            res.status = "error"
+            res.error_summary = "Strona gazetek Auchan nie wczytała się — spróbujemy przy kolejnej aktualizacji."
+            return res
         cache = _Cache(os.path.join(self.cache_dir, "auchan.json") if self.cache_dir else None)
         keep, pending = set(), 0
         for lf in leaflets:
