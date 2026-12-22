@@ -12,5 +12,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q requests pyyaml playwright beautifulsoup4 jsonschema pillow && python -m playwright install --with-deps chromium
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: leaflets-v4-none
+          restore-keys: |
+            leaflets-v4-
+      - run: pip install -q requests pyyaml beautifulsoup4 jsonschema pillow
       - run: python probe/probe.py
