@@ -10,4 +10,5 @@ for k, c in e.items():
 s = json.dumps(out, ensure_ascii=False)
 import base64
 print('B64LEN', len(s))
-print('DATA' + base64.b64encode(gzip.compress(s.encode())).decode())
+b = base64.b64encode(gzip.compress(s.encode())).decode()
+for i in range(0, len(b), 8000): print('DATA%05d' % (i // 8000) + b[i:i + 8000])
