@@ -1,14 +1,14 @@
-import json, re, sys, gzip
+import asyncio, hashlib, io, os, sys, requests
 sys.path.insert(0, '.')
-d = json.load(open('.cache/auchan.json'))
-e = d.get('entries', d)
-out = {}
-for k, c in e.items():
-    if not isinstance(c, dict) or 'boxes' not in c: continue
-    if any(re.search(r'^\d\s*\+\s*\d\W?$|[5-9]\d\s*%', b[4]) for b in c['boxes']):
-        out[k] = c
-s = json.dumps(out, ensure_ascii=False)
-import base64
-print('B64LEN', len(s))
-b = base64.b64encode(gzip.compress(s.encode())).decode()
-for i in range(0, len(b), 8000): print('DATA%05d' % (i // 8000) + b[i:i + 8000])
+from PIL import Image
+from src.adapters.auchan import AuchanAdapter
+os.makedirs('out25', exist_ok=True)
+want = {'c4bf65f1cf2', 'a92de77c88f', 'af6e259ee41', 'e3e2d6d2c2b', '5a4ee6fe9d6'}
+L = asyncio.run(AuchanAdapter({'id': 'auchan'})._collect(8))
+for l in L:
+    for u in l.get('pages', []):
+        h = hashlib.sha1(u.encode()).hexdigest()
+        if h[:11] in want:
+            im = Image.open(io.BytesIO(requests.get(u, timeout=60).content)).convert('RGB')
+            im.thumbnail((1264, 1930)); im.save(f'out25/{h[:11]}.jpg', quality=75)
+            print('SAVED', h[:11])
