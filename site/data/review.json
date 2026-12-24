@@ -1,62 +1,6 @@
 {
- "generated_at": "2026-12-23T11:28:59+01:00",
+ "generated_at": "2026-12-24T11:40:34+01:00",
  "items": [
-  {
-   "store": "Kaufland",
-   "status": "needs_review",
-   "reason": "nieczytelna nazwa produktu",
-   "product_name_pl": "",
-   "promo_label": "1+1 GRATIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-23",
-   "source_url": "https://sklep.kaufland.pl/oferta/przeglad.html?kloffer-week=current",
-   "evidence_text": "Cena z kartą | Kup 1+1 gratis"
-  },
-  {
-   "store": "Kaufland",
-   "status": "needs_review",
-   "reason": "nieczytelna nazwa produktu",
-   "product_name_pl": "",
-   "promo_label": "1+1 GRATIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-23",
-   "source_url": "https://sklep.kaufland.pl/oferta/przeglad.html?kloffer-week=current",
-   "evidence_text": "Cena z kartą | Kup 1+1 gratis"
-  },
-  {
-   "store": "Kaufland",
-   "status": "needs_review",
-   "reason": "nieczytelna nazwa produktu",
-   "product_name_pl": "",
-   "promo_label": "1+1 GRATIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-23",
-   "source_url": "https://sklep.kaufland.pl/oferta/przeglad.html?kloffer-week=next",
-   "evidence_text": "Cena z kartą | Kup 1+1 gratis"
-  },
-  {
-   "store": "Kaufland",
-   "status": "needs_review",
-   "reason": "nieczytelna nazwa produktu",
-   "product_name_pl": "",
-   "promo_label": "1+1 GRATIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-23",
-   "source_url": "https://sklep.kaufland.pl/oferta/przeglad.html?kloffer-week=next",
-   "evidence_text": "Cena z kartą | Kup 1+1 gratis"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "KINDER | Jajko Niespodzianka | 3+3 GRATIS | 5,99 | opak. 20 g - 20 g | CENA REGULARNA: 5,99 zł/szt. ( 299,50 zł/kg)",
-   "url": "https://www.aldi.pl/produkt-szczegoly/jajko-niespodzianka-39220000.html"
-  },
-  {
-   "store": "Aldi",
-   "reason": "brak terminu w sekcji",
-   "evidence": "Calix® | Wkład olejowy 144 h | 6+6 GRATIS | 8,49 | sztuka - 1 Szt. | CENA REGULARNA: 8,49 zł/szt.",
-   "url": "https://www.aldi.pl/produkt-szczegoly/wklad-olejowy-144-h-28110000.html"
-  },
   {
    "store": "Biedronka",
    "status": "needs_review",
@@ -65,7 +9,7 @@
    "promo_label": "1+1 GRATIS",
    "valid_from": "2026-12-22",
    "valid_to": "2026-12-23",
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=42",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=40",
    "evidence_text": "1+1 GRATIS | APKĄ | e | Eouronha | 1+1 | WIEPRZOWA | Cenaza 1kg | przedobnizkal | poza promocją: |3,0o/00g | GRATIS | MIESZAJ _ | DOWOLNIE < | OPAKOWANIE | 0 MNIEJSZEJ WADZE | GRATIS"
   },
   {
@@ -76,7 +20,7 @@
    "promo_label": "2+1 GRATIS",
    "valid_from": "2026-12-22",
    "valid_to": "2026-12-23",
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=58",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=56",
    "evidence_text": "2+1 GRATIS | gEm [ | [\"A Moa | 609 TANIEJ | 2+1 | JAJA | PRZY ZAKUPIE 2 | (ABIO | KAZDA Z 2 SZTUK | 319 | GRATIS| | Jaja od kur z chowu | Masło Irlandzkie | ekologicznego Go Bio, 9 szt. | Mleczna Dolina, 200 9 | 1,07 złlszt. | 15,95 zł/kg | Cenaza1opak | 14,39 | Limit dzienny 2 opak. | Cena za | poza promocja: | na kartę MB. | przedobniżka/ | 16olszt. | gratis "
   },
   {
@@ -87,7 +31,7 @@
    "promo_label": "1+1 GRATIS",
    "valid_from": "2026-12-22",
    "valid_to": "2026-12-23",
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=70",
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=68",
    "evidence_text": "1+1 GRATIS | BEL | Vetwt 679e2 1909 | 7+1 | ŚLIWKA NAŁĘCZOWSKA | SOLIDARNOŚĆ, 190 G | Cena za Iszt. | 21,99 | GRATIS | pozapromocja | 115,74/k9 | Limit dzienny 3 szt. | kartę MB- | gratis = | na | Michaszky | MAGNETIC | Herbatniki | catlamijonrey\" | 555 | MiCHSZKI | Oune | MICHASZK | MichasZk | SUPERCENA | HASzki | 299 | h100 g | Praliny Michaszki Mieszko na wa"
   },
   {
@@ -150,19 +94,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 32,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=32",
-   "evidence_text": "1+1 GRATIS | 1+1 | MIESZAJ | DOWOLNIE | GRATIS | TAŃSZY PRODUKT GRATIS | 32p2 | na produkty należące do tej samej kategorii; | bez warunków, bez limitów i bez karty MB= | sklepie oraz na www biedronka pl.",
-   "valid_from": "2026-12-22",
-   "valid_to": "2026-12-23"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "1+1 GRATIS",
-   "page_number": 38,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=38",
+   "page_number": 36,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=36",
    "evidence_text": "1+1 GRATIS | 1+1 | RÓŻNE RODZAJE | CudignEs | MIESZAJ | GRATIS | Tańszy produkt gratis",
    "valid_from": "2026-12-22",
    "valid_to": "2026-12-23"
@@ -172,8 +105,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "3+1 GRATIS",
-   "page_number": 72,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=72",
+   "page_number": 70,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=70",
    "evidence_text": "3+1 GRATIS | 3+1 | GRATIS| | Najtańszy produkt | tgratis | MIESZA ~ | DOWOLNIE",
    "valid_from": "2026-12-22",
    "valid_to": "2026-12-23"
@@ -182,76 +115,10 @@
    "store": "Biedronka",
    "status": "needs_review",
    "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 19,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=19",
-   "evidence_text": "2+1 GRATIS | APKĄ | Blaronka | 2+1 | GRATIS | Najtańszy produkt gratis | kartę MB | gratis | na",
-   "valid_from": "2026-12-20",
-   "valid_to": "2026-12-21"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+2 GRATIS",
-   "page_number": 36,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=36",
-   "evidence_text": "2+2 GRATIS | ZABAWKI 2+2 GRATIS\" .",
-   "valid_from": "2026-12-20",
-   "valid_to": "2026-12-23"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 37,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=37",
-   "evidence_text": "2+1 GRATIS | koszy | 2+1 GRATIS\" .",
-   "valid_from": "2026-12-20",
-   "valid_to": "2026-12-23"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+2 GRATIS",
-   "page_number": 67,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=67",
-   "evidence_text": "2+2 GRATIS | APKĄ | 2+2 | GRATIS| | 2naitańsze | produkty | 'gratis",
-   "valid_from": "2026-12-20",
-   "valid_to": "2026-12-23"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "9+3 GRATIS",
-   "page_number": 70,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=70",
-   "evidence_text": "9+3 GRATIS | CMESZ | DOWOINIE - | polaris; | 9+3 | polaris; | SUPERCENA",
-   "valid_from": "2026-12-20",
-   "valid_to": "2026-12-23"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 83,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j49a3b7f7,title,codziennie-niskie-ceny-p-oferta-od-20-12#page=83",
-   "evidence_text": "2+1 GRATIS | 2+1 | GRATIS| | Najtańszy produktgratis | Ge | er | Gerber: | Ge | '12 | Gerber | Warzywa | 2kurczakiem | ikasza",
-   "valid_from": "2026-12-20",
-   "valid_to": "2026-12-23"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 1,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4av1wqy2,title,festiwal-wdlin-oferta-od-22-12#page=1",
-   "evidence_text": "2+1 GRATIS | APKA | 2+1 | MtoeC | aa€ | Kielba | 24o 2 | 00400 0 | GRATIS| | 1009 | Najtańszy produktgratis | MIESZAJ | DOWOLNIE < | Limit dzienny | 2szt.gratis | 8018004 | na kartę MB | coroac | Osonce | Uo",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 89,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=89",
+   "evidence_text": "1+1 GRATIS | 1+1 | MIESZAJ | DOWOLNIE | GRATIS | TAŃSZY PRODUKT GRATIS | 32p2 | na produkty należące do tej samej kategorii; | bez warunków, bez limitów i bez karty MB= | sklepie oraz na www biedronka pl.",
    "valid_from": "2026-12-22",
    "valid_to": "2026-12-23"
   },
@@ -524,8 +391,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 63,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-63",
+   "page_number": 61,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-61",
    "evidence_text": "2+1 GRATIS",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29"
@@ -534,31 +401,9 @@
    "store": "Dino",
    "status": "needs_review",
    "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 68,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-68",
-   "evidence_text": "2+1 GRATIS |  |  | Cena przy zakupie 1 szt. 8,99 zł (36,27 zł/kg) Ceno z0 szt. przy zakupie (2,66 20 3 szt. (24,18 zł/kg) Najniźsza cena eurosnar",
-   "valid_from": "2026-12-23",
-   "valid_to": "2026-12-29"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 69,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-69",
-   "evidence_text": "2+1 GRATIS | chipsy Pringles |  | Cena przy zakupie 099z4 (60,55 zł/kg) 656 Z9 (40,36 zł/kg)",
-   "valid_from": "2026-12-23",
-   "valid_to": "2026-12-29"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
    "promo_label": "6+4 GRATIS",
-   "page_number": 74,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-74",
+   "page_number": 72,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-72",
    "evidence_text": "6+4 GRATIS",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29"
@@ -567,10 +412,21 @@
    "store": "Dino",
    "status": "needs_review",
    "reason": "brak nazwy",
-   "promo_label": "1+1 GRATIS",
-   "page_number": 78,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-78",
-   "evidence_text": "1+1 GRATIS |  |  | Cena przy zakupie 1 szt. (3,49 2ł Cena z0 szt. Przy zakupie 2 szt. 1,74 zł Nojnizsza cena z 30 dni przed obniżkq: (2,59 2t",
+   "promo_label": "5+3 GRATIS",
+   "page_number": 72,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-72",
+   "evidence_text": "5+3 GRATIS",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29"
+  },
+  {
+   "store": "Dino",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "4+2 GRATIS",
+   "page_number": 73,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-73",
+   "evidence_text": "4+2 GRATIS",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29"
   },
@@ -579,8 +435,41 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 94,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-94",
+   "page_number": 73,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-73",
+   "evidence_text": "2+1 GRATIS",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29"
+  },
+  {
+   "store": "Dino",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "3+1 GRATIS",
+   "page_number": 74,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-74",
+   "evidence_text": "3+1 GRATIS |  |  | Cena przy zakupie 6,15z (6,30 zł/I) 23620 (4,72 2ł/I)",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29"
+  },
+  {
+   "store": "Dino",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 76,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-76",
+   "evidence_text": "1+1 GRATIS |  |  | Cena przy zakupie 1 s2t. (3,49 20 Ceno z0 szt. przy zakupie 2 szt. 1,74 20 Nojniższa cena z 30 dni przęd pbniżkq: 2,59 zł",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29"
+  },
+  {
+   "store": "Dino",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+1 GRATIS",
+   "page_number": 92,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-92",
    "evidence_text": "2+1 GRATIS",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29"
@@ -590,8 +479,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
-   "page_number": 97,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-97",
+   "page_number": 95,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-95",
    "evidence_text": "2+2 GRATIS",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29"
