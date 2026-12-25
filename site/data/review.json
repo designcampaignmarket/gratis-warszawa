@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:40:34+01:00",
+ "generated_at": "2026-12-25T11:44:07+01:00",
  "items": [
   {
    "store": "Biedronka",
@@ -391,9 +391,31 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 61,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-61",
+   "page_number": 63,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-63",
    "evidence_text": "2+1 GRATIS",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29"
+  },
+  {
+   "store": "Dino",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+1 GRATIS",
+   "page_number": 68,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-68",
+   "evidence_text": "2+1 GRATIS |  |  | Cena przy zakupie 1 szt. 8,99 zł (36,27 zł/kg) Ceno z0 szt. przy zakupie (2,66 20 3 szt. (24,18 zł/kg) Najniźsza cena eurosnar",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29"
+  },
+  {
+   "store": "Dino",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+1 GRATIS",
+   "page_number": 69,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-69",
+   "evidence_text": "2+1 GRATIS | chipsy Pringles |  | Cena przy zakupie 099z4 (60,55 zł/kg) 656 Z9 (40,36 zł/kg)",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29"
   },
@@ -402,8 +424,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "6+4 GRATIS",
-   "page_number": 72,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-72",
+   "page_number": 74,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-74",
    "evidence_text": "6+4 GRATIS",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29"
@@ -412,54 +434,10 @@
    "store": "Dino",
    "status": "needs_review",
    "reason": "brak nazwy",
-   "promo_label": "5+3 GRATIS",
-   "page_number": 72,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-72",
-   "evidence_text": "5+3 GRATIS",
-   "valid_from": "2026-12-23",
-   "valid_to": "2026-12-29"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "4+2 GRATIS",
-   "page_number": 73,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-73",
-   "evidence_text": "4+2 GRATIS",
-   "valid_from": "2026-12-23",
-   "valid_to": "2026-12-29"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 73,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-73",
-   "evidence_text": "2+1 GRATIS",
-   "valid_from": "2026-12-23",
-   "valid_to": "2026-12-29"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "3+1 GRATIS",
-   "page_number": 74,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-74",
-   "evidence_text": "3+1 GRATIS |  |  | Cena przy zakupie 6,15z (6,30 zł/I) 23620 (4,72 2ł/I)",
-   "valid_from": "2026-12-23",
-   "valid_to": "2026-12-29"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 76,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-76",
-   "evidence_text": "1+1 GRATIS |  |  | Cena przy zakupie 1 s2t. (3,49 20 Ceno z0 szt. przy zakupie 2 szt. 1,74 20 Nojniższa cena z 30 dni przęd pbniżkq: 2,59 zł",
+   "page_number": 78,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-78",
+   "evidence_text": "1+1 GRATIS |  |  | Cena przy zakupie 1 szt. (3,49 2ł Cena z0 szt. Przy zakupie 2 szt. 1,74 zł Nojnizsza cena z 30 dni przed obniżkq: (2,59 2t",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29"
   },
@@ -468,8 +446,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 92,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-92",
+   "page_number": 94,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-94",
    "evidence_text": "2+1 GRATIS",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29"
@@ -479,8 +457,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
-   "page_number": 95,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-95",
+   "page_number": 97,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-97",
    "evidence_text": "2+2 GRATIS",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29"

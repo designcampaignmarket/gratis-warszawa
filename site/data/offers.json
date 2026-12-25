@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-24T11:40:34+01:00",
- "last_success_at": "2026-12-24T11:40:34+01:00",
+ "generated_at": "2026-12-25T11:44:07+01:00",
+ "last_success_at": "2026-12-25T11:44:07+01:00",
  "offers": [
   {
    "id": "674bc4d2c09a5061",
@@ -37,7 +37,7 @@
    "image_url": "img/stokrotka/77acaf38b83d2afc.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "ddf4a2b0694c0834",
@@ -73,7 +73,7 @@
    "image_url": "img/stokrotka/40469fd9be751a43.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "11f68903ddf5ed7e",
@@ -109,7 +109,7 @@
    "image_url": "img/stokrotka/77b444f4516ce8ff.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "d47e7c373b7a6c31",
@@ -145,7 +145,7 @@
    "image_url": "img/stokrotka/08c29801fe12c046.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "fc87c5cbcf1d379e",
@@ -181,7 +181,7 @@
    "image_url": "img/stokrotka/115c905b3e4c8691.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "62402f4186937eaf",
@@ -217,7 +217,7 @@
    "image_url": "img/stokrotka/8c09f8820fc0ccae.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "34494c0deca4e7cb",
@@ -253,7 +253,7 @@
    "image_url": "img/stokrotka/bebe69f74b79f244.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "9a354e50646a66a6",
@@ -289,7 +289,7 @@
    "image_url": "img/stokrotka/0d79b81806ad6f86.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "8011d38da6b55c2d",
@@ -325,7 +325,7 @@
    "image_url": "img/stokrotka/f46d110c85f1f1c0.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "4159c7e7bfde47c8",
@@ -361,7 +361,7 @@
    "image_url": "img/stokrotka/7a320d6516868763.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "784fd5d02c1c61ea",
@@ -397,7 +397,7 @@
    "image_url": "img/stokrotka/416bccbb7cdc3621.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "098587133c61bfe8",
@@ -433,7 +433,7 @@
    "image_url": "img/stokrotka/7e5218994ae9d5b9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "481cb7cbd1536379",
@@ -469,7 +469,7 @@
    "image_url": "img/stokrotka/a1b398a670c2a427.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "759f18130384d01b",
@@ -505,7 +505,7 @@
    "image_url": "img/stokrotka/fe8d0c3c01beab94.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "763a0f8346908ddf",
@@ -541,7 +541,7 @@
    "image_url": "img/stokrotka/3f607219152b25dd.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "ee65a997651a4b5c",
@@ -577,7 +577,7 @@
    "image_url": "img/stokrotka/059c1e11b8de202b.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "c1b1f29440d78301",
@@ -613,7 +613,7 @@
    "image_url": "img/stokrotka/c26addfb1731cf75.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "90a63f5dcb5e4518",
@@ -649,7 +649,7 @@
    "image_url": "img/stokrotka/38b2b7bec96817d5.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "7637a75a4ded2f7e",
@@ -685,7 +685,7 @@
    "image_url": "img/stokrotka/6e32e572f8d63730.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "6fe917276b93f29b",
@@ -721,7 +721,7 @@
    "image_url": "img/stokrotka/212e8249b35eea79.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "cdcda9fb53067703",
@@ -757,7 +757,7 @@
    "image_url": "img/stokrotka/56016203ad081f7c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "f97425e5be191e6d",
@@ -793,7 +793,7 @@
    "image_url": "img/stokrotka/0341dcf0a11a6826.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "2095258d07fa6c21",
@@ -829,7 +829,7 @@
    "image_url": "img/stokrotka/a16cec00db3263ca.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "7e7bf651b15a6b26",
@@ -865,7 +865,7 @@
    "image_url": "img/stokrotka/e85a6817a9424918.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "64f3acf9d30fa395",
@@ -901,7 +901,7 @@
    "image_url": "img/stokrotka/a1000806f8cda77f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "4bac53c3ccfbc647",
@@ -937,7 +937,7 @@
    "image_url": "img/stokrotka/3f82ae0576c65dbc.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "0e9969262bf2eea2",
@@ -973,7 +973,7 @@
    "image_url": "img/stokrotka/1e4a10fafaf91329.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "186ad2dd9e264cc4",
@@ -1009,7 +1009,7 @@
    "image_url": "img/stokrotka/9e8bf66858bfdafa.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "9f6e97cd1f4ec908",
@@ -1045,7 +1045,7 @@
    "image_url": "img/stokrotka/3387aa1381039761.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "e4307e78bea0a2ea",
@@ -1081,7 +1081,7 @@
    "image_url": "img/stokrotka/fb53ba56663e5c5a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "6f99e16ad2a38646",
@@ -1117,7 +1117,7 @@
    "image_url": "img/stokrotka/b93cc943f0c5c8dd.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "3a9d92251d3b456b",
@@ -1153,7 +1153,7 @@
    "image_url": "img/stokrotka/c4d0f906e65bd50f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "198d86d1b8274100",
@@ -1189,7 +1189,7 @@
    "image_url": "img/stokrotka/2a053b0d8215bec1.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "2c4d22838aaa84b0",
@@ -1225,7 +1225,7 @@
    "image_url": "img/stokrotka/007dd168db3d401e.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "fa3582cdf457ae6c",
@@ -1261,7 +1261,7 @@
    "image_url": "img/stokrotka/135cb887e74db8c3.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "c1691104b63ca5a2",
@@ -1297,7 +1297,7 @@
    "image_url": "img/stokrotka/c6b55aac766d6f0f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "0af2324e868ffffe",
@@ -1333,7 +1333,7 @@
    "image_url": "img/stokrotka/b17c57783b6ccce2.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "3059254717e56344",
@@ -1369,7 +1369,7 @@
    "image_url": "img/stokrotka/f69384890813d9ba.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "12701eced04a0490",
@@ -1405,7 +1405,7 @@
    "image_url": "img/stokrotka/d4a9d3a63be5f89e.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "b45374c05f674785",
@@ -1441,7 +1441,7 @@
    "image_url": "img/stokrotka/ca9e874c0018ba2f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "d68e03c29e30bbbd",
@@ -1477,7 +1477,7 @@
    "image_url": "img/stokrotka/8e7c912aadeefd72.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "a1243687cf91de0d",
@@ -1513,7 +1513,7 @@
    "image_url": "img/stokrotka/69ad46f18b849da9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "0a84a2d141728cca",
@@ -1549,7 +1549,7 @@
    "image_url": "img/stokrotka/10d968c16ccbbe6d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "1c6128267a2d702e",
@@ -1585,7 +1585,7 @@
    "image_url": "img/stokrotka/08aeafee820571b3.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "d17d1bb03bcaa265",
@@ -1621,7 +1621,7 @@
    "image_url": "img/stokrotka/df38cf819fc99b1a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "401959d43f11edfb",
@@ -1657,7 +1657,7 @@
    "image_url": "img/stokrotka/f5b1dfdc42b97d8a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "8c5d1923f67c12fe",
@@ -1693,7 +1693,7 @@
    "image_url": "img/stokrotka/cb693da4de058902.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "07f75637ffedd03c",
@@ -1729,7 +1729,7 @@
    "image_url": "img/stokrotka/e008d0102151728f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "193de878c209fb13",
@@ -1765,7 +1765,7 @@
    "image_url": "img/stokrotka/4fb0065b1678b51a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "f0a9988d10a429df",
@@ -1801,7 +1801,7 @@
    "image_url": "img/stokrotka/d70bf4be66d39eac.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "20c67d296f7aac66",
@@ -1829,51 +1829,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-62",
+   "source_url": "https://marketdino.pl/gazetka/388#strona-64",
    "source_type": "official_ocr",
    "leaflet_id": "388",
-   "page_number": 62,
-   "evidence_text": "2+1 GRATIS | Bagietka z masłem i czosnkiem Aryzta Polska | | Cena przy zakupie 6792 (21,66 zł/kg) 1 szt. Cena z0 szt. przy zakupie 3 szt. 0527 (14,40 zł/kg) Nojnizszo ceno z 30 dni przed obniżką: 289 29",
-   "image_url": "img/dino/b62d393c1875f6ab.jpg",
+   "page_number": 64,
+   "evidence_text": "2+1 GRATIS | Bagietka z masłem iczosnkiem Aryzta Polska | | Cena przy zakupie 6797) (21,66 zł /kg) 1 szt. 'Cena z0 szt. przy zakupie 3 szt. 25229 (14,40 zł /kg) Najnizszo ceno z 30 dni przed obniżką: 2.8920",
+   "image_url": "img/dino/85681d23d7fe659e.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
-  },
-  {
-   "id": "ec70602a4649abcb",
-   "store": "Dino",
-   "product_name_pl": "Chipsy Pringles",
-   "category": "Słodycze i przekąski",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "2+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "2+1",
-   "is_equal_promo": false,
-   "paid_qty": 2,
-   "free_qty": 1,
-   "regular_unit_price_grosz": null,
-   "bundle_price_grosz": null,
-   "effective_unit_price_grosz": null,
-   "savings_grosz": null,
-   "currency": "PLN",
-   "valid_from": "2026-12-23",
-   "valid_to": "2026-12-29",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-67",
-   "source_type": "official_ocr",
-   "leaflet_id": "388",
-   "page_number": 67,
-   "evidence_text": "2+1 GRATIS | Chipsy Pringles | | Cena przy zakupie 099zł (60,55 zł/kg)",
-   "image_url": "img/dino/784b4b168ef7c61d.jpg",
-   "confidence": 0.7,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "53e9f5e9cc40e9c1",
@@ -1901,15 +1865,51 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-79",
+   "source_url": "https://marketdino.pl/gazetka/388#strona-81",
    "source_type": "official_ocr",
    "leaflet_id": "388",
-   "page_number": 79,
-   "evidence_text": "2+2 GRATIS | Mokra karma dla kota drobiowe smaki Sheba | | Cena przy zakupie 149z (39,68 zł/kg) 1 opak. Cena za opak. przy zakupie 4 opak. 672 (19,82 zł/kg) Najnizszo cena z 30 dni przed obniżkq: 05,49z}",
-   "image_url": "img/dino/905c91269ea12dd5.jpg",
+   "page_number": 81,
+   "evidence_text": "2+2 GRATIS | prohocji Mokra karma dla kota drobiowe smaki Sheba | | Cena przy zakupie 1 opak. (349z0 (39,68 zł/kg) Cena za opak. przy zakupie 4 opak 67429 (19,82 zł/kg) Najniższa ceno 2 30 dni przed obniżką: (5,49z",
+   "image_url": "img/dino/21e15e283c3f160c.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
+  },
+  {
+   "id": "0132f7fc1b7cd1c9",
+   "store": "Dino",
+   "product_name_pl": "Lizak laska Sweet and Fun 12g",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "3+3 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "3+3",
+   "is_equal_promo": true,
+   "paid_qty": 3,
+   "free_qty": 3,
+   "regular_unit_price_grosz": 99,
+   "bundle_price_grosz": 297,
+   "effective_unit_price_grosz": 50,
+   "savings_grosz": 297,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-9",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 9,
+   "evidence_text": "3+3 GRATIS | promocgi Lizak laska Sweet And Fun | | Cena przy zakupie ZA SZT. 099E (82,50 zł/kg) 1 Szt. Cena za szt. przy zokupie 6 szt. 0492} (40,83 zł/kg) Najnizsza cena 2 30 dni przed obniżka: @69z",
+   "image_url": "img/dino/ea12432cf707d52e.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "9527e8542825aa67",
@@ -1937,15 +1937,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-9",
+   "source_url": "https://marketdino.pl/gazetka/388#strona-10",
    "source_type": "official_ocr",
    "leaflet_id": "388",
-   "page_number": 9,
-   "evidence_text": "3+3 GRATIS | promocii Lizak 0 smaku mleczno-kakaowym Adikam | | Cena przy zakupie 1 szt. 09z (79,33 zł/kg) Cena za szt. przy zakupie 6 szt. 059 2 (39,33 zł/kg) Najnizszo cena z 30 dni Przed obniżką: 07929",
-   "image_url": "img/dino/6691ef2cae6de867.jpg",
+   "page_number": 10,
+   "evidence_text": "3+3 GRATIS | proMoei Lizak 0 smaku mleczno-kakaowym Adikam | | Cena przy zakupie 1 szt. 9zb (79,35 zł/kg) Cena z0 szt. przy zakupie 6 szt. 0593 (39,33 zł/kg) Nojnizsza cena 2 30 dni przed obniżką: 0792",
+   "image_url": "img/dino/ddacf47d0f16ca83.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "841cc7be66ebf09f",
@@ -1961,10 +1961,10 @@
    "is_equal_promo": true,
    "paid_qty": 4,
    "free_qty": 4,
-   "regular_unit_price_grosz": 629,
-   "bundle_price_grosz": 2516,
-   "effective_unit_price_grosz": 315,
-   "savings_grosz": 2516,
+   "regular_unit_price_grosz": 329,
+   "bundle_price_grosz": 1316,
+   "effective_unit_price_grosz": 165,
+   "savings_grosz": 1316,
    "currency": "PLN",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29",
@@ -1973,15 +1973,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-73",
+   "source_url": "https://marketdino.pl/gazetka/388#strona-75",
    "source_type": "official_ocr",
    "leaflet_id": "388",
-   "page_number": 73,
-   "evidence_text": "4+4 GRATIS | Napój piwny Jazz | | Cena przy zakupie 1 szt. 6,29 z0 (5,98 zł/l) Cena z0 szt, Przy zakupie Powoln € 8 szt. 1,64 zł (2,98 2ł/I) Najnizsza cena z 30 dni przed obniżkq: 2,29 zł",
-   "image_url": "img/dino/6970b21b74abaee3.jpg",
+   "page_number": 75,
+   "evidence_text": "4+4 GRATIS",
+   "image_url": "img/dino/27c3c268847d3627.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "99a4c688cac42377",
@@ -2009,21 +2009,21 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-72",
+   "source_url": "https://marketdino.pl/gazetka/388#strona-74",
    "source_type": "official_ocr",
    "leaflet_id": "388",
-   "page_number": 72,
-   "evidence_text": "2+1 GRATIS | Piwo Dębowe | | Cena przy zakupie 489 20 (9,78 zł/l) DĘB DEBOWE 626z} (6,52 zł/1) DojrZai DOJRZALE MOCne Nie Iqczy się 2 oferto 1l z0 10",
-   "image_url": "img/dino/7635ff57d7aab5ad.jpg",
+   "page_number": 74,
+   "evidence_text": "2+1 GRATIS",
+   "image_url": "img/dino/91d60534f3535352.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
-   "id": "4bc06462b1ce84f5",
+   "id": "fdb5108cfb87b48b",
    "store": "Dino",
-   "product_name_pl": "Prażynki Maxi",
-   "category": "Inne",
+   "product_name_pl": "Piwo Heineken butelka bezzwrotna",
+   "category": "Alkohol",
    "pack_size": null,
    "region": "PL (gazetka ogólnopolska)",
    "promo_label": "2+1 GRATIS",
@@ -2033,10 +2033,10 @@
    "is_equal_promo": false,
    "paid_qty": 2,
    "free_qty": 1,
-   "regular_unit_price_grosz": 699,
-   "bundle_price_grosz": 1398,
-   "effective_unit_price_grosz": 466,
-   "savings_grosz": 699,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
    "currency": "PLN",
    "valid_from": "2026-12-23",
    "valid_to": "2026-12-29",
@@ -2045,15 +2045,87 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-66",
+   "source_url": "https://marketdino.pl/gazetka/388#strona-75",
    "source_type": "official_ocr",
    "leaflet_id": "388",
-   "page_number": 66,
-   "evidence_text": "2+1 GRATIS | Prażynki Maxi | | Cena przy zakupie 1 szt. 6,99 zł (36,27 zł/kg) Ceno z0 szt. PrzY zakupie 3 szt. (2,66 zł (24,18 zł/kg) Najniższa cena eufosnar 2 30 dni przed",
-   "image_url": "img/dino/f5ada9b824e8e6a1.jpg",
+   "page_number": 75,
+   "evidence_text": "2+1 GRATIS | Piwo Heineken butelka bezzwrotna | | Cena przy zakupie WIece Qneken 479z0 (9,58 zł/l) 619z (6,38 zł/l) Heineker {",
+   "image_url": "img/dino/15fd78630be7a8de.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
+  },
+  {
+   "id": "ff153034b9362a12",
+   "store": "Dino",
+   "product_name_pl": "Piwo Lech pils 0,5l 5,5% puszka",
+   "category": "Alkohol",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "5+3 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "5+3",
+   "is_equal_promo": false,
+   "paid_qty": 5,
+   "free_qty": 3,
+   "regular_unit_price_grosz": 479,
+   "bundle_price_grosz": 2395,
+   "effective_unit_price_grosz": 299,
+   "savings_grosz": 1437,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-74",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 74,
+   "evidence_text": "5+3 GRATIS | Piwo Lech Pils | | Cena przy zakupie 1 szt_ (4,79 z0 (9,58 zł/1) Ceno za szt. przy zakupie 8 szt. 2,99 z0 (5,98 21//) Najniższa cena z 30 dni przed obniżką: 3,35 2ł",
+   "image_url": "img/dino/d7bd783ee0192e55.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
+  },
+  {
+   "id": "65274ffe80867cfd",
+   "store": "Dino",
+   "product_name_pl": "Piwo mocne eksportowe 0,5l 8% puszka",
+   "category": "Alkohol",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "3+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "3+1",
+   "is_equal_promo": false,
+   "paid_qty": 3,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 315,
+   "bundle_price_grosz": 945,
+   "effective_unit_price_grosz": 236,
+   "savings_grosz": 315,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-76",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 76,
+   "evidence_text": "3+1 GRATIS",
+   "image_url": "img/dino/87e798f06ef78dad.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "3ce85419ff030a1e",
@@ -2081,15 +2153,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-61",
+   "source_url": "https://marketdino.pl/gazetka/388#strona-63",
    "source_type": "official_ocr",
    "leaflet_id": "388",
-   "page_number": 61,
-   "evidence_text": "2+1 GRATIS | Ser Mozzarella | | Cena przy zakupie 099z0 (23,92 zł/kg) 1 szt. Cena za szt. przY zakupie 29929 (15,92 zł/kg) 5 szt.",
-   "image_url": "img/dino/6a92752656fbc4fa.jpg",
+   "page_number": 63,
+   "evidence_text": "2+1 GRATIS | Ser Mozzarella | | Cena przy zakupie 099 20 (23,92 zł/kg) 1 szt. Cena za szt. przy zakupie 5 szt. 299 20 (15,92 zł/kg)",
+   "image_url": "img/dino/e8134bbd14931f66.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "44191be7bfc4bde9",
@@ -2117,15 +2189,15 @@
    "purchase_limit": null,
    "conditions_pl": null,
    "conditions_ru": null,
-   "source_url": "https://marketdino.pl/gazetka/388#strona-62",
+   "source_url": "https://marketdino.pl/gazetka/388#strona-64",
    "source_type": "official_ocr",
    "leaflet_id": "388",
-   "page_number": 62,
-   "evidence_text": "2+1 GRATIS | Ser pleśniowy Camembert Turek | | Cena przy zakupie 675 20 (56,25 zł/kg) 1 szt. Cena za szt. przy zakupie 3 szt. 4503 (37,50 zł /kg) Najnizsza cena 2 30 dni przed obniżką: @99z Zostawitesów śwhigzRańskich",
-   "image_url": "img/dino/7353a79964ebde27.jpg",
+   "page_number": 64,
+   "evidence_text": "2+1 GRATIS | ser pleśniowy camembert Turek | | Cena przy zakupie 1 szt. 6,75 z0 (56,25 zł /kg) Ceno z0 szt. przy zakupie 3 szt. G50z (37,50 zł/kg) Najnizsza cena 2 30 dni przed obniżkq: @022 Zostawitorgw śwhiszrańskich",
+   "image_url": "img/dino/10827ef9559af690.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "978e2c47c97f9713",
@@ -2157,11 +2229,11 @@
    "source_type": "official_ocr",
    "leaflet_id": "388",
    "page_number": 3,
-   "evidence_text": "3+3 GRATIS",
-   "image_url": "img/dino/8cfa8aedeb6c63da.jpg",
+   "evidence_text": "3+3 GRATIS | sok jabłkowy Wosano | 1l | Cena przy zakupie @492ł 1 szt Ceng 20 szt. zakupie przy 1936 6 szt. 24 2 Najnizsza cena z 30 dni przed obniżkq: 1,85 2ł TYMBAR",
+   "image_url": "img/dino/a593c61cf8109270.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "7fe81ea34a77a341",
@@ -2193,11 +2265,47 @@
    "source_type": "official_ocr",
    "leaflet_id": "388",
    "page_number": 4,
-   "evidence_text": "2+1 GRATIS | Sok pomidorowy Pudliszki | | Cena przy zakupie 1 szt: 612 (10,86 2ł/1) Cena za szt. przy zakupie 3 szt. 210 29 (7,24 zł/I) Najnizszo cena z 30 dni przed obniżką: 2553 coiemneg 221",
-   "image_url": "img/dino/bbcfad67b001df37.jpg",
+   "evidence_text": "2+1 GRATIS | Sok pomidorowy Pudliszki | | Cena przy zakupie 1 szt. 615 z (10,86 2ł/1) Cena z0 szt. przy zakupie 3 szt. 21029(7,24 zI/1) Najnizsza cena z 30 dni przed obnizką: 255 z} colemnec 221",
+   "image_url": "img/dino/c95c5db15703cda1.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
+  },
+  {
+   "id": "c2ad29c47a90f83d",
+   "store": "Dino",
+   "product_name_pl": "Somersby butelka bezzwrotna, róźne rodzoje",
+   "category": "Inne",
+   "pack_size": "400 ml",
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "4+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "4+2",
+   "is_equal_promo": false,
+   "paid_qty": 4,
+   "free_qty": 2,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-75",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 75,
+   "evidence_text": "4+2 GRATIS | Somersby butelka bezzwrotna, róźne rodzoje | 400 ml | Cena przy zakupie odówc\" 1 szt. 5,99 20 (14,98 zł/l) Cena z0 szt. przy zokupie 6 szt. 6899 z0 (9,98 zł/l) Najniisza cena z 30 dni 1 przed obniżką: @852 0 Nie łgczy sie z ofertg 11 z0 10",
+   "image_url": "img/dino/51ae560f8d7a8000.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "3b6deb8fa065bc66",
@@ -2230,10 +2338,10 @@
    "leaflet_id": "388",
    "page_number": 1,
    "evidence_text": "1+1 GRATIS",
-   "image_url": "img/dino/b6b30867f96fab8b.jpg",
+   "image_url": "img/dino/7a31ecd987c8e8c4.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "af2c60ccc4e289d2",
@@ -2269,7 +2377,7 @@
    "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_square/2119547_340_340_1797199526.png",
    "confidence": 0.75,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "ed6612262685dfb4",
@@ -2305,7 +2413,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00024902?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "b239fc8c953bcbef",
@@ -2341,7 +2449,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20777265_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "349cb4c17fda6ab2",
@@ -2377,7 +2485,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/02402230_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "1f062f2903582f76",
@@ -2413,7 +2521,7 @@
    "image_url": "https://media.kaufland.com/images/PPIM/KMO/PL300_00099555_P.jpg?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "308646782fbd8084",
@@ -2449,7 +2557,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00133472_P-1?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "b6d1e649f5100a4a",
@@ -2485,7 +2593,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/21005932_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "aebb4ae73fcd84a6",
@@ -2521,7 +2629,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20822102_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "4b2c498d05f0db22",
@@ -2557,7 +2665,115 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00146710_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
+  },
+  {
+   "id": "332af5dd6ba46832",
+   "store": "Netto",
+   "product_name_pl": "Awokado",
+   "category": "Inne",
+   "pack_size": "1 szt",
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "-52%",
+   "promo_kind": "discount",
+   "discount_pct": 52,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 729,
+   "bundle_price_grosz": 349,
+   "effective_unit_price_grosz": 349,
+   "savings_grosz": 380,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.netto.pl/gazetka-netto/",
+   "source_type": "official_structured",
+   "leaflet_id": "netto-TRBU33tJ",
+   "page_number": 9,
+   "evidence_text": "Awokado | 1 szt. 52% TANIEJ!",
+   "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.17&x2r=1&y1r=0.13&y2r=0.46&s=8f946d894aeb57726f1d7d3275d79e95",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
+  },
+  {
+   "id": "d4dc65031e7ea93b",
+   "store": "Netto",
+   "product_name_pl": "Cytryna",
+   "category": "Inne",
+   "pack_size": "1 kg",
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "-50%",
+   "promo_kind": "discount",
+   "discount_pct": 50,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 1199,
+   "bundle_price_grosz": 599,
+   "effective_unit_price_grosz": 599,
+   "savings_grosz": 600,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.netto.pl/gazetka-netto/",
+   "source_type": "official_structured",
+   "leaflet_id": "netto-TRBU33tJ",
+   "page_number": 9,
+   "evidence_text": "Cytryna | luz 1 kg 50% TANIEJ!",
+   "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.64&x2r=0.96&y1r=0.52&y2r=0.74&s=529d5adc9358696a3381e6130c4243c2",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
+  },
+  {
+   "id": "f3c0982623b6a31e",
+   "store": "Netto",
+   "product_name_pl": "Granat",
+   "category": "Inne",
+   "pack_size": "1 szt",
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "-55%",
+   "promo_kind": "discount",
+   "discount_pct": 55,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 899,
+   "bundle_price_grosz": 399,
+   "effective_unit_price_grosz": 399,
+   "savings_grosz": 500,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.netto.pl/gazetka-netto/",
+   "source_type": "official_structured",
+   "leaflet_id": "netto-TRBU33tJ",
+   "page_number": 9,
+   "evidence_text": "Granat | 1 szt. 55% TANIEJ!",
+   "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.04&x2r=0.34&y1r=0.71&y2r=0.96&s=78c676b40c8de8377f89ca6bc06129b9",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   },
   {
    "id": "7ed0b37dc51cb1dd",
@@ -2593,15 +2809,123 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FaMv3f_eQ%2Fp-replacement-hiofYWEL-4.webp&w=600&x1r=0.02&x2r=0.62&y1r=0.08&y2r=0.64&s=14215a62ee2e0d282f445eec595b5e0f",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-24T11:40:34+01:00"
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
+  },
+  {
+   "id": "c883a41c7df3da39",
+   "store": "Netto",
+   "product_name_pl": "Makaron Goliard",
+   "category": "Inne",
+   "pack_size": "250 g",
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 519,
+   "bundle_price_grosz": 1038,
+   "effective_unit_price_grosz": 346,
+   "savings_grosz": 519,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": "Można łączyć różne rodzaje",
+   "conditions_ru": null,
+   "source_url": "https://www.netto.pl/gazetka-netto/",
+   "source_type": "official_structured",
+   "leaflet_id": "netto-TRBU33tJ",
+   "page_number": 26,
+   "evidence_text": "Makaron Goliard | 2+1 GRATIS > z 4 jaj kury zielononóżki > z 12 jaj przepiórczych 250 g Cena regularna: 5,19 za 1 szt. 20,76/1 kg MIKSUJ DOWOLNIE",
+   "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-26.webp&w=600&x1r=0.5&x2r=0.99&y1r=0.23&y2r=0.42&s=bc27f349159ee4057bc43e138d3607c4",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
+  },
+  {
+   "id": "e829125841711aca",
+   "store": "Netto",
+   "product_name_pl": "Makaron Primo Gusto",
+   "category": "Inne",
+   "pack_size": "500 g",
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 599,
+   "bundle_price_grosz": 1198,
+   "effective_unit_price_grosz": 399,
+   "savings_grosz": 599,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": "Można łączyć różne rodzaje",
+   "conditions_ru": null,
+   "source_url": "https://www.netto.pl/gazetka-netto/",
+   "source_type": "official_structured",
+   "leaflet_id": "netto-TRBU33tJ",
+   "page_number": 26,
+   "evidence_text": "Makaron Primo Gusto | 2+1 GRATIS > gnocchi (muszelki) > spaghetti > rurki > świderki 500 g Cena regularna: 5,99 za 1 szt. 11,98/1 kg MIKSUJ DOWOLNIE",
+   "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-26.webp&w=600&x1r=0.5&x2r=0.99&y1r=0.01&y2r=0.22&s=a179dfb8eda2e0c5d4b58583451aa4f9",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
+  },
+  {
+   "id": "2352c041e0f77823",
+   "store": "Netto",
+   "product_name_pl": "Mango dojrzałe",
+   "category": "Inne",
+   "pack_size": "1 szt",
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "-58%",
+   "promo_kind": "discount",
+   "discount_pct": 58,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 1699,
+   "bundle_price_grosz": 699,
+   "effective_unit_price_grosz": 699,
+   "savings_grosz": 1000,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.netto.pl/gazetka-netto/",
+   "source_type": "official_structured",
+   "leaflet_id": "netto-TRBU33tJ",
+   "page_number": 9,
+   "evidence_text": "Mango dojrzałe | 1 szt. 58% TANIEJ!",
+   "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.03&x2r=0.36&y1r=0.52&y2r=0.73&s=b02c1697808fca2648134de06a4a2b22",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-25T11:44:07+01:00"
   }
  ],
  "sources": [
   {
    "store": "Kaufland",
    "status": "ok",
-   "last_success_at": "2026-12-24T11:40:34+01:00",
-   "checked_at": "2026-12-24T11:25:55+01:00",
+   "last_success_at": "2026-12-25T11:44:07+01:00",
+   "checked_at": "2026-12-25T11:34:32+01:00",
    "error_summary": null,
    "offer_count": 8,
    "review_count": 0,
@@ -2611,8 +2935,8 @@
   {
    "store": "Aldi",
    "status": "ok",
-   "last_success_at": "2026-12-24T11:40:34+01:00",
-   "checked_at": "2026-12-24T11:25:57+01:00",
+   "last_success_at": "2026-12-25T11:44:07+01:00",
+   "checked_at": "2026-12-25T11:34:33+01:00",
    "error_summary": null,
    "offer_count": 0,
    "review_count": 0,
@@ -2622,10 +2946,10 @@
   {
    "store": "Netto",
    "status": "ok",
-   "last_success_at": "2026-12-24T11:40:34+01:00",
-   "checked_at": "2026-12-24T11:25:58+01:00",
+   "last_success_at": "2026-12-25T11:44:07+01:00",
+   "checked_at": "2026-12-25T11:34:34+01:00",
    "error_summary": null,
-   "offer_count": 1,
+   "offer_count": 7,
    "review_count": 0,
    "source_url": "https://www.netto.pl/gazetka-netto/",
    "note": null
@@ -2633,8 +2957,8 @@
   {
    "store": "Lidl",
    "status": "ok",
-   "last_success_at": "2026-12-24T11:40:34+01:00",
-   "checked_at": "2026-12-24T11:26:01+01:00",
+   "last_success_at": "2026-12-25T11:44:07+01:00",
+   "checked_at": "2026-12-25T11:34:41+01:00",
    "error_summary": null,
    "offer_count": 0,
    "review_count": 0,
@@ -2644,8 +2968,8 @@
   {
    "store": "Biedronka",
    "status": "ok",
-   "last_success_at": "2026-12-24T11:40:34+01:00",
-   "checked_at": "2026-12-24T11:26:07+01:00",
+   "last_success_at": "2026-12-25T11:44:07+01:00",
+   "checked_at": "2026-12-25T11:34:43+01:00",
    "error_summary": null,
    "offer_count": 0,
    "review_count": 11,
@@ -2667,7 +2991,7 @@
    "store": "Auchan",
    "status": "error",
    "last_success_at": "2026-12-23T11:28:59+01:00",
-   "checked_at": "2026-12-24T11:40:34+01:00",
+   "checked_at": "2026-12-25T11:44:07+01:00",
    "error_summary": "Strona gazetek Auchan nie wczytała się — spróbujemy przy kolejnej aktualizacji.",
    "offer_count": 0,
    "review_count": 0,
@@ -2677,8 +3001,8 @@
   {
    "store": "Rossmann",
    "status": "ok",
-   "last_success_at": "2026-12-24T11:40:34+01:00",
-   "checked_at": "2026-12-24T11:26:44+01:00",
+   "last_success_at": "2026-12-25T11:44:07+01:00",
+   "checked_at": "2026-12-25T11:35:22+01:00",
    "error_summary": null,
    "offer_count": 1,
    "review_count": 0,
@@ -2688,8 +3012,8 @@
   {
    "store": "Stokrotka",
    "status": "ok",
-   "last_success_at": "2026-12-24T11:40:34+01:00",
-   "checked_at": "2026-12-24T11:26:52+01:00",
+   "last_success_at": "2026-12-25T11:44:07+01:00",
+   "checked_at": "2026-12-25T11:35:30+01:00",
    "error_summary": null,
    "offer_count": 50,
    "review_count": 23,
@@ -2699,11 +3023,11 @@
   {
    "store": "Dino",
    "status": "ok",
-   "last_success_at": "2026-12-24T11:40:34+01:00",
-   "checked_at": "2026-12-24T11:28:04+01:00",
+   "last_success_at": "2026-12-25T11:44:07+01:00",
+   "checked_at": "2026-12-25T11:36:06+01:00",
    "error_summary": null,
-   "offer_count": 12,
-   "review_count": 10,
+   "offer_count": 15,
+   "review_count": 8,
    "source_url": "https://marketdino.pl/gazetki/lista/standard",
    "note": "Odczyt automatyczny z obrazów gazetki — nazwy z danych Dino, sprawdź szczegóły w gazetce."
   }
