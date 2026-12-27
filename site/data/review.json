@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-26T11:20:40+01:00",
+ "generated_at": "2026-12-27T11:21:13+01:00",
  "items": [
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "All Seasons | Papryka opiekana | 1+1 GRATIS | 9,99 | słoik 530 g | CENA REGULARNA: 9,99 zł/szt. ( 32,23 zł/kg)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/papryka-opiekana-56410000.html"
+  },
+  {
+   "store": "Aldi",
+   "reason": "brak terminu w sekcji",
+   "evidence": "LAY`S | Chipsy zielona cebulka | 2+2 GRATIS | 7,99 | opak. 130 g | CENA REGULARNA: 7,99 zł/opak. (1 kg = 61,46/66,58/72,64zł)",
+   "url": "https://www.aldi.pl/produkt-szczegoly/chipsy-zielona-cebulka-3280001.html"
+  },
   {
    "store": "Biedronka",
    "status": "needs_review",

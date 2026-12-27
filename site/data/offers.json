@@ -1,8 +1,152 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-26T11:20:40+01:00",
- "last_success_at": "2026-12-26T11:20:40+01:00",
+ "generated_at": "2026-12-27T11:21:13+01:00",
+ "last_success_at": "2026-12-27T11:21:13+01:00",
  "offers": [
+  {
+   "id": "0842d1be41fb58ca",
+   "store": "Lidl",
+   "product_name_pl": "Awokado Haas 1 szt",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 699,
+   "bundle_price_grosz": 699,
+   "effective_unit_price_grosz": 350,
+   "savings_grosz": 699,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-28",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "3 szt",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 3 szt",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-28-12-pon-kw53",
+   "page_number": 36,
+   "evidence_text": "1 + 1 gratis | Awokado Haas 1 szt. Cena poza promocją: 6,99/szt. Cena za 1 szt. przy zakupie 2 szt.: 3,49/szt. Limit: 3 szt. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/bb35613d0ec6eda8.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "ce05fd27eea60092",
+   "store": "Lidl",
+   "product_name_pl": "Pomidory truskawkowe 500 g",
+   "category": "Owoce i warzywa",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 1599,
+   "bundle_price_grosz": 1599,
+   "effective_unit_price_grosz": 800,
+   "savings_grosz": 1599,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-28",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "1 opak",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 1 opak",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-28-12-pon-kw53",
+   "page_number": 36,
+   "evidence_text": "1 + 1 gratis | Pomidory truskawkowe 500 g Cena poza promocją: 15,99/opak., 1 kg = 31,98 Cena za 1 opak. przy zakupie 2 opak.: 7,99/opak., 1 kg = 15,98 Limit: 1 opak. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/cc6efa68d037e93b.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "47660404ec91074b",
+   "store": "Lidl",
+   "product_name_pl": "SOMAT Tabletki do zmywarki 36 szt., 44 szt. 4 w 1 lub 3 w 1",
+   "category": "Chemia",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 4799,
+   "bundle_price_grosz": 4799,
+   "effective_unit_price_grosz": 2400,
+   "savings_grosz": 4799,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-28",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": "2 opak",
+   "conditions_pl": "Limit: 2 opak",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-28-12-pon-kw53",
+   "page_number": 16,
+   "evidence_text": "1 + 1 gratis | SOMAT Tabletki do zmywarki 36 szt., 44 szt. 4 w 1 lub 3 w 1 Cena poza promocją: 47,99/opak., 1 szt. = 1,34/1,10 Limit: 2 opak. gratis na paragon. Chronić przed dziećmi.",
+   "image_url": "img/lidl/e189ddf8cf90df54.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "69e35686c6e774a6",
+   "store": "Lidl",
+   "product_name_pl": "Żubr 500 ml",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "8+8 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "8+8",
+   "is_equal_promo": false,
+   "paid_qty": 8,
+   "free_qty": 8,
+   "regular_unit_price_grosz": 439,
+   "bundle_price_grosz": 3512,
+   "effective_unit_price_grosz": 220,
+   "savings_grosz": 3512,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-28",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": "8",
+   "conditions_pl": "Limit: 8",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-28-12-pon-kw53",
+   "page_number": 16,
+   "evidence_text": "8 + 8 gratis | Żubr 500 ml Cena poza promocją: 4,39/pusz., 1 L = 8,78 + kaucja 0,50 zł Limit: 8 pusz. gratis na paragon.",
+   "image_url": "img/lidl/8d972259601b3e71.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
   {
    "id": "674bc4d2c09a5061",
    "store": "Stokrotka",
@@ -37,7 +181,7 @@
    "image_url": "img/stokrotka/77acaf38b83d2afc.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "ddf4a2b0694c0834",
@@ -73,7 +217,7 @@
    "image_url": "img/stokrotka/40469fd9be751a43.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "d47e7c373b7a6c31",
@@ -109,7 +253,7 @@
    "image_url": "img/stokrotka/08c29801fe12c046.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "fc87c5cbcf1d379e",
@@ -145,7 +289,7 @@
    "image_url": "img/stokrotka/115c905b3e4c8691.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "62402f4186937eaf",
@@ -181,7 +325,7 @@
    "image_url": "img/stokrotka/8c09f8820fc0ccae.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "34494c0deca4e7cb",
@@ -217,7 +361,7 @@
    "image_url": "img/stokrotka/bebe69f74b79f244.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "9a354e50646a66a6",
@@ -253,7 +397,7 @@
    "image_url": "img/stokrotka/0d79b81806ad6f86.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "8011d38da6b55c2d",
@@ -289,7 +433,7 @@
    "image_url": "img/stokrotka/f46d110c85f1f1c0.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "784fd5d02c1c61ea",
@@ -325,7 +469,7 @@
    "image_url": "img/stokrotka/416bccbb7cdc3621.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "098587133c61bfe8",
@@ -361,7 +505,7 @@
    "image_url": "img/stokrotka/7e5218994ae9d5b9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "481cb7cbd1536379",
@@ -397,7 +541,7 @@
    "image_url": "img/stokrotka/a1b398a670c2a427.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "759f18130384d01b",
@@ -433,7 +577,7 @@
    "image_url": "img/stokrotka/fe8d0c3c01beab94.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "763a0f8346908ddf",
@@ -469,7 +613,7 @@
    "image_url": "img/stokrotka/3f607219152b25dd.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "ee65a997651a4b5c",
@@ -505,7 +649,7 @@
    "image_url": "img/stokrotka/059c1e11b8de202b.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "c1b1f29440d78301",
@@ -541,7 +685,7 @@
    "image_url": "img/stokrotka/c26addfb1731cf75.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "90a63f5dcb5e4518",
@@ -577,7 +721,7 @@
    "image_url": "img/stokrotka/38b2b7bec96817d5.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "7637a75a4ded2f7e",
@@ -613,7 +757,7 @@
    "image_url": "img/stokrotka/6e32e572f8d63730.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "6fe917276b93f29b",
@@ -649,7 +793,7 @@
    "image_url": "img/stokrotka/212e8249b35eea79.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "cdcda9fb53067703",
@@ -685,7 +829,7 @@
    "image_url": "img/stokrotka/56016203ad081f7c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "f97425e5be191e6d",
@@ -721,7 +865,7 @@
    "image_url": "img/stokrotka/0341dcf0a11a6826.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "64f3acf9d30fa395",
@@ -757,7 +901,7 @@
    "image_url": "img/stokrotka/a1000806f8cda77f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "4bac53c3ccfbc647",
@@ -793,7 +937,7 @@
    "image_url": "img/stokrotka/3f82ae0576c65dbc.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "186ad2dd9e264cc4",
@@ -829,7 +973,7 @@
    "image_url": "img/stokrotka/9e8bf66858bfdafa.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "e4307e78bea0a2ea",
@@ -865,7 +1009,7 @@
    "image_url": "img/stokrotka/fb53ba56663e5c5a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "3a9d92251d3b456b",
@@ -901,7 +1045,7 @@
    "image_url": "img/stokrotka/c4d0f906e65bd50f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "2c4d22838aaa84b0",
@@ -937,7 +1081,7 @@
    "image_url": "img/stokrotka/007dd168db3d401e.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "c1691104b63ca5a2",
@@ -973,7 +1117,7 @@
    "image_url": "img/stokrotka/c6b55aac766d6f0f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "0af2324e868ffffe",
@@ -1009,7 +1153,7 @@
    "image_url": "img/stokrotka/b17c57783b6ccce2.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "12701eced04a0490",
@@ -1045,7 +1189,7 @@
    "image_url": "img/stokrotka/d4a9d3a63be5f89e.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "a1243687cf91de0d",
@@ -1081,7 +1225,7 @@
    "image_url": "img/stokrotka/69ad46f18b849da9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "0a84a2d141728cca",
@@ -1117,7 +1261,7 @@
    "image_url": "img/stokrotka/10d968c16ccbbe6d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "1c6128267a2d702e",
@@ -1153,7 +1297,7 @@
    "image_url": "img/stokrotka/08aeafee820571b3.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "d17d1bb03bcaa265",
@@ -1189,7 +1333,7 @@
    "image_url": "img/stokrotka/df38cf819fc99b1a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "401959d43f11edfb",
@@ -1225,7 +1369,7 @@
    "image_url": "img/stokrotka/f5b1dfdc42b97d8a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "8c5d1923f67c12fe",
@@ -1261,7 +1405,7 @@
    "image_url": "img/stokrotka/cb693da4de058902.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "193de878c209fb13",
@@ -1297,7 +1441,7 @@
    "image_url": "img/stokrotka/4fb0065b1678b51a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "f0a9988d10a429df",
@@ -1333,7 +1477,7 @@
    "image_url": "img/stokrotka/d70bf4be66d39eac.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "20c67d296f7aac66",
@@ -1369,7 +1513,7 @@
    "image_url": "img/dino/b62d393c1875f6ab.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "ec70602a4649abcb",
@@ -1405,7 +1549,7 @@
    "image_url": "img/dino/784b4b168ef7c61d.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "53e9f5e9cc40e9c1",
@@ -1441,7 +1585,7 @@
    "image_url": "img/dino/905c91269ea12dd5.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "9527e8542825aa67",
@@ -1477,7 +1621,7 @@
    "image_url": "img/dino/6691ef2cae6de867.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "841cc7be66ebf09f",
@@ -1513,7 +1657,7 @@
    "image_url": "img/dino/6970b21b74abaee3.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "99a4c688cac42377",
@@ -1549,7 +1693,7 @@
    "image_url": "img/dino/7635ff57d7aab5ad.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "4bc06462b1ce84f5",
@@ -1585,7 +1729,7 @@
    "image_url": "img/dino/f5ada9b824e8e6a1.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "3ce85419ff030a1e",
@@ -1621,7 +1765,7 @@
    "image_url": "img/dino/6a92752656fbc4fa.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "44191be7bfc4bde9",
@@ -1657,7 +1801,7 @@
    "image_url": "img/dino/7353a79964ebde27.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "978e2c47c97f9713",
@@ -1693,7 +1837,7 @@
    "image_url": "img/dino/8cfa8aedeb6c63da.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "7fe81ea34a77a341",
@@ -1729,7 +1873,7 @@
    "image_url": "img/dino/bbcfad67b001df37.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "3b6deb8fa065bc66",
@@ -1765,7 +1909,151 @@
    "image_url": "img/dino/b6b30867f96fab8b.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "852224dc1fae67fb",
+   "store": "Lidl",
+   "product_name_pl": "DZIK Napój energetyczny 500 ml różne rodzaje",
+   "category": "Napoje",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 549,
+   "bundle_price_grosz": 1098,
+   "effective_unit_price_grosz": 366,
+   "savings_grosz": 549,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-29",
+   "loyalty_required": true,
+   "coupon_required": null,
+   "purchase_limit": "4",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Limit: 4; Można łączyć różne rodzaje",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-28-12-pon-kw53",
+   "page_number": 55,
+   "evidence_text": "2 + 1 gratis | DZIK Napój energetyczny 500 ml różne rodzaje Cena poza promocją: 5,49/pusz., 1 L = 10,98 + kaucja 0,50 zł Limit: 4 pusz. gratis na ofertę. Szczegóły promocji dostępne w aplikacji Lidl Plus. Produkt jest przeznaczony dla osób pełnoletnich.",
+   "image_url": "img/lidl/3a2efe1de2a649fb.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "9395ae511dd62db5",
+   "store": "Lidl",
+   "product_name_pl": "Limetki 1 szt",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+2",
+   "is_equal_promo": true,
+   "paid_qty": 2,
+   "free_qty": 2,
+   "regular_unit_price_grosz": 199,
+   "bundle_price_grosz": 398,
+   "effective_unit_price_grosz": 100,
+   "savings_grosz": 398,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-29",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "4 szt",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 4 szt",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-28-12-pon-kw53",
+   "page_number": 37,
+   "evidence_text": "2 + 2 gratis | Limetki 1 szt. Cena poza promocją: 1,99/szt. Cena za 1 szt. przy zakupie 4 szt.: 0,99/szt. Limit: 4 szt. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/827e91b6707e3a59.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "483c85018f69e2b8",
+   "store": "Lidl",
+   "product_name_pl": "Pomelo żółte, luzem 1 kg",
+   "category": "Owoce i warzywa",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "-50%",
+   "promo_kind": "discount",
+   "discount_pct": 50,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 1199,
+   "bundle_price_grosz": 600,
+   "effective_unit_price_grosz": 600,
+   "savings_grosz": 599,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-29",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "3",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 3",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-28-12-pon-kw53",
+   "page_number": 39,
+   "evidence_text": "-50% | Pomelo żółte, luzem 1 kg * cena przed obniżką/ cena poza promocją: 1 kg = 11,99 Limit: 3 kg na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/66800ec189503e96.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "983e6d2823271063",
+   "store": "Lidl",
+   "product_name_pl": "RZEŹNIK Mięso mielone z łopatki wieprzowej, XXL 1 kg",
+   "category": "Mięso i ryby",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "-50%",
+   "promo_kind": "discount",
+   "discount_pct": 50,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 2198,
+   "bundle_price_grosz": 1099,
+   "effective_unit_price_grosz": 1099,
+   "savings_grosz": 1099,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": "4 opak",
+   "conditions_pl": "Limit: 4 opak",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-28-12-pon-kw53",
+   "page_number": 44,
+   "evidence_text": "-50% | RZEŹNIK Mięso mielone z łopatki wieprzowej, XXL 1 kg * cena przed obniżką/ cena poza promocją: 21,98/opak. Limit: 4 opak. na paragon. 10,99",
+   "image_url": "img/lidl/afbd263601ae9e81.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "af2c60ccc4e289d2",
@@ -1801,7 +2089,7 @@
    "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_square/2119547_340_340_1797199526.png",
    "confidence": 0.75,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "82dfa5b9522c5b01",
@@ -1836,7 +2124,7 @@
    "evidence_text": "2+1 GRATIS | Kabanosy exclusive | lub paluszki, Tarczyński | Dział Samoobsługi; wybrane rodzaje; 90-95g | (7,53-7,14 zł/1009) | cena zalopak. przy zakupie 3 opak. - 4,52 zł",
    "image_url": "img/auchan/f0589480a757cc5a.jpg",
    "confidence": 0.65,
-   "verification_status": "auto_extracted",
+   "verification_status": "stale",
    "last_seen_at": "2026-12-26T11:20:40+01:00"
   },
   {
@@ -1872,7 +2160,7 @@
    "evidence_text": "4+1 GRATIS | Piwo Peroni Nastro Azzurro | w butelce; 2 rodzaje; alk. 0-5% vol, | 330 ml (16,61 zł/l) | cena za 1szt. przy zakupie | 5szt. | cena za 1lprzy zakupie 5 szt",
    "image_url": "img/auchan/abeb003174a24a5a.jpg",
    "confidence": 0.65,
-   "verification_status": "auto_extracted",
+   "verification_status": "stale",
    "last_seen_at": "2026-12-26T11:20:40+01:00"
   },
   {
@@ -1908,7 +2196,7 @@
    "evidence_text": "2+1 GRATIS | Wędliny Dolina Dobra | wybrane rodzaje, Dział Samoobsługi, 90-1009 | (7,76-6,98 zł/100 9) | cena za lopak. przy zakupie 3 opak. - 4,65 zł",
    "image_url": "img/auchan/36374848020adc60.jpg",
    "confidence": 0.65,
-   "verification_status": "auto_extracted",
+   "verification_status": "stale",
    "last_seen_at": "2026-12-26T11:20:40+01:00"
   },
   {
@@ -1945,7 +2233,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00024902?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "b239fc8c953bcbef",
@@ -1981,7 +2269,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20777265_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "349cb4c17fda6ab2",
@@ -2017,7 +2305,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/02402230_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "1f062f2903582f76",
@@ -2053,7 +2341,7 @@
    "image_url": "https://media.kaufland.com/images/PPIM/KMO/PL300_00099555_P.jpg?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "308646782fbd8084",
@@ -2089,7 +2377,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00133472_P-1?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "b6d1e649f5100a4a",
@@ -2125,7 +2413,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/21005932_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "aebb4ae73fcd84a6",
@@ -2161,7 +2449,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20822102_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "4b2c498d05f0db22",
@@ -2197,7 +2485,439 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00146710_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "9bd7d6d7e816c781",
+   "store": "Aldi",
+   "product_name_pl": "All Seasons Korniszony",
+   "category": "Inne",
+   "pack_size": "słoik 350 g - 190 g",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 629,
+   "bundle_price_grosz": 1258,
+   "effective_unit_price_grosz": 419,
+   "savings_grosz": 629,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/korniszony-63720000.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-pon--sob--28-12-2-01-Tanio-i-swiezo-prze",
+   "page_number": null,
+   "evidence_text": "All Seasons | Korniszony | 2+1 GRATIS | 6,29 | słoik 350 g - 190 g | CENA REGULARNA: 6,29 zł/szt.",
+   "image_url": "https://prd.an-pcm.com/dam/products/09_pantry/09-47_canned-food/09-47-03_pickled-vegetables/pl/63720000/0/63720000-0-1-ALL_SEASONS_KORNISZONY_PREMIUM_350G.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "c589493335f885bf",
+   "store": "Aldi",
+   "product_name_pl": "Banany",
+   "category": "Owoce i warzywa",
+   "pack_size": "cena za kg - 1000 g",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "-57%",
+   "promo_kind": "discount",
+   "discount_pct": 57,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 699,
+   "bundle_price_grosz": 299,
+   "effective_unit_price_grosz": 299,
+   "savings_grosz": 400,
+   "currency": "PLN",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/banany-61510000.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-sr--sob--30-12-2-01-Wybieram-ALDI-na-tan",
+   "page_number": null,
+   "evidence_text": "Banany | 57% TANIEJ | 2,99 | cena za kg - 1000 g",
+   "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-08_bananas/pl/61510000/0/56240001-0-3-BIO_BANANY_KG.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "f18b338bed7b4a03",
+   "store": "Aldi",
+   "product_name_pl": "Golden Seafood Filety z tuńczyka w sosie własnym",
+   "category": "Mięso i ryby",
+   "pack_size": "puszka 195 g",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "2+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+2",
+   "is_equal_promo": true,
+   "paid_qty": 2,
+   "free_qty": 2,
+   "regular_unit_price_grosz": 799,
+   "bundle_price_grosz": 1598,
+   "effective_unit_price_grosz": 400,
+   "savings_grosz": 1598,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/filety-z-tunczyka-w-sosie-wlasnym-80087570000.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-pon--sob--28-12-2-01-Tanio-i-swiezo-prze",
+   "page_number": null,
+   "evidence_text": "GOLDEN SEAFOOD | Filety z tuńczyka w sosie własnym | 2+2 GRATIS | 7,99 | puszka 195 g | CENA REGULARNA: 7,99 zł/szt. (53,27 zł/kg)",
+   "image_url": "https://prd.an-pcm.com/dam/products/pds-asset-migration/8008757/pl/8008757-filety-z-tunczyka-w-sosie-wlasnym-01.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "5f1c80de03b6644c",
+   "store": "Aldi",
+   "product_name_pl": "Lajkonik Krakersy solone",
+   "category": "Inne",
+   "pack_size": "0.18 kg",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 499,
+   "bundle_price_grosz": 499,
+   "effective_unit_price_grosz": 250,
+   "savings_grosz": 499,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/krakersy-solone-36250000.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-pon--sob--28-12-2-01-Tanio-i-swiezo-prze",
+   "page_number": null,
+   "evidence_text": "LAJKONIK | Krakersy solone | 1+1 GRATIS | 4,99 | 0.18 kg | CENA REGULARNA: 4,99 zł/szt.",
+   "image_url": "https://prd.an-pcm.com/dam/products/11_snacking/11-44_savoury-crackers/11-44-01_savoury-biscuits-crackers/pl/36250000/0/36250000-0-1-LAJKONIK_KRAKERSY_SOLONE_180G.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "9ad423436e270bf3",
+   "store": "Aldi",
+   "product_name_pl": "Limonka",
+   "category": "Inne",
+   "pack_size": "sztuka",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 199,
+   "bundle_price_grosz": 398,
+   "effective_unit_price_grosz": 133,
+   "savings_grosz": 199,
+   "currency": "PLN",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/limonka-61370000.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-sr--sob--30-12-2-01-Wybieram-ALDI-na-tan",
+   "page_number": null,
+   "evidence_text": "Limonka | 2+1 GRATIS | 1,99 | sztuka | CENA REGULARNA: 1,99zł/szt.",
+   "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-06_citrus/pl/61370000/0/61370000-0-1-LIMONKA_SZT.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "762c2ebc88ef346c",
+   "store": "Aldi",
+   "product_name_pl": "Lorenz Chipsy Crunchips",
+   "category": "Słodycze i przekąski",
+   "pack_size": "opak. 130 g",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "2+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+2",
+   "is_equal_promo": true,
+   "paid_qty": 2,
+   "free_qty": 2,
+   "regular_unit_price_grosz": 799,
+   "bundle_price_grosz": 1598,
+   "effective_unit_price_grosz": 400,
+   "savings_grosz": 1598,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/chipsy-crunchips-7680002.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-pon--sob--28-12-2-01-Tanio-i-swiezo-prze",
+   "page_number": null,
+   "evidence_text": "LORENZ | Chipsy Crunchips | 2+2 GRATIS | 7,99 | opak. 130 g | CENA REGULARNA: 7,99 zł/szt. (61,46 zł/kg)",
+   "image_url": "https://prd.an-pcm.com/dam/products/11_snacking/11-86_chips-snacks/11-86-01_chips/pl/7680002/0/768-Crunchips-Roasted-Ribs-130g.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "f0dba46179f987d4",
+   "store": "Aldi",
+   "product_name_pl": "Parówki 100% mięsa z szynki wieprzowej",
+   "category": "Mięso i ryby",
+   "pack_size": "opak. 200 g",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 799,
+   "bundle_price_grosz": 799,
+   "effective_unit_price_grosz": 400,
+   "savings_grosz": 799,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/parowki-100percent-miesa-z-szynki-wieprzowej-58250002.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-pon--sob--28-12-2-01-Tanio-i-swiezo-prze",
+   "page_number": null,
+   "evidence_text": "Parówki 100% mięsa z szynki wieprzowej | 1+1 GRATIS | 7,99 | opak. 200 g | CENA REGULARNA: 7,99 zł/opak. ( 39,95 zł/kg.)",
+   "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-06_frankfurter-sausages/pl/58250002/0/5825-PAROWKI-100-MIESA-BEZ-KONSERWA-200G-01.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "1c172d4f8c0eca29",
+   "store": "Aldi",
+   "product_name_pl": "Ręcznik papierowy",
+   "category": "Chemia",
+   "pack_size": "rolka - 1 Szt.",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 1999,
+   "bundle_price_grosz": 1999,
+   "effective_unit_price_grosz": 1000,
+   "savings_grosz": 1999,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/recznik-papierowy-80220690000.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-pon--sob--28-12-2-01-Tanio-i-swiezo-prze",
+   "page_number": null,
+   "evidence_text": "Ręcznik papierowy | 1+1 GRATIS | 19,99 | rolka - 1 Szt. | CENA REGULARNA: 19,99 zł/szt.",
+   "image_url": "https://prd.an-pcm.com/dam/products/16_household/16-10_paper-products/16-10-01_toilet-paper/pl/80220690000/0/8022069_2.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "a2796776c096da65",
+   "store": "Aldi",
+   "product_name_pl": "Woda źródlana Mocny Gaz",
+   "category": "Napoje",
+   "pack_size": "butelka 1,5 l",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "4+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "4+2",
+   "is_equal_promo": false,
+   "paid_qty": 4,
+   "free_qty": 2,
+   "regular_unit_price_grosz": 289,
+   "bundle_price_grosz": 1156,
+   "effective_unit_price_grosz": 193,
+   "savings_grosz": 578,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/woda-zrodlana-mocny-gaz-80215240000.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-pon--sob--28-12-2-01-Tanio-i-swiezo-prze",
+   "page_number": null,
+   "evidence_text": "Woda źródlana Mocny Gaz | 4+2 GRATIS | 2,89 | butelka 1,5 l | CENA REGULARNA: 2,89 zł/szt.",
+   "image_url": "https://prd.an-pcm.com/dam/products/10_non-alcoholic-beverages/10-05_water/10-05-01_water/pl/80215240000/0/80215240000-0-1-K.%C5%BBYWIEC_ZDR%C3%93J_WODA_MOCNY_GAZ_1%2C5L.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "9c57a83da7c934b1",
+   "store": "Aldi",
+   "product_name_pl": "Woda źródlana niegazowana",
+   "category": "Napoje",
+   "pack_size": "butelka 1,5 l",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "4+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "4+2",
+   "is_equal_promo": false,
+   "paid_qty": 4,
+   "free_qty": 2,
+   "regular_unit_price_grosz": 289,
+   "bundle_price_grosz": 1156,
+   "effective_unit_price_grosz": 193,
+   "savings_grosz": 578,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/woda-zrodlana-niegazowana-80215150000.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-pon--sob--28-12-2-01-Tanio-i-swiezo-prze",
+   "page_number": null,
+   "evidence_text": "Woda źródlana niegazowana | 4+2 GRATIS | 2,89 | butelka 1,5 l | CENA REGULARNA: 2,89 zł/szt.",
+   "image_url": "https://prd.an-pcm.com/dam/products/10_non-alcoholic-beverages/10-05_water/10-05-01_water/pl/80215150000/0/80215150000-0-1-K.%C5%BBYWIEC_ZDR%C3%93J_WODA_NIEGAZ_1%2C5L.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "de7c2baa51e3ff43",
+   "store": "Aldi",
+   "product_name_pl": "Zott Zottarella classic",
+   "category": "Inne",
+   "pack_size": "opak. 125 g",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "2+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+2",
+   "is_equal_promo": true,
+   "paid_qty": 2,
+   "free_qty": 2,
+   "regular_unit_price_grosz": 499,
+   "bundle_price_grosz": 998,
+   "effective_unit_price_grosz": 250,
+   "savings_grosz": 998,
+   "currency": "PLN",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/zottarella-classic-80044210000.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-sr--sob--30-12-2-01-Wybieram-ALDI-na-tan",
+   "page_number": null,
+   "evidence_text": "ZOTT | Zottarella classic | 2+2 GRATIS | 4,99 | opak. 125 g | CENA REGULARNA: 4,99 zł/opak. (kg =39,92 zł)",
+   "image_url": "https://prd.an-pcm.com/dam/products/04_dairy/04-84_cheese-cheese-alternatives/04-84-02_soft-cheese/pl/80044210000/0/80044210000-0-1-%21ZOTT_MOZZARELLA_CLASSIC_125G.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
+  },
+  {
+   "id": "cfecabd1b700f52a",
+   "store": "Aldi",
+   "product_name_pl": "Łaciate Mleko 3,2% UHT",
+   "category": "Nabiał",
+   "pack_size": "opak. 1 l",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "3+3 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "3+3",
+   "is_equal_promo": true,
+   "paid_qty": 3,
+   "free_qty": 3,
+   "regular_unit_price_grosz": 449,
+   "bundle_price_grosz": 1347,
+   "effective_unit_price_grosz": 225,
+   "savings_grosz": 1347,
+   "currency": "PLN",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.aldi.pl/produkt-szczegoly/mleko-32percent-uht-17780000.html",
+   "source_type": "official_structured",
+   "leaflet_id": "aldi-sr--sob--30-12-2-01-Wybieram-ALDI-na-tan",
+   "page_number": null,
+   "evidence_text": "ŁACIATE | Mleko 3,2% UHT | 3+3 GRATIS | 4,49 | opak. 1 l | CENA REGULARNA: 4,49 zł/szt. ( 4,49zł/l)",
+   "image_url": "https://prd.an-pcm.com/dam/products/04_dairy/04-50_long-life-milk-products-milk-substitutes/04-50-02_long-life-milk/pl/17780000/0/17780000-0-1-%C5%81ACIATE_MLEKO_3%2C2_UHT_1L.png",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "332af5dd6ba46832",
@@ -2233,7 +2953,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.17&x2r=1&y1r=0.13&y2r=0.46&s=8f946d894aeb57726f1d7d3275d79e95",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "d4dc65031e7ea93b",
@@ -2269,7 +2989,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.64&x2r=0.96&y1r=0.52&y2r=0.74&s=529d5adc9358696a3381e6130c4243c2",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "f3c0982623b6a31e",
@@ -2305,7 +3025,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.04&x2r=0.34&y1r=0.71&y2r=0.96&s=78c676b40c8de8377f89ca6bc06129b9",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "7ed0b37dc51cb1dd",
@@ -2341,7 +3061,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FaMv3f_eQ%2Fp-replacement-hiofYWEL-4.webp&w=600&x1r=0.02&x2r=0.62&y1r=0.08&y2r=0.64&s=14215a62ee2e0d282f445eec595b5e0f",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "c883a41c7df3da39",
@@ -2377,7 +3097,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-26.webp&w=600&x1r=0.5&x2r=0.99&y1r=0.23&y2r=0.42&s=bc27f349159ee4057bc43e138d3607c4",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "e829125841711aca",
@@ -2413,7 +3133,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-26.webp&w=600&x1r=0.5&x2r=0.99&y1r=0.01&y2r=0.22&s=a179dfb8eda2e0c5d4b58583451aa4f9",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "2352c041e0f77823",
@@ -2449,7 +3169,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.03&x2r=0.36&y1r=0.52&y2r=0.73&s=b02c1697808fca2648134de06a4a2b22",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "89ac64e6891520a2",
@@ -2485,7 +3205,7 @@
    "image_url": "img/stokrotka/b8f656f29f240a14.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "e005c29d2886287f",
@@ -2521,7 +3241,7 @@
    "image_url": "img/stokrotka/aaca68d199360e94.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "1bd6355c089efa93",
@@ -2557,7 +3277,7 @@
    "image_url": "img/stokrotka/9f80b7f2875aa740.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "3ae0247a98e377b6",
@@ -2593,7 +3313,7 @@
    "image_url": "img/stokrotka/06582df22f536bff.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "7ea64a400e83496c",
@@ -2629,7 +3349,7 @@
    "image_url": "img/stokrotka/53dd3f6194b5a01f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "ddbf66fcd52826cd",
@@ -2665,7 +3385,7 @@
    "image_url": "img/stokrotka/5c14bd447a44cdeb.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "28e1846f89875b9e",
@@ -2701,7 +3421,7 @@
    "image_url": "img/stokrotka/b7b63b62f8979066.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "d58c1c254a1a785e",
@@ -2737,7 +3457,7 @@
    "image_url": "img/stokrotka/45bf8227fa890883.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "cc5a4ef922ef7661",
@@ -2773,7 +3493,7 @@
    "image_url": "img/stokrotka/fbd6b1c926de0d95.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "7828699fcfd15e72",
@@ -2809,7 +3529,7 @@
    "image_url": "img/stokrotka/6e92b2375295a7b7.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "cad48d6d6861dc3b",
@@ -2845,7 +3565,7 @@
    "image_url": "img/stokrotka/148f6ce2ba8c2f95.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "1141251bd6997590",
@@ -2881,7 +3601,7 @@
    "image_url": "img/stokrotka/a6cbcca269edb7df.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "679bb9e804f074b8",
@@ -2917,7 +3637,7 @@
    "image_url": "img/stokrotka/58eee51c90d75c69.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "b38b2a725b2f7125",
@@ -2953,7 +3673,7 @@
    "image_url": "img/stokrotka/739d564307379c90.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "560ebecb765c74be",
@@ -2989,7 +3709,7 @@
    "image_url": "img/stokrotka/7221cf95493dcc84.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "6d961ac57caf50fe",
@@ -3025,7 +3745,7 @@
    "image_url": "img/stokrotka/eb1f9f4bb52fde4c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "5ceca74a0a9906ff",
@@ -3061,7 +3781,7 @@
    "image_url": "img/stokrotka/1a6aec3e8530a75d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "d4feadbbaa8a1385",
@@ -3097,7 +3817,7 @@
    "image_url": "img/stokrotka/26dd47e02d41244f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "41f8375e1099d87a",
@@ -3133,7 +3853,7 @@
    "image_url": "img/stokrotka/fea82d2e7336bfa4.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "5ab81894beffc016",
@@ -3169,7 +3889,7 @@
    "image_url": "img/stokrotka/4412632cf9b54df9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "ef193e1269f3f386",
@@ -3205,7 +3925,7 @@
    "image_url": "img/stokrotka/1e519dc5591901e2.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "6d48c618b0ef5d0c",
@@ -3241,7 +3961,7 @@
    "image_url": "img/stokrotka/da4d826afc43950f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "acba738fc7649552",
@@ -3277,7 +3997,7 @@
    "image_url": "img/stokrotka/fc2764011f79ba84.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "b3c8177f2d941f67",
@@ -3313,7 +4033,7 @@
    "image_url": "img/stokrotka/bd3bd20ae8b5ff75.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "0891212b0e9a27ef",
@@ -3349,7 +4069,7 @@
    "image_url": "img/stokrotka/9ed6f05f0623ac9c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "ec92a3f9910ef5fd",
@@ -3385,7 +4105,7 @@
    "image_url": "img/stokrotka/cea64bcb251063fd.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "ade32546ce5563a4",
@@ -3421,7 +4141,7 @@
    "image_url": "img/stokrotka/261c32dc02c55cf4.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "3b461bed5912bd60",
@@ -3457,7 +4177,7 @@
    "image_url": "img/stokrotka/1da22fa46ad54e56.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "e06f57da5f3310b9",
@@ -3493,7 +4213,7 @@
    "image_url": "img/stokrotka/1302b9b48f88ab87.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "59369de9eaecd9d7",
@@ -3529,7 +4249,7 @@
    "image_url": "img/stokrotka/f670dd8e10f195cd.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "ea5e62b43ff8e074",
@@ -3565,7 +4285,7 @@
    "image_url": "img/stokrotka/ed40e5ed992e681c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "3d31169e8545cb4e",
@@ -3601,7 +4321,7 @@
    "image_url": "img/stokrotka/5990b1b2df1e3959.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "7e817bf42ca49120",
@@ -3637,7 +4357,7 @@
    "image_url": "img/stokrotka/9a04787cd9ffd610.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "1ff32b6eda71307e",
@@ -3673,7 +4393,7 @@
    "image_url": "img/stokrotka/f58efe2dc534a4d0.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "544125ba3e3a8998",
@@ -3709,7 +4429,7 @@
    "image_url": "img/stokrotka/54acbbd10001db0c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "7a213e13388cfa59",
@@ -3745,7 +4465,7 @@
    "image_url": "img/stokrotka/36ea864d29866c21.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "445f53fada151167",
@@ -3781,7 +4501,7 @@
    "image_url": "img/stokrotka/05a1457717d41004.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "7f24096a4eb8fa4d",
@@ -3817,7 +4537,7 @@
    "image_url": "img/stokrotka/e9cc55191293894d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "8b6e83d149c0e69c",
@@ -3853,7 +4573,7 @@
    "image_url": "img/stokrotka/3a76991ae9081687.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "57f300ff499864dd",
@@ -3889,7 +4609,7 @@
    "image_url": "img/stokrotka/29dd8514016ee114.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "9d40ef98fe0fcc32",
@@ -3925,7 +4645,7 @@
    "image_url": "img/stokrotka/1175e2c793801c06.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "1c52387096ca77d5",
@@ -3961,7 +4681,7 @@
    "image_url": "img/stokrotka/4bf22d8be7273bd9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "f94b4860c9ab330a",
@@ -3997,7 +4717,7 @@
    "image_url": "img/stokrotka/a638cdd0282d3980.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "5e88541e6a7d1b2a",
@@ -4033,7 +4753,7 @@
    "image_url": "img/stokrotka/8e48eaba96a8f2d0.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "b4282a57a8d11339",
@@ -4069,7 +4789,7 @@
    "image_url": "img/stokrotka/7024e3863bb7d227.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "59cf596a7c486ec8",
@@ -4105,7 +4825,7 @@
    "image_url": "img/stokrotka/df48244f1bf45cf7.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "09a3805cc3d71f6f",
@@ -4141,7 +4861,7 @@
    "image_url": "img/stokrotka/baf9dd38544eed99.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "e9545915c452e499",
@@ -4177,7 +4897,7 @@
    "image_url": "img/stokrotka/3a0bf522689667c5.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "348c8325e45f0471",
@@ -4213,7 +4933,7 @@
    "image_url": "img/stokrotka/ba9cf2d168337a5c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "f5a767d7886bb706",
@@ -4249,7 +4969,7 @@
    "image_url": "img/stokrotka/3235ba8bba591132.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "c4a1c14ce20b149d",
@@ -4285,7 +5005,7 @@
    "image_url": "img/stokrotka/9ad5d0e0930b7a81.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "c75146def65ee97c",
@@ -4321,7 +5041,7 @@
    "image_url": "img/stokrotka/aca472a8aa7609fa.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "f5dbc07ed7d08009",
@@ -4357,7 +5077,7 @@
    "image_url": "img/stokrotka/71c3aa4e4696bfc5.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "7885e12f920ff6eb",
@@ -4393,7 +5113,7 @@
    "image_url": "img/stokrotka/6543b8d5feb0e1c6.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "9a08dda049be498b",
@@ -4429,7 +5149,7 @@
    "image_url": "img/stokrotka/03e1c44b32693492.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "9f83d6ae13e24349",
@@ -4465,7 +5185,7 @@
    "image_url": "img/stokrotka/20bf062dc8743835.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   },
   {
    "id": "95926af45ef3d890",
@@ -4501,15 +5221,15 @@
    "image_url": "img/stokrotka/fbe56d27f482f27d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-26T11:20:40+01:00"
+   "last_seen_at": "2026-12-27T11:21:13+01:00"
   }
  ],
  "sources": [
   {
    "store": "Kaufland",
    "status": "ok",
-   "last_success_at": "2026-12-26T11:20:40+01:00",
-   "checked_at": "2026-12-26T11:00:36+01:00",
+   "last_success_at": "2026-12-27T11:21:13+01:00",
+   "checked_at": "2026-12-27T11:19:10+01:00",
    "error_summary": null,
    "offer_count": 8,
    "review_count": 0,
@@ -4519,19 +5239,19 @@
   {
    "store": "Aldi",
    "status": "ok",
-   "last_success_at": "2026-12-26T11:20:40+01:00",
-   "checked_at": "2026-12-26T11:00:37+01:00",
+   "last_success_at": "2026-12-27T11:21:13+01:00",
+   "checked_at": "2026-12-27T11:19:12+01:00",
    "error_summary": null,
-   "offer_count": 0,
-   "review_count": 0,
+   "offer_count": 12,
+   "review_count": 2,
    "source_url": "https://www.aldi.pl/oferty.html",
    "note": null
   },
   {
    "store": "Netto",
    "status": "ok",
-   "last_success_at": "2026-12-26T11:20:40+01:00",
-   "checked_at": "2026-12-26T11:00:38+01:00",
+   "last_success_at": "2026-12-27T11:21:13+01:00",
+   "checked_at": "2026-12-27T11:19:14+01:00",
    "error_summary": null,
    "offer_count": 7,
    "review_count": 0,
@@ -4541,10 +5261,10 @@
   {
    "store": "Lidl",
    "status": "ok",
-   "last_success_at": "2026-12-26T11:20:40+01:00",
-   "checked_at": "2026-12-26T11:00:45+01:00",
+   "last_success_at": "2026-12-27T11:21:13+01:00",
+   "checked_at": "2026-12-27T11:19:21+01:00",
    "error_summary": null,
-   "offer_count": 0,
+   "offer_count": 8,
    "review_count": 0,
    "source_url": "https://www.lidl.pl/c/nasze-gazetki/s10008614",
    "note": "Oferty odczytane automatycznie z gazetki PDF — sprawdź szczegóły w gazetce"
@@ -4552,8 +5272,8 @@
   {
    "store": "Biedronka",
    "status": "ok",
-   "last_success_at": "2026-12-26T11:20:40+01:00",
-   "checked_at": "2026-12-26T11:00:46+01:00",
+   "last_success_at": "2026-12-27T11:21:13+01:00",
+   "checked_at": "2026-12-27T11:19:27+01:00",
    "error_summary": null,
    "offer_count": 0,
    "review_count": 11,
@@ -4573,20 +5293,20 @@
   },
   {
    "store": "Auchan",
-   "status": "ok",
+   "status": "error",
    "last_success_at": "2026-12-26T11:20:40+01:00",
-   "checked_at": "2026-12-26T11:01:17+01:00",
-   "error_summary": null,
+   "checked_at": "2026-12-27T11:21:13+01:00",
+   "error_summary": "Strona gazetek Auchan nie wczytała się — spróbujemy przy kolejnej aktualizacji.",
    "offer_count": 3,
    "review_count": 0,
    "source_url": "https://www.auchan.pl/pl/gazetki",
-   "note": "Oferty odczytane automatycznie (OCR) z obrazów gazetki — sprawdź szczegóły w gazetce"
+   "note": "Pokazano ostatnie potwierdzone oferty (nieodświeżone)"
   },
   {
    "store": "Rossmann",
    "status": "ok",
-   "last_success_at": "2026-12-26T11:20:40+01:00",
-   "checked_at": "2026-12-26T11:07:02+01:00",
+   "last_success_at": "2026-12-27T11:21:13+01:00",
+   "checked_at": "2026-12-27T11:20:03+01:00",
    "error_summary": null,
    "offer_count": 1,
    "review_count": 0,
@@ -4596,8 +5316,8 @@
   {
    "store": "Stokrotka",
    "status": "ok",
-   "last_success_at": "2026-12-26T11:20:40+01:00",
-   "checked_at": "2026-12-26T11:07:10+01:00",
+   "last_success_at": "2026-12-27T11:21:13+01:00",
+   "checked_at": "2026-12-27T11:20:11+01:00",
    "error_summary": null,
    "offer_count": 94,
    "review_count": 26,
@@ -4607,8 +5327,8 @@
   {
    "store": "Dino",
    "status": "ok",
-   "last_success_at": "2026-12-26T11:20:40+01:00",
-   "checked_at": "2026-12-26T11:08:11+01:00",
+   "last_success_at": "2026-12-27T11:21:13+01:00",
+   "checked_at": "2026-12-27T11:21:11+01:00",
    "error_summary": null,
    "offer_count": 12,
    "review_count": 9,
