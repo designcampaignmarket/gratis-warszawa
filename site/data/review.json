@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:21:13+01:00",
+ "generated_at": "2026-12-28T12:50:31+01:00",
  "items": [
   {
    "store": "Aldi",
@@ -45,6 +45,50 @@
    "valid_to": "2026-12-23",
    "source_url": "https://www.biedronka.pl/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12#page=68",
    "evidence_text": "1+1 GRATIS | BEL | Vetwt 679e2 1909 | 7+1 | ŚLIWKA NAŁĘCZOWSKA | SOLIDARNOŚĆ, 190 G | Cena za Iszt. | 21,99 | GRATIS | pozapromocja | 115,74/k9 | Limit dzienny 3 szt. | kartę MB- | gratis = | na | Michaszky | MAGNETIC | Herbatniki | catlamijonrey\" | 555 | MiCHSZKI | Oune | MICHASZK | MichasZk | SUPERCENA | HASzki | 299 | h100 g | Praliny Michaszki Mieszko na wa"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "3+3 GRATIS",
+   "page_number": 3,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=3",
+   "evidence_text": "3+3 GRATIS | Wypasione 3,29,11 | APKĄ | Cena za Iszt. | 4,49 | 3+3 | poza promocją: | Limit dzienny 6szt. | gratis na kartę MB. | GRATIS | MLTOIV | LLXWED | 1 | 8 | 9 | TRoL | 9 | 7 | 9 | 3,2 | ttuszczu",
+   "valid_from": "2025-12-28",
+   "valid_to": "2026-01-02"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+2 GRATIS",
+   "page_number": 18,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=18",
+   "evidence_text": "2+2 GRATIS | MOJA | APKĄ | Bicdronke | BREF | 2+2 | PREMIUM | NR | Bref | GRATIS] | CLASSIC | COLOR | CYTRYNA | AKTIV | Bief | 2najtańsze | CLASSIC | produkty gratis | NRSCE | 585 | Bref | MIESZAJ | 78*? | DOWOLNIE | CYTRYNA | 9 | 098o\" | '{FUNKCJE | {FUNKCJE | Limit dzienny 4 szt. gratis na kartę MB. | ZKARTĄ | KAPSUŁKI FINISH: | MOJA | APKĄ | Ehocotal | Biedr",
+   "valid_from": "2025-12-28",
+   "valid_to": "2026-01-02"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "2+1 GRATIS",
+   "page_number": 58,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=58",
+   "evidence_text": "2+1 GRATIS | >MIESZA | JsER W | >MIESZA_ | DOWOLNIE- | ROSÓŁ | KURY | DOWOLNIE- | JIOŁACH | 2+1 | Cuuin | Kmov | 609 | Knov | SEROWA] | GRATIS | TANIEJ | Knov | Najtańszyprodukt gratis | Drugi tańszy produkt | Koperkowo: | 609 taniej | Ziorowny | WSZYSTKIE | WSZYSTKIE | PRODUKTY | PESTO | KNORR | MIESZA | DOWOLNIE- | (kadliszki | (adliszki | DOWOLNIE -",
+   "valid_from": "2025-12-28",
+   "valid_to": "2026-01-02"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "DRUGI ZA 1 ZŁ",
+   "page_number": 74,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=74",
+   "evidence_text": "DRUGI ZA 1 ZŁ | XXL | DRUGI ZA | 1 | L | 74 | 88 | \" | Drugitanszy | produkt za 1zł | WSZYSTKIE | MIESZAJ | PRODUKTY | DOWOINIE- | BLEND-A-MED | Limit dzienny 2 szt.za 1zł na kartę MB. | 8",
+   "valid_from": "2025-12-28",
+   "valid_to": "2026-01-02"
   },
   {
    "store": "Biedronka",
@@ -331,94 +375,6 @@
    "evidence_text": "3+1 GRATIS",
    "valid_from": "2026-12-29",
    "valid_to": "2027-01-04"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "1+1 GRATIS",
-   "page_number": 12,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1512.html",
-   "evidence_text": "1+1 GRATIS",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-28"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "4+2 GRATIS",
-   "page_number": 24,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1512.html",
-   "evidence_text": "4+2 GRATIS",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-28"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 32,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1512.html",
-   "evidence_text": "2+1 GRATIS",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-28"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 33,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1512.html",
-   "evidence_text": "2+1 GRATIS",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-28"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 46,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1512.html",
-   "evidence_text": "2+1 GRATIS",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-28"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 64,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1512.html",
-   "evidence_text": "2+1 GRATIS",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-28"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "2+1 GRATIS",
-   "page_number": 67,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1512.html",
-   "evidence_text": "2+1 GRATIS",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-28"
-  },
-  {
-   "store": "Stokrotka",
-   "status": "needs_review",
-   "reason": "nie rozpoznano opisu produktu",
-   "promo_label": "DRUGI ZA 1 ZŁ",
-   "page_number": 68,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1512.html",
-   "evidence_text": "drugi za 1 zł",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-28"
   },
   {
    "store": "Dino",
