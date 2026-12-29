@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T12:50:31+01:00",
- "last_success_at": "2026-12-28T12:50:31+01:00",
+ "generated_at": "2026-12-29T12:12:46+01:00",
+ "last_success_at": "2026-12-29T12:12:46+01:00",
  "offers": [
   {
    "id": "fe9c358e8eb7f75d",
@@ -37,7 +37,7 @@
    "image_url": "img/biedronka/fc3c5375b36d4c92.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "20c67d296f7aac66",
@@ -69,11 +69,11 @@
    "source_type": "official_ocr",
    "leaflet_id": "388",
    "page_number": 62,
-   "evidence_text": "2+1 GRATIS | Bagietka z masłem i czosnkiem Aryzta Polska | | Cena przy zakupie 6792 (21,66 zł/kg) 1 szt. Cena z0 szt. przy zakupie 3 szt. 0527 (14,40 zł/kg) Nojnizszo ceno z 30 dni przed obniżką: 289 29",
-   "image_url": "img/dino/b62d393c1875f6ab.jpg",
+   "evidence_text": "2+1 GRATIS | Bagietka z masłem i czosnkiem Aryzta Polska | | Cena przy zakupie 6792 (21,66 zł/kg) 1 szt. Cena z0 szt. przy zakupie 3 szt. 052z1 (14,40 zł/kg) Nojnizszo ceno z 30 dni przed obniżką: 289 29",
+   "image_url": "img/dino/71eca8993dbdae2a.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "ec70602a4649abcb",
@@ -106,10 +106,10 @@
    "leaflet_id": "388",
    "page_number": 67,
    "evidence_text": "2+1 GRATIS | Chipsy Pringles | | Cena przy zakupie 099zł (60,55 zł/kg)",
-   "image_url": "img/dino/784b4b168ef7c61d.jpg",
+   "image_url": "img/dino/43e1373438d78b1e.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "53e9f5e9cc40e9c1",
@@ -142,10 +142,82 @@
    "leaflet_id": "388",
    "page_number": 79,
    "evidence_text": "2+2 GRATIS | Mokra karma dla kota drobiowe smaki Sheba | | Cena przy zakupie 149z0 (39,68 zł/kg) 1 opak. Cena za opak. przy zakupie 4 opak. 6,1429 (19,82 zł/kg) Najnizsza cena z 30 dni przed obniżką: 0549z",
-   "image_url": "img/dino/905c91269ea12dd5.jpg",
+   "image_url": "img/dino/0480e95389b5ed87.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "029b8fbba6ddde92",
+   "store": "Dino",
+   "product_name_pl": "Kawa mielona Jacobs Kronung 550g",
+   "category": "Napoje",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+2",
+   "is_equal_promo": true,
+   "paid_qty": 2,
+   "free_qty": 2,
+   "regular_unit_price_grosz": 5759,
+   "bundle_price_grosz": 11518,
+   "effective_unit_price_grosz": 2880,
+   "savings_grosz": 11518,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-95",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 95,
+   "evidence_text": "2+2 GRATIS",
+   "image_url": "img/dino/7c194114bb484c14.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "0132f7fc1b7cd1c9",
+   "store": "Dino",
+   "product_name_pl": "Lizak laska Sweet and Fun 12g",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "3+3 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "3+3",
+   "is_equal_promo": true,
+   "paid_qty": 3,
+   "free_qty": 3,
+   "regular_unit_price_grosz": 99,
+   "bundle_price_grosz": 297,
+   "effective_unit_price_grosz": 50,
+   "savings_grosz": 297,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-8",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 8,
+   "evidence_text": "3+3 GRATIS | Lizak laska Sweet And Fun | | Cena przy zakupie ZA SZT. 1 szt. 09920 (82,50 zł /kg) Cena z0 szt. przy zakupie 6 szt. 0492 (40,83 zł/kg) Nojniższa cena z 30 dni przed obniżką: @6929",
+   "image_url": "img/dino/b83175d19858b54c.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "9527e8542825aa67",
@@ -178,10 +250,10 @@
    "leaflet_id": "388",
    "page_number": 9,
    "evidence_text": "3+3 GRATIS | promocii Lizak 0 smaku mleczno-kakaowym Adikam | | Cena przy zakupie 1 szt. 01929 (79,33 zł/kg) Cena za szt. przy zakupie 6 s2t. @592 (39,33 zł/kg) Nojnizszo cena z 30 dni przed obniżką: 0792}",
-   "image_url": "img/dino/6691ef2cae6de867.jpg",
+   "image_url": "img/dino/6568a1a659c14081.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "841cc7be66ebf09f",
@@ -214,10 +286,10 @@
    "leaflet_id": "388",
    "page_number": 73,
    "evidence_text": "4+4 GRATIS | Napój piwny Jazz | | Cena przy zakupie 1 szt. 6,29 z0 (5,98 zł/l) Cena z0 szt, Przy zakupie Powoln € 8 szt. 1,64 zł (2,98 2ł/I) Najnizsza cena z 30 dni przed obniżkq: 2,29 zł",
-   "image_url": "img/dino/6970b21b74abaee3.jpg",
+   "image_url": "img/dino/36c7519fe3dbb3a6.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "99a4c688cac42377",
@@ -250,10 +322,10 @@
    "leaflet_id": "388",
    "page_number": 72,
    "evidence_text": "2+1 GRATIS | Piwo Dębowe | | Cena przy zakupie 489 20 (9,78 zł/l) DĘB DEBOWE 626z} (6,52 zł/1) DojrZai DOJRZALE MOCne Nie Iqczy się 2 oferto 1l z0 10",
-   "image_url": "img/dino/7635ff57d7aab5ad.jpg",
+   "image_url": "img/dino/a75923b41e1d6ed7.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "4bc06462b1ce84f5",
@@ -286,10 +358,10 @@
    "leaflet_id": "388",
    "page_number": 66,
    "evidence_text": "2+1 GRATIS | Prażynki Maxi | | Cena przy zakupie 1 szt. 6,99 zł (36,27 zł/kg) Ceno z0 szt. PrzY zakupie 3 szt. (2,66 zł (24,18 zł/kg) Najniższa cena eufosnar 2 30 dni przed",
-   "image_url": "img/dino/f5ada9b824e8e6a1.jpg",
+   "image_url": "img/dino/c9eb06415702f9c9.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "3ce85419ff030a1e",
@@ -321,11 +393,47 @@
    "source_type": "official_ocr",
    "leaflet_id": "388",
    "page_number": 61,
-   "evidence_text": "2+1 GRATIS | Ser Mozzarella | | Cena przy zakupie 099z0 (23,92 zł/kg) 1 szt. Cena za szt. przY zakupie 29929 (15,92 zł/kg) 5 szt.",
-   "image_url": "img/dino/6a92752656fbc4fa.jpg",
+   "evidence_text": "2+1 GRATIS | Ser Mozzarella | | Cena prZy zakupie 299z0 (23,92 zł/kg) 1 szt. Cena za szt. przY zakupie 29929 (15,92 zł/kg) 5 szt.",
+   "image_url": "img/dino/10cf90a1c5208531.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "df06d881becac5c7",
+   "store": "Dino",
+   "product_name_pl": "Ser pleśniowy camembert La Polle Mlekovita 120g",
+   "category": "Nabiał",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 479,
+   "bundle_price_grosz": 958,
+   "effective_unit_price_grosz": 319,
+   "savings_grosz": 479,
+   "currency": "PLN",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://marketdino.pl/gazetka/388#strona-61",
+   "source_type": "official_ocr",
+   "leaflet_id": "388",
+   "page_number": 61,
+   "evidence_text": "2+1 GRATIS",
+   "image_url": "img/dino/b2b23051161267ad.jpg",
+   "confidence": 0.7,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "44191be7bfc4bde9",
@@ -357,11 +465,11 @@
    "source_type": "official_ocr",
    "leaflet_id": "388",
    "page_number": 62,
-   "evidence_text": "2+1 GRATIS | Ser pleśniowy Camembert Turek | | Cena przy zakupie 675 20 (56,25 zł/kg) 1 szt. Cena za szt. przy zakupie 3 szt. 4503 (37,50 zł /kg) Najnizsza cena 2 30 dni przed obniżką: @99z Zostawitesów śwhigzRańskich",
-   "image_url": "img/dino/7353a79964ebde27.jpg",
+   "evidence_text": "2+1 GRATIS | Ser pleśniowy Camembert Turek | | Cena przy zakupie 61520 (56,25 zł/kg) 1 szt. Cena za szt. przy zakupie 3 szt. 4503 (37,50 zł /kg) Najnizsza cena 2 30 dni przed obniżką: @992 Zostawitesów śwhigzRańskich",
+   "image_url": "img/dino/cf6dd64edc671e95.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "978e2c47c97f9713",
@@ -394,10 +502,10 @@
    "leaflet_id": "388",
    "page_number": 3,
    "evidence_text": "3+3 GRATIS",
-   "image_url": "img/dino/8cfa8aedeb6c63da.jpg",
+   "image_url": "img/dino/57492cb35761b5b7.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "7fe81ea34a77a341",
@@ -430,10 +538,10 @@
    "leaflet_id": "388",
    "page_number": 4,
    "evidence_text": "2+1 GRATIS | Sok pomidorowy Pudliszki | | Cena przy zakupie 1 szt: 612 (10,86 2ł/1) Cena za szt. przy zakupie 3 szt. 210 29 (7,24 zł/I) Najnizszo cena z 30 dni przed obniżką: 2553 coiemneg 221",
-   "image_url": "img/dino/bbcfad67b001df37.jpg",
+   "image_url": "img/dino/f8bc05bf1293fb26.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "3b6deb8fa065bc66",
@@ -466,10 +574,10 @@
    "leaflet_id": "388",
    "page_number": 1,
    "evidence_text": "1+1 GRATIS",
-   "image_url": "img/dino/b6b30867f96fab8b.jpg",
+   "image_url": "img/dino/d7e51852e5b07b4b.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "bf80477c76388c3d",
@@ -502,10 +610,10 @@
    "leaflet_id": "gazetka-28-12-pon-kw53",
    "page_number": 36,
    "evidence_text": "1 + 1 gratis | Awokado Haas 1 szt. Cena poza promocją: 6,99/szt. Cena za 1 szt. przy zakupie 2 szt.: 3,49/szt. Limit: 3 szt. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
-   "image_url": "img/lidl/bb35613d0ec6eda8.jpg",
+   "image_url": "img/lidl/a8a078871f69f10f.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "852224dc1fae67fb",
@@ -538,10 +646,10 @@
    "leaflet_id": "gazetka-28-12-pon-kw53",
    "page_number": 55,
    "evidence_text": "2 + 1 gratis | DZIK Napój energetyczny 500 ml różne rodzaje Cena poza promocją: 5,49/pusz., 1 L = 10,98 + kaucja 0,50 zł Limit: 4 pusz. gratis na ofertę. Szczegóły promocji dostępne w aplikacji Lidl Plus. Produkt jest przeznaczony dla osób pełnoletnich.",
-   "image_url": "img/lidl/3a2efe1de2a649fb.jpg",
+   "image_url": "img/lidl/bf56dc018cdbee35.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "9395ae511dd62db5",
@@ -574,10 +682,46 @@
    "leaflet_id": "gazetka-28-12-pon-kw53",
    "page_number": 37,
    "evidence_text": "2 + 2 gratis | Limetki 1 szt. Cena poza promocją: 1,99/szt. Cena za 1 szt. przy zakupie 4 szt.: 0,99/szt. Limit: 4 szt. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
-   "image_url": "img/lidl/827e91b6707e3a59.jpg",
+   "image_url": "img/lidl/d2dfe1190ee8ea76.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "889812c5cfd39a0d",
+   "store": "Lidl",
+   "product_name_pl": "Pomarańcze deserowe, luzem 1 kg",
+   "category": "Owoce i warzywa",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "-57%",
+   "promo_kind": "discount",
+   "discount_pct": 57,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 699,
+   "bundle_price_grosz": 301,
+   "effective_unit_price_grosz": 301,
+   "savings_grosz": 398,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-29",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-28-12-pon-kw53",
+   "page_number": 8,
+   "evidence_text": "-57% | Pomarańcze deserowe, luzem 1 kg * cena przed obniżką: 1 kg = 6,99",
+   "image_url": "img/lidl/7144e2baaaf40b91.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "483c85018f69e2b8",
@@ -610,10 +754,10 @@
    "leaflet_id": "gazetka-28-12-pon-kw53",
    "page_number": 39,
    "evidence_text": "-50% | Pomelo żółte, luzem 1 kg * cena przed obniżką/ cena poza promocją: 1 kg = 11,99 Limit: 3 kg na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
-   "image_url": "img/lidl/66800ec189503e96.jpg",
+   "image_url": "img/lidl/19605b3213c86b4c.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "f3d0054dc9943284",
@@ -646,10 +790,10 @@
    "leaflet_id": "gazetka-28-12-pon-kw53",
    "page_number": 36,
    "evidence_text": "1 + 1 gratis | Pomidory truskawkowe 500 g Cena poza promocją: 15,99/opak., 1 kg = 31,98 Cena za 1 opak. przy zakupie 2 opak.: 7,99/opak., 1 kg = 15,98 Limit: 1 opak. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
-   "image_url": "img/lidl/cc6efa68d037e93b.jpg",
+   "image_url": "img/lidl/6316607bcf5cd440.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "983e6d2823271063",
@@ -682,10 +826,10 @@
    "leaflet_id": "gazetka-28-12-pon-kw53",
    "page_number": 44,
    "evidence_text": "-50% | RZEŹNIK Mięso mielone z łopatki wieprzowej, XXL 1 kg * cena przed obniżką/ cena poza promocją: 21,98/opak. Limit: 4 opak. na paragon. 10,99",
-   "image_url": "img/lidl/afbd263601ae9e81.jpg",
+   "image_url": "img/lidl/0c08f2d2e1cb7efa.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "11494c75513966f9",
@@ -718,46 +862,10 @@
    "leaflet_id": "gazetka-28-12-pon-kw53",
    "page_number": 16,
    "evidence_text": "1 + 1 gratis | SOMAT Tabletki do zmywarki 36 szt., 44 szt. 4 w 1 lub 3 w 1 Cena poza promocją: 47,99/opak., 1 szt. = 1,34/1,10 Limit: 2 opak. gratis na paragon. Chronić przed dziećmi.",
-   "image_url": "img/lidl/e189ddf8cf90df54.jpg",
+   "image_url": "img/lidl/3aeac8790ca01418.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
-  },
-  {
-   "id": "f00b5b3df8f23f57",
-   "store": "Lidl",
-   "product_name_pl": "Żubr 500 ml",
-   "category": "Inne",
-   "pack_size": null,
-   "region": "PL (gazetka ogólnopolska)",
-   "promo_label": "8+8 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "8+8",
-   "is_equal_promo": false,
-   "paid_qty": 8,
-   "free_qty": 8,
-   "regular_unit_price_grosz": 439,
-   "bundle_price_grosz": 3512,
-   "effective_unit_price_grosz": 220,
-   "savings_grosz": 3512,
-   "currency": "PLN",
-   "valid_from": "2026-12-28",
-   "valid_to": "2026-12-29",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": "8",
-   "conditions_pl": "Limit: 8",
-   "conditions_ru": null,
-   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
-   "source_type": "official_pdf",
-   "leaflet_id": "gazetka-28-12-pon-kw53",
-   "page_number": 16,
-   "evidence_text": "8 + 8 gratis | Żubr 500 ml Cena poza promocją: 4,39/pusz., 1 L = 8,78 + kaucja 0,50 zł Limit: 8 pusz. gratis na paragon.",
-   "image_url": "img/lidl/8d972259601b3e71.jpg",
-   "confidence": 0.8,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "af2c60ccc4e289d2",
@@ -793,7 +901,7 @@
    "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_square/2119547_340_340_1797199526.png",
    "confidence": 0.75,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "82dfa5b9522c5b01",
@@ -829,7 +937,7 @@
    "image_url": "img/auchan/f0589480a757cc5a.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "3e3ef42e772320a8",
@@ -865,7 +973,7 @@
    "image_url": "img/auchan/abeb003174a24a5a.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "ab28644002dc8a6c",
@@ -901,7 +1009,7 @@
    "image_url": "img/auchan/36374848020adc60.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "1059374359cdfd1b",
@@ -937,7 +1045,7 @@
    "image_url": "img/biedronka/36a9581bf4cbfc32.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "ed6612262685dfb4",
@@ -973,7 +1081,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00024902?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "b239fc8c953bcbef",
@@ -1009,7 +1117,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20777265_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "349cb4c17fda6ab2",
@@ -1045,7 +1153,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/02402230_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "1f062f2903582f76",
@@ -1081,7 +1189,7 @@
    "image_url": "https://media.kaufland.com/images/PPIM/KMO/PL300_00099555_P.jpg?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "308646782fbd8084",
@@ -1117,7 +1225,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00133472_P-1?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "b6d1e649f5100a4a",
@@ -1153,7 +1261,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/21005932_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "aebb4ae73fcd84a6",
@@ -1189,7 +1297,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20822102_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "4b2c498d05f0db22",
@@ -1225,7 +1333,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00146710_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "d464f11a5807fb78",
@@ -1261,7 +1369,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00023864_P?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "b2f6866b61b6528a",
@@ -1297,7 +1405,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/09_pantry/09-47_canned-food/09-47-03_pickled-vegetables/pl/63720000/0/63720000-0-1-ALL_SEASONS_KORNISZONY_PREMIUM_350G.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "33a4876acc893fed",
@@ -1333,7 +1441,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-12_avocados/pl/12150000/0/12150000-0-1-AWOKADO_HASS.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "5b5de8aa2966fe2c",
@@ -1349,10 +1457,10 @@
    "is_equal_promo": false,
    "paid_qty": 1,
    "free_qty": 0,
-   "regular_unit_price_grosz": 699,
+   "regular_unit_price_grosz": null,
    "bundle_price_grosz": 299,
    "effective_unit_price_grosz": 299,
-   "savings_grosz": 400,
+   "savings_grosz": null,
    "currency": "PLN",
    "valid_from": "2026-12-30",
    "valid_to": "2027-01-02",
@@ -1367,9 +1475,9 @@
    "page_number": null,
    "evidence_text": "Banany | 57% TANIEJ | 2,99 | cena za kg",
    "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-08_bananas/pl/61510000/0/56240001-0-3-BIO_BANANY_KG.png",
-   "confidence": 0.95,
+   "confidence": 0.8,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "1fa6b9e2b90cad8c",
@@ -1405,7 +1513,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/10_non-alcoholic-beverages/10-80_carbonates/10-80-01_softdrinks-fruit-carbonates/pl/80207230000/0/80207230000-0-2-K._COCA_COLA_2L_PET.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "f18b338bed7b4a03",
@@ -1441,7 +1549,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/pds-asset-migration/8008757/pl/8008757-filety-z-tunczyka-w-sosie-wlasnym-01.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "5f1c80de03b6644c",
@@ -1477,7 +1585,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/11_snacking/11-44_savoury-crackers/11-44-01_savoury-biscuits-crackers/pl/36250000/0/36250000-0-1-LAJKONIK_KRAKERSY_SOLONE_180G.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "9ad423436e270bf3",
@@ -1513,7 +1621,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-06_citrus/pl/61370000/0/61370000-0-1-LIMONKA_SZT.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "762c2ebc88ef346c",
@@ -1549,7 +1657,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/11_snacking/11-86_chips-snacks/11-86-01_chips/pl/7680002/0/768-Crunchips-Roasted-Ribs-130g.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "f0dba46179f987d4",
@@ -1585,7 +1693,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-06_frankfurter-sausages/pl/58250002/0/5825-PAROWKI-100-MIESA-BEZ-KONSERWA-200G-01.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "1c172d4f8c0eca29",
@@ -1621,7 +1729,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/16_household/16-10_paper-products/16-10-01_toilet-paper/pl/80220690000/0/8022069_2.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "a2796776c096da65",
@@ -1657,7 +1765,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/10_non-alcoholic-beverages/10-05_water/10-05-01_water/pl/80215240000/0/80215240000-0-1-K.%C5%BBYWIEC_ZDR%C3%93J_WODA_MOCNY_GAZ_1%2C5L.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "9c57a83da7c934b1",
@@ -1693,7 +1801,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/10_non-alcoholic-beverages/10-05_water/10-05-01_water/pl/80215150000/0/80215150000-0-1-K.%C5%BBYWIEC_ZDR%C3%93J_WODA_NIEGAZ_1%2C5L.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "cfecabd1b700f52a",
@@ -1729,7 +1837,295 @@
    "image_url": "https://prd.an-pcm.com/dam/products/04_dairy/04-50_long-life-milk-products-milk-substitutes/04-50-02_long-life-milk/pl/17780000/0/17780000-0-1-%C5%81ACIATE_MLEKO_3%2C2_UHT_1L.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "2c8c3129f1f81f39",
+   "store": "Kaufland",
+   "product_name_pl": "Polska marchew luzem",
+   "category": "Owoce i warzywa",
+   "pack_size": "1 kg",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "-50%",
+   "promo_kind": "discount",
+   "discount_pct": 50,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 399,
+   "bundle_price_grosz": 199,
+   "effective_unit_price_grosz": 199,
+   "savings_grosz": 200,
+   "currency": "PLN",
+   "valid_from": "2027-01-02",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://sklep.kaufland.pl/oferta/przeglad.html?kloffer-week=current",
+   "source_type": "official_structured",
+   "leaflet_id": "kaufland-2027-01-02",
+   "page_number": null,
+   "evidence_text": "Polska marchew | luzem | Polska marchew | luzem",
+   "image_url": "https://kaufland.media.schwarz/is/image/schwarz/09700082a-1?wid=400",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "ed842216440996c8",
+   "store": "Lidl",
+   "product_name_pl": "Argus Mocne 500 ml",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "9+9 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "9+9",
+   "is_equal_promo": false,
+   "paid_qty": 9,
+   "free_qty": 9,
+   "regular_unit_price_grosz": 295,
+   "bundle_price_grosz": 2655,
+   "effective_unit_price_grosz": 148,
+   "savings_grosz": 2655,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": "9",
+   "conditions_pl": "Limit: 9",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-30-12-czw-kw53",
+   "page_number": 67,
+   "evidence_text": "9 + 9 gratis | Argus Mocne 500 ml Cena poza promocją: 2,95/pusz., 1 L = 5,90 + kaucja 0,50 zł Limit: 9 pusz. gratis na paragon.",
+   "image_url": "img/lidl/6182ac1dc25a4b65.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "e550694da0081c9b",
+   "store": "Lidl",
+   "product_name_pl": "Awokado Haas 1 szt",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 699,
+   "bundle_price_grosz": 699,
+   "effective_unit_price_grosz": 350,
+   "savings_grosz": 699,
+   "currency": "PLN",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-02",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "3 szt",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 3 szt",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-30-12-czw-kw53",
+   "page_number": 35,
+   "evidence_text": "1 + 1 gratis | Awokado Haas 1 szt. Cena poza promocją: 6,99/szt. Cena za 1 szt. przy zakupie 2 szt.: 3,49/szt. Limit: 3 szt. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/dce8b01daed208b9.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "b50868bca382d699",
+   "store": "Lidl",
+   "product_name_pl": "Limetki 1 szt",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+2",
+   "is_equal_promo": true,
+   "paid_qty": 2,
+   "free_qty": 2,
+   "regular_unit_price_grosz": 199,
+   "bundle_price_grosz": 398,
+   "effective_unit_price_grosz": 100,
+   "savings_grosz": 398,
+   "currency": "PLN",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-02",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "4 szt",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 4 szt",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-30-12-czw-kw53",
+   "page_number": 36,
+   "evidence_text": "2 + 2 gratis | Limetki 1 szt. Cena poza promocją: 1,99/szt. Cena za 1 szt. przy zakupie 4 szt.: 0,99/szt. Limit: 4 szt. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/b15679a220688299.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "d7cba5e95eefc941",
+   "store": "Lidl",
+   "product_name_pl": "NAUTICA Łosoś norweski w plastrach, wędzony na zimno 100 g",
+   "category": "Mięso i ryby",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 1199,
+   "bundle_price_grosz": 1199,
+   "effective_unit_price_grosz": 600,
+   "savings_grosz": 1199,
+   "currency": "PLN",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-02",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "2 opak",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 2 opak",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-30-12-czw-kw53",
+   "page_number": 58,
+   "evidence_text": "1 + 1 gratis | NAUTICA Łosoś norweski w plastrach, wędzony na zimno 100 g Cena poza promocją: 11,99/opak. Cena za 1 opak. przy zakupie 2 opak.: 5,99/opak. Limit: 2 opak. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/0c618a85e6cebe7e.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "255f7f9a63b3c0ce",
+   "store": "Lidl",
+   "product_name_pl": "Pomelo żółte, luzem 1 kg",
+   "category": "Owoce i warzywa",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "-50%",
+   "promo_kind": "discount",
+   "discount_pct": 50,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 1199,
+   "bundle_price_grosz": 600,
+   "effective_unit_price_grosz": 600,
+   "savings_grosz": 599,
+   "currency": "PLN",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-02",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "3",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 3",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-30-12-czw-kw53",
+   "page_number": 38,
+   "evidence_text": "-50% | Pomelo żółte, luzem 1 kg * cena przed obniżką/ cena poza promocją: 1 kg = 11,99 Limit: 3 kg na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/52efc11f1b60c8c8.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "9a5cb9ebc45eb004",
+   "store": "Lidl",
+   "product_name_pl": "Pomidory truskawkowe 500 g",
+   "category": "Owoce i warzywa",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 1599,
+   "bundle_price_grosz": 1599,
+   "effective_unit_price_grosz": 800,
+   "savings_grosz": 1599,
+   "currency": "PLN",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-02",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "1 opak",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 1 opak",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-30-12-czw-kw53",
+   "page_number": 35,
+   "evidence_text": "1 + 1 gratis | Pomidory truskawkowe 500 g Cena poza promocją: 15,99/opak., 1 kg = 31,98 Cena za 1 opak. przy zakupie 2 opak.: 7,99/opak., 1 kg = 15,98 Limit: 1 opak. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/76724651e9fc81b0.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "f00b5b3df8f23f57",
+   "store": "Lidl",
+   "product_name_pl": "Żubr 500 ml",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "8+8 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "8+8",
+   "is_equal_promo": false,
+   "paid_qty": 8,
+   "free_qty": 8,
+   "regular_unit_price_grosz": 439,
+   "bundle_price_grosz": 3512,
+   "effective_unit_price_grosz": 220,
+   "savings_grosz": 3512,
+   "currency": "PLN",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-02",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": "8",
+   "conditions_pl": "Limit: 8",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-28-12-pon-kw53",
+   "page_number": 16,
+   "evidence_text": "8 + 8 gratis | Żubr 500 ml Cena poza promocją: 4,39/pusz., 1 L = 8,78 + kaucja 0,50 zł Limit: 8 pusz. gratis na paragon.",
+   "image_url": "img/lidl/2b5017f51996e747.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "332af5dd6ba46832",
@@ -1765,7 +2161,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.17&x2r=1&y1r=0.13&y2r=0.46&s=8f946d894aeb57726f1d7d3275d79e95",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "d4dc65031e7ea93b",
@@ -1801,7 +2197,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.64&x2r=0.96&y1r=0.52&y2r=0.74&s=529d5adc9358696a3381e6130c4243c2",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "f3c0982623b6a31e",
@@ -1837,7 +2233,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.04&x2r=0.34&y1r=0.71&y2r=0.96&s=78c676b40c8de8377f89ca6bc06129b9",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "7ed0b37dc51cb1dd",
@@ -1873,7 +2269,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FaMv3f_eQ%2Fp-replacement-hiofYWEL-4.webp&w=600&x1r=0.02&x2r=0.62&y1r=0.08&y2r=0.64&s=14215a62ee2e0d282f445eec595b5e0f",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "c883a41c7df3da39",
@@ -1909,7 +2305,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-26.webp&w=600&x1r=0.5&x2r=0.99&y1r=0.23&y2r=0.42&s=bc27f349159ee4057bc43e138d3607c4",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "e829125841711aca",
@@ -1945,7 +2341,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-26.webp&w=600&x1r=0.5&x2r=0.99&y1r=0.01&y2r=0.22&s=a179dfb8eda2e0c5d4b58583451aa4f9",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "2352c041e0f77823",
@@ -1981,7 +2377,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.03&x2r=0.36&y1r=0.52&y2r=0.73&s=b02c1697808fca2648134de06a4a2b22",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "89ac64e6891520a2",
@@ -2017,7 +2413,7 @@
    "image_url": "img/stokrotka/b8f656f29f240a14.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "e005c29d2886287f",
@@ -2053,7 +2449,7 @@
    "image_url": "img/stokrotka/aaca68d199360e94.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "1bd6355c089efa93",
@@ -2084,12 +2480,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 39,
+   "page_number": 37,
    "evidence_text": "2+1 GRATIS | BUŁKA HOT-DOG FRANCUSKI PO PROSTU 240 g; różne rodzaje; 20,38 zł/kg Najniższa cena z 30 dni przed obniżką: 5,19 zł",
-   "image_url": "img/stokrotka/9f80b7f2875aa740.jpg",
+   "image_url": "img/stokrotka/273a5f4409732eb3.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "3ae0247a98e377b6",
@@ -2125,7 +2521,7 @@
    "image_url": "img/stokrotka/06582df22f536bff.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "7ea64a400e83496c",
@@ -2161,7 +2557,7 @@
    "image_url": "img/stokrotka/53dd3f6194b5a01f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "ddbf66fcd52826cd",
@@ -2197,7 +2593,7 @@
    "image_url": "img/stokrotka/5c14bd447a44cdeb.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "28e1846f89875b9e",
@@ -2233,7 +2629,7 @@
    "image_url": "img/stokrotka/b7b63b62f8979066.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "d58c1c254a1a785e",
@@ -2269,7 +2665,7 @@
    "image_url": "img/stokrotka/45bf8227fa890883.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "cc5a4ef922ef7661",
@@ -2305,7 +2701,7 @@
    "image_url": "img/stokrotka/fbd6b1c926de0d95.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "7828699fcfd15e72",
@@ -2336,12 +2732,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 60,
+   "page_number": 61,
    "evidence_text": "2+1 GRATIS | KARMA DLA KOTA ARDOUR",
-   "image_url": "img/stokrotka/6e92b2375295a7b7.jpg",
+   "image_url": "img/stokrotka/9bf36ee4333b2e71.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "cad48d6d6861dc3b",
@@ -2372,12 +2768,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 58,
+   "page_number": 59,
    "evidence_text": "2+1 GRATIS | KARMA DLA PSA HAPPY TAILS 1250 g; puszka; różne rodzaje; przy zakupie 2 szt.: 4,56 zł/kg Przy zakupie 1 szt.: 6,49 zł (5,20 zł/kg) Najniższa cena z 30 dni przed obniżką: 6,49 zł KARMA DLA KOTA SHEBA 4 x 85 g; saszetka; różne rodzaje Gratis nalicza się przy kasie.",
-   "image_url": "img/stokrotka/148f6ce2ba8c2f95.jpg",
+   "image_url": "img/stokrotka/7a9c2144be6f168a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "1141251bd6997590",
@@ -2413,7 +2809,7 @@
    "image_url": "img/stokrotka/a6cbcca269edb7df.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "679bb9e804f074b8",
@@ -2449,7 +2845,7 @@
    "image_url": "img/stokrotka/58eee51c90d75c69.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "b38b2a725b2f7125",
@@ -2485,7 +2881,7 @@
    "image_url": "img/stokrotka/739d564307379c90.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "560ebecb765c74be",
@@ -2516,12 +2912,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 55,
+   "page_number": 54,
    "evidence_text": "2+1 GRATIS | KRAKERSY LAY’S OVEN BAKED 80 g; różne rodzaje; 4,85 zł/100 g Najniższa cena z 30 dni przed obniżką: 3,89 zł",
-   "image_url": "img/stokrotka/7221cf95493dcc84.jpg",
+   "image_url": "img/stokrotka/976d9ace16438511.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "6d961ac57caf50fe",
@@ -2557,7 +2953,7 @@
    "image_url": "img/stokrotka/eb1f9f4bb52fde4c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "5ceca74a0a9906ff",
@@ -2593,7 +2989,7 @@
    "image_url": "img/stokrotka/1a6aec3e8530a75d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "d4feadbbaa8a1385",
@@ -2624,12 +3020,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 57,
+   "page_number": 58,
    "evidence_text": "drugi za 1 zł | MASZYNKA DO GOLENIA, ŻYLETKI BIC 1 opak.; różne rodzaje Rabat nalicza się przy kasie.",
-   "image_url": "img/stokrotka/26dd47e02d41244f.jpg",
+   "image_url": "img/stokrotka/7477e073266ea7fd.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "41f8375e1099d87a",
@@ -2665,7 +3061,7 @@
    "image_url": "img/stokrotka/fea82d2e7336bfa4.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "5ab81894beffc016",
@@ -2701,7 +3097,7 @@
    "image_url": "img/stokrotka/4412632cf9b54df9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "ef193e1269f3f386",
@@ -2737,7 +3133,7 @@
    "image_url": "img/stokrotka/1e519dc5591901e2.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "6d48c618b0ef5d0c",
@@ -2768,12 +3164,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 55,
+   "page_number": 54,
    "evidence_text": "2+1 GRATIS | NAPÓJ HORTEX 1,75 l; różne rodzaje Cena nie zawiera kaucji. Gratis nalicza się przy kasie i dotyczy najtańszego produktu.",
-   "image_url": "img/stokrotka/da4d826afc43950f.jpg",
+   "image_url": "img/stokrotka/3ec23102cdc6862b.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "acba738fc7649552",
@@ -2809,7 +3205,7 @@
    "image_url": "img/stokrotka/fc2764011f79ba84.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "b3c8177f2d941f67",
@@ -2845,7 +3241,7 @@
    "image_url": "img/stokrotka/bd3bd20ae8b5ff75.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "0891212b0e9a27ef",
@@ -2876,12 +3272,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 38,
+   "page_number": 36,
    "evidence_text": "2+1 GRATIS | OGÓRKI KORNISZONY WELL DONE 340-680 g; różne rodzaje; przy zakupie 2 szt.: cena jedn.: 16,62-32,33 zł/kg Przy zakupie 1 szt.: 6,29 zł (cena jedn.: 17,48-34,00 zł/kg) Najniższa cena z 30 dni przed obniżką: 5,99 zł",
-   "image_url": "img/stokrotka/9ed6f05f0623ac9c.jpg",
+   "image_url": "img/stokrotka/9e72bfe959aeb82e.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "ec92a3f9910ef5fd",
@@ -2912,12 +3308,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 55,
+   "page_number": 54,
    "evidence_text": "2+1 GRATIS | PALUSZKI LUBELLA 70 g; różne rodzaje Nie dotyczy produktów z oznaczeniem SUPERCENA. Gratis nalicza się przy kasie.",
-   "image_url": "img/stokrotka/cea64bcb251063fd.jpg",
+   "image_url": "img/stokrotka/a4b9c50a0439bfad.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "ade32546ce5563a4",
@@ -2953,7 +3349,7 @@
    "image_url": "img/stokrotka/261c32dc02c55cf4.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "3b461bed5912bd60",
@@ -2989,7 +3385,7 @@
    "image_url": "img/stokrotka/1da22fa46ad54e56.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "e06f57da5f3310b9",
@@ -3020,12 +3416,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 57,
+   "page_number": 58,
    "evidence_text": "1+1 GRATIS | PASSION GOLD",
-   "image_url": "img/stokrotka/1302b9b48f88ab87.jpg",
+   "image_url": "img/stokrotka/a64df852d5226889.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "59369de9eaecd9d7",
@@ -3056,12 +3452,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 38,
+   "page_number": 36,
    "evidence_text": "2+1 GRATIS | PASZTET DROSED, DROP 50-285 g; różne rodzaje Gratis nalicza się przy kasie i dotyczy najtańszego produktu.",
-   "image_url": "img/stokrotka/f670dd8e10f195cd.jpg",
+   "image_url": "img/stokrotka/86c7e308388d8425.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "ea5e62b43ff8e074",
@@ -3097,7 +3493,7 @@
    "image_url": "img/stokrotka/ed40e5ed992e681c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "3d31169e8545cb4e",
@@ -3133,7 +3529,7 @@
    "image_url": "img/stokrotka/5990b1b2df1e3959.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "7e817bf42ca49120",
@@ -3169,7 +3565,7 @@
    "image_url": "img/stokrotka/9a04787cd9ffd610.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "1ff32b6eda71307e",
@@ -3200,12 +3596,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 61,
+   "page_number": 62,
    "evidence_text": "3+1 GRATIS | PRODUKTY MARKI HIPP 80-190 g; różne rodzaje Gratis nalicza się przy kasie i dotyczy najtańszego produktu.",
-   "image_url": "img/stokrotka/f58efe2dc534a4d0.jpg",
+   "image_url": "img/stokrotka/3e3f26fc0640e431.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "544125ba3e3a8998",
@@ -3236,12 +3632,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 61,
+   "page_number": 62,
    "evidence_text": "drugi za 1 zł | PRODUKTY MARKI KUBUŚ BABY 30-100 g; 300 ml; różne rodzaje Cena nie zawiera kaucji. Gratis nalicza się przy kasie i dotyczy najtańszego produktu.",
-   "image_url": "img/stokrotka/54acbbd10001db0c.jpg",
+   "image_url": "img/stokrotka/ea1a36251b96eeac.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "7a213e13388cfa59",
@@ -3272,48 +3668,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 38,
+   "page_number": 36,
    "evidence_text": "1+1 GRATIS | PŁATKI OWSIANE CENOS 500 g; błyskawiczne, górskie Gratis nalicza się przy kasie i dotyczy tańszego produktu.",
-   "image_url": "img/stokrotka/36ea864d29866c21.jpg",
+   "image_url": "img/stokrotka/ede6719c7513e961.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
-  },
-  {
-   "id": "445f53fada151167",
-   "store": "Stokrotka",
-   "product_name_pl": "PŁYN DO PŁUKANIA",
-   "category": "Chemia",
-   "pack_size": null,
-   "region": "PL (gazetka sieciowa)",
-   "promo_label": "1+1 GRATIS",
-   "promo_kind": "gratis",
-   "discount_pct": null,
-   "promo_type": "1+1",
-   "is_equal_promo": true,
-   "paid_qty": 1,
-   "free_qty": 1,
-   "regular_unit_price_grosz": null,
-   "bundle_price_grosz": null,
-   "effective_unit_price_grosz": null,
-   "savings_grosz": null,
-   "currency": "PLN",
-   "valid_from": "2026-12-29",
-   "valid_to": "2027-01-04",
-   "loyalty_required": null,
-   "coupon_required": null,
-   "purchase_limit": null,
-   "conditions_pl": null,
-   "conditions_ru": null,
-   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
-   "source_type": "official_pdf",
-   "leaflet_id": "supermarket-1524",
-   "page_number": 57,
-   "evidence_text": "1+1 GRATIS | PŁYN DO PŁUKANIA",
-   "image_url": "img/stokrotka/05a1457717d41004.jpg",
-   "confidence": 0.75,
-   "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "7f24096a4eb8fa4d",
@@ -3349,7 +3709,7 @@
    "image_url": "img/stokrotka/e9cc55191293894d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "8b6e83d149c0e69c",
@@ -3385,7 +3745,7 @@
    "image_url": "img/stokrotka/3a76991ae9081687.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "57f300ff499864dd",
@@ -3421,7 +3781,7 @@
    "image_url": "img/stokrotka/29dd8514016ee114.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "9d40ef98fe0fcc32",
@@ -3457,7 +3817,7 @@
    "image_url": "img/stokrotka/1175e2c793801c06.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "1c52387096ca77d5",
@@ -3493,7 +3853,7 @@
    "image_url": "img/stokrotka/4bf22d8be7273bd9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "f94b4860c9ab330a",
@@ -3529,7 +3889,7 @@
    "image_url": "img/stokrotka/a638cdd0282d3980.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "5e88541e6a7d1b2a",
@@ -3560,12 +3920,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 57,
+   "page_number": 58,
    "evidence_text": "drugi za 1 zł | TAFT 250 ml; różne rodzaje Rabat nalicza się przy kasie.",
-   "image_url": "img/stokrotka/8e48eaba96a8f2d0.jpg",
+   "image_url": "img/stokrotka/f11b4a16798f78ae.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "b4282a57a8d11339",
@@ -3601,7 +3961,7 @@
    "image_url": "img/stokrotka/7024e3863bb7d227.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "59cf596a7c486ec8",
@@ -3637,7 +3997,7 @@
    "image_url": "img/stokrotka/df48244f1bf45cf7.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "09a3805cc3d71f6f",
@@ -3673,7 +4033,7 @@
    "image_url": "img/stokrotka/baf9dd38544eed99.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "e9545915c452e499",
@@ -3709,7 +4069,7 @@
    "image_url": "img/stokrotka/3a0bf522689667c5.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "348c8325e45f0471",
@@ -3745,7 +4105,7 @@
    "image_url": "img/stokrotka/ba9cf2d168337a5c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "f5a767d7886bb706",
@@ -3781,7 +4141,7 @@
    "image_url": "img/stokrotka/3235ba8bba591132.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "c4a1c14ce20b149d",
@@ -3817,7 +4177,7 @@
    "image_url": "img/stokrotka/9ad5d0e0930b7a81.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "c75146def65ee97c",
@@ -3853,7 +4213,7 @@
    "image_url": "img/stokrotka/aca472a8aa7609fa.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "f5dbc07ed7d08009",
@@ -3884,12 +4244,12 @@
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/supermarket-1524.html",
    "source_type": "official_pdf",
    "leaflet_id": "supermarket-1524",
-   "page_number": 38,
+   "page_number": 36,
    "evidence_text": "2+2 GRATIS | ZUPA GORĄCY KUBEK KNORR 12-22 g; różne rodzaje; przy zakupie 3 szt.: 7,23-13,25 zł/100 g Przy zakupie 1 szt.: 1,99 zł (9,05-16,59 zł/100 g) Najniższa cena z 30 dni przed obniżką: 1,69 zł",
-   "image_url": "img/stokrotka/71c3aa4e4696bfc5.jpg",
+   "image_url": "img/stokrotka/1ae111cf80111fea.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "7885e12f920ff6eb",
@@ -3925,7 +4285,7 @@
    "image_url": "img/stokrotka/6543b8d5feb0e1c6.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "9a08dda049be498b",
@@ -3961,7 +4321,7 @@
    "image_url": "img/stokrotka/03e1c44b32693492.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "9f83d6ae13e24349",
@@ -3997,7 +4357,7 @@
    "image_url": "img/stokrotka/20bf062dc8743835.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   },
   {
    "id": "95926af45ef3d890",
@@ -4033,17 +4393,377 @@
    "image_url": "img/stokrotka/fbe56d27f482f27d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2026-12-28T12:50:31+01:00"
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "a20ad6b584c2c460",
+   "store": "Kaufland",
+   "product_name_pl": "Cytryny luzem",
+   "category": "Inne",
+   "pack_size": "1 kg",
+   "region": "PL (oferta ogólnopolska)",
+   "promo_label": "-58%",
+   "promo_kind": "discount",
+   "discount_pct": 58,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 1199,
+   "bundle_price_grosz": 499,
+   "effective_unit_price_grosz": 499,
+   "savings_grosz": 700,
+   "currency": "PLN",
+   "valid_from": "2027-01-02",
+   "valid_to": "2027-01-05",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://sklep.kaufland.pl/oferta/przeglad.html?kloffer-week=current",
+   "source_type": "official_structured",
+   "leaflet_id": "kaufland-2027-01-02",
+   "page_number": null,
+   "evidence_text": "Cytryny | luzem | Cytryny | luzem",
+   "image_url": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700052_P.jpg?wid=400",
+   "confidence": 0.95,
+   "verification_status": "confirmed_source",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "5b84bffb6824bd29",
+   "store": "Stokrotka",
+   "product_name_pl": "GUMA BALONOWA CHUPA CHUPS",
+   "category": "Inne",
+   "pack_size": "20 g",
+   "region": "PL (gazetka sieciowa)",
+   "promo_label": "3+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "3+2",
+   "is_equal_promo": false,
+   "paid_qty": 3,
+   "free_qty": 2,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
+   "currency": "PLN",
+   "valid_from": "2026-12-29",
+   "valid_to": "2027-01-13",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/katalog-sylwester-1069.html",
+   "source_type": "official_pdf",
+   "leaflet_id": "katalog-sylwester-1069",
+   "page_number": 13,
+   "evidence_text": "3+2 GRATIS | GUMA BALONOWA CHUPA CHUPS 20 g; fruit mix; przy zakupie 2 szt.: 9,90 zł/100 g Przy zakupie 1 szt.: 2,99 zł (19,94 zł/100 g) Najniższa cena z 30 dni przed obniżką: 1,99 zł",
+   "image_url": "img/stokrotka/f919aba9533ce3d2.jpg",
+   "confidence": 0.75,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "40d95a9d79835fde",
+   "store": "Stokrotka",
+   "product_name_pl": "KAPSUŁKI DO ZMYWAREK FINISH",
+   "category": "Chemia",
+   "pack_size": null,
+   "region": "PL (gazetka sieciowa)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
+   "currency": "PLN",
+   "valid_from": "2026-12-29",
+   "valid_to": "2027-01-13",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/katalog-sylwester-1069.html",
+   "source_type": "official_pdf",
+   "leaflet_id": "katalog-sylwester-1069",
+   "page_number": 33,
+   "evidence_text": "2+1 GRATIS | KAPSUŁKI DO ZMYWAREK FINISH",
+   "image_url": "img/stokrotka/b9f2a2fc8d48b3ea.jpg",
+   "confidence": 0.75,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "97638f24fedf0182",
+   "store": "Stokrotka",
+   "product_name_pl": "LIZAK CHUPA CHUPS",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka sieciowa)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
+   "currency": "PLN",
+   "valid_from": "2026-12-29",
+   "valid_to": "2027-01-13",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/katalog-sylwester-1069.html",
+   "source_type": "official_pdf",
+   "leaflet_id": "katalog-sylwester-1069",
+   "page_number": 13,
+   "evidence_text": "2+1 GRATIS | LIZAK CHUPA CHUPS",
+   "image_url": "img/stokrotka/0964d38539366efb.jpg",
+   "confidence": 0.75,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "cb6edc39e79b9378",
+   "store": "Stokrotka",
+   "product_name_pl": "MLECZKO CZYSZCZĄCE CYTRYNOWE LUDWIK",
+   "category": "Chemia",
+   "pack_size": "660 g",
+   "region": "PL (gazetka sieciowa)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
+   "currency": "PLN",
+   "valid_from": "2026-12-29",
+   "valid_to": "2027-01-13",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/katalog-sylwester-1069.html",
+   "source_type": "official_pdf",
+   "leaflet_id": "katalog-sylwester-1069",
+   "page_number": 31,
+   "evidence_text": "1+1 GRATIS | MLECZKO CZYSZCZĄCE CYTRYNOWE LUDWIK 660 g; 13,08 zł/kg Najniższa cena z 30 dni przed obniżką: 8,64 zł",
+   "image_url": "img/stokrotka/bae6743482785bc3.jpg",
+   "confidence": 0.75,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "1bc6588be1b585b5",
+   "store": "Stokrotka",
+   "product_name_pl": "PŁYN DO PŁUKANIA PERWOLL SOFTENER",
+   "category": "Chemia",
+   "pack_size": "780 ml",
+   "region": "PL (gazetka sieciowa)",
+   "promo_label": "1+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "1+1",
+   "is_equal_promo": true,
+   "paid_qty": 1,
+   "free_qty": 1,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
+   "currency": "PLN",
+   "valid_from": "2026-12-29",
+   "valid_to": "2027-01-13",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": "Można łączyć różne rodzaje",
+   "conditions_ru": null,
+   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/katalog-sylwester-1069.html",
+   "source_type": "official_pdf",
+   "leaflet_id": "katalog-sylwester-1069",
+   "page_number": 35,
+   "evidence_text": "1+1 GRATIS | PŁYN DO PŁUKANIA PERWOLL SOFTENER 780 ml; różne rodzaje; 23,07 zł/l",
+   "image_url": "img/stokrotka/cbc9be34ebc663b5.jpg",
+   "confidence": 0.75,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "db91f18f2659d375",
+   "store": "Stokrotka",
+   "product_name_pl": "ZIMNY OGIEŃ W KSZTAŁCIE SERCA W BLISTRZE 14 99",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka sieciowa)",
+   "promo_label": "2+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+2",
+   "is_equal_promo": true,
+   "paid_qty": 2,
+   "free_qty": 2,
+   "regular_unit_price_grosz": null,
+   "bundle_price_grosz": null,
+   "effective_unit_price_grosz": null,
+   "savings_grosz": null,
+   "currency": "PLN",
+   "valid_from": "2026-12-29",
+   "valid_to": "2027-01-13",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/katalog-sylwester-1069.html",
+   "source_type": "official_pdf",
+   "leaflet_id": "katalog-sylwester-1069",
+   "page_number": 6,
+   "evidence_text": "2+2 GRATIS | ZIMNY OGIEŃ W KSZTAŁCIE SERCA W BLISTRZE 14 99",
+   "image_url": "img/stokrotka/cdd422696e507338.jpg",
+   "confidence": 0.75,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "bf8511304f32afbd",
+   "store": "Lidl",
+   "product_name_pl": "ALESTO Pistacje kalifornijskie 250 g prażone i niesolone lub prażone i solone",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+1 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+1",
+   "is_equal_promo": false,
+   "paid_qty": 2,
+   "free_qty": 1,
+   "regular_unit_price_grosz": 1749,
+   "bundle_price_grosz": 3498,
+   "effective_unit_price_grosz": 1166,
+   "savings_grosz": 1749,
+   "currency": "PLN",
+   "valid_from": "2027-12-30",
+   "valid_to": "2027-12-31",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "3 opak",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 3 opak",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-30-12-czw-kw53",
+   "page_number": 66,
+   "evidence_text": "2 + 1 gratis | ALESTO Pistacje kalifornijskie 250 g prażone i niesolone lub prażone i solone Cena poza promocją: 17,49/opak., 100 g = 7,00 Limit: 3 opak. gratis na kupon. Promocja nie łączy się z innymi promocjami. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/64fd086298650712.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "a0ff4cdb5c886247",
+   "store": "Lidl",
+   "product_name_pl": "PILOS Masło ekstra 83% 200 g",
+   "category": "Nabiał",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "-60%",
+   "promo_kind": "discount",
+   "discount_pct": 60,
+   "promo_type": "rabat-50",
+   "is_equal_promo": false,
+   "paid_qty": 1,
+   "free_qty": 0,
+   "regular_unit_price_grosz": 499,
+   "bundle_price_grosz": 200,
+   "effective_unit_price_grosz": 200,
+   "savings_grosz": 299,
+   "currency": "PLN",
+   "valid_from": "2027-12-30",
+   "valid_to": "2027-12-31",
+   "loyalty_required": null,
+   "coupon_required": null,
+   "purchase_limit": null,
+   "conditions_pl": null,
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-30-12-czw-kw53",
+   "page_number": 1,
+   "evidence_text": "-60% | PILOS Masło ekstra 83% 200 g Cena przed obniżką/ cena poza promocją: 4,99/opak. Szczegóły promocji dostępne na str. 6.",
+   "image_url": "img/lidl/d80e1de6a0b2315b.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
+  },
+  {
+   "id": "55bc7826487944b0",
+   "store": "Lidl",
+   "product_name_pl": "PILOS Mozzarella",
+   "category": "Inne",
+   "pack_size": null,
+   "region": "PL (gazetka ogólnopolska)",
+   "promo_label": "2+2 GRATIS",
+   "promo_kind": "gratis",
+   "discount_pct": null,
+   "promo_type": "2+2",
+   "is_equal_promo": true,
+   "paid_qty": 2,
+   "free_qty": 2,
+   "regular_unit_price_grosz": 299,
+   "bundle_price_grosz": 598,
+   "effective_unit_price_grosz": 150,
+   "savings_grosz": 598,
+   "currency": "PLN",
+   "valid_from": "2027-12-30",
+   "valid_to": "2027-12-31",
+   "loyalty_required": true,
+   "coupon_required": true,
+   "purchase_limit": "4 opak",
+   "conditions_pl": "Wymagana karta lub aplikacja lojalnościowa; Wymagany kupon; Limit: 4 opak",
+   "conditions_ru": null,
+   "source_url": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/0",
+   "source_type": "official_pdf",
+   "leaflet_id": "gazetka-30-12-czw-kw53",
+   "page_number": 53,
+   "evidence_text": "2 + 2 gratis | PILOS Mozzarella** 125 g Cena poza promocją: 2,99/opak., 100 g = 2,39 Cena za 1 opak. przy zakupie 4 opak.: 1,49/opak., 100 g = 1,19 Limit: 4 opak. gratis na kupon. Szczegóły promocji dostępne w aplikacji Lidl Plus.",
+   "image_url": "img/lidl/c6a17486f49013fe.jpg",
+   "confidence": 0.8,
+   "verification_status": "auto_extracted",
+   "last_seen_at": "2026-12-29T12:12:46+01:00"
   }
  ],
  "sources": [
   {
    "store": "Kaufland",
    "status": "ok",
-   "last_success_at": "2026-12-28T12:50:31+01:00",
-   "checked_at": "2026-12-28T12:31:58+01:00",
+   "last_success_at": "2026-12-29T12:12:46+01:00",
+   "checked_at": "2026-12-29T11:59:26+01:00",
    "error_summary": null,
-   "offer_count": 9,
+   "offer_count": 11,
    "review_count": 0,
    "source_url": "https://sklep.kaufland.pl/oferta/przeglad.html?kloffer-week=current",
    "note": null
@@ -4051,8 +4771,8 @@
   {
    "store": "Aldi",
    "status": "ok",
-   "last_success_at": "2026-12-28T12:50:31+01:00",
-   "checked_at": "2026-12-28T12:32:02+01:00",
+   "last_success_at": "2026-12-29T12:12:46+01:00",
+   "checked_at": "2026-12-29T11:59:30+01:00",
    "error_summary": null,
    "offer_count": 13,
    "review_count": 2,
@@ -4062,8 +4782,8 @@
   {
    "store": "Netto",
    "status": "ok",
-   "last_success_at": "2026-12-28T12:50:31+01:00",
-   "checked_at": "2026-12-28T12:32:03+01:00",
+   "last_success_at": "2026-12-29T12:12:46+01:00",
+   "checked_at": "2026-12-29T11:59:32+01:00",
    "error_summary": null,
    "offer_count": 7,
    "review_count": 0,
@@ -4073,22 +4793,22 @@
   {
    "store": "Lidl",
    "status": "ok",
-   "last_success_at": "2026-12-28T12:50:31+01:00",
-   "checked_at": "2026-12-28T12:32:10+01:00",
+   "last_success_at": "2026-12-29T12:12:46+01:00",
+   "checked_at": "2026-12-29T11:59:39+01:00",
    "error_summary": null,
-   "offer_count": 8,
-   "review_count": 0,
+   "offer_count": 18,
+   "review_count": 1,
    "source_url": "https://www.lidl.pl/c/nasze-gazetki/s10008614",
    "note": "Oferty odczytane automatycznie z gazetki PDF — sprawdź szczegóły w gazetce"
   },
   {
    "store": "Biedronka",
    "status": "ok",
-   "last_success_at": "2026-12-28T12:50:31+01:00",
-   "checked_at": "2026-12-28T12:32:17+01:00",
+   "last_success_at": "2026-12-29T12:12:46+01:00",
+   "checked_at": "2026-12-29T11:59:51+01:00",
    "error_summary": null,
    "offer_count": 2,
-   "review_count": 15,
+   "review_count": 17,
    "source_url": "https://www.biedronka.pl/pl/gazetki",
    "note": "Oferty odczytane automatycznie (OCR) z obrazów gazetki — sprawdź szczegóły w gazetce"
   },
@@ -4106,8 +4826,8 @@
   {
    "store": "Auchan",
    "status": "ok",
-   "last_success_at": "2026-12-28T12:50:31+01:00",
-   "checked_at": "2026-12-28T12:48:57+01:00",
+   "last_success_at": "2026-12-29T12:12:46+01:00",
+   "checked_at": "2026-12-29T12:01:37+01:00",
    "error_summary": null,
    "offer_count": 3,
    "review_count": 0,
@@ -4117,8 +4837,8 @@
   {
    "store": "Rossmann",
    "status": "ok",
-   "last_success_at": "2026-12-28T12:50:31+01:00",
-   "checked_at": "2026-12-28T12:49:21+01:00",
+   "last_success_at": "2026-12-29T12:12:46+01:00",
+   "checked_at": "2026-12-29T12:02:01+01:00",
    "error_summary": null,
    "offer_count": 1,
    "review_count": 0,
@@ -4128,22 +4848,22 @@
   {
    "store": "Stokrotka",
    "status": "ok",
-   "last_success_at": "2026-12-28T12:50:31+01:00",
-   "checked_at": "2026-12-28T12:49:30+01:00",
+   "last_success_at": "2026-12-29T12:12:46+01:00",
+   "checked_at": "2026-12-29T12:02:09+01:00",
    "error_summary": null,
-   "offer_count": 57,
-   "review_count": 18,
+   "offer_count": 62,
+   "review_count": 24,
    "source_url": "https://stokrotka.pl/oferta/gazetki-promocyjne/",
    "note": "Odczyt automatyczny z PDF gazetki — sprawdź szczegóły w gazetce."
   },
   {
    "store": "Dino",
    "status": "ok",
-   "last_success_at": "2026-12-28T12:50:31+01:00",
-   "checked_at": "2026-12-28T12:50:31+01:00",
+   "last_success_at": "2026-12-29T12:12:46+01:00",
+   "checked_at": "2026-12-29T12:03:03+01:00",
    "error_summary": null,
-   "offer_count": 12,
-   "review_count": 9,
+   "offer_count": 15,
+   "review_count": 8,
    "source_url": "https://marketdino.pl/gazetki/lista/standard",
    "note": "Odczyt automatyczny z obrazów gazetki — nazwy z danych Dino, sprawdź szczegóły w gazetce."
   }
