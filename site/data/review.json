@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:18:07+01:00",
+ "generated_at": "2027-01-01T12:09:58+01:00",
  "items": [
   {
    "store": "Lidl",
@@ -17,8 +17,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "6+4 GRATIS",
-   "page_number": 9,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=9",
+   "page_number": 11,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=11",
    "evidence_text": "6+4 GRATIS | APKĄ | 1 KG | Biodronke | Limit dzienny 4 szt. gratis na kartę MB. | 6+4 | Cenaza Iszt. | poza promocją: | GRATIS]",
    "valid_from": "2026-12-31",
    "valid_to": "2026-12-31"
@@ -28,8 +28,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "-82%",
-   "page_number": 12,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=12",
+   "page_number": 14,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=14",
    "evidence_text": "-82% | 82% | PRODUKT | POLSKII | 82% | Masło ekstra Polskie",
    "valid_from": "2025-12-30",
    "valid_to": "2026-01-02"
@@ -39,8 +39,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "-82%",
-   "page_number": 12,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=12",
+   "page_number": 14,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=14",
    "evidence_text": "-82% | 82% | Masło ekstra Polskie",
    "valid_from": "2025-12-30",
    "valid_to": "2026-01-02"
@@ -50,8 +50,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "3+3 GRATIS",
-   "page_number": 13,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=13",
+   "page_number": 15,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=15",
    "evidence_text": "3+3 GRATIS | Cenaza Iszt- | 4,49 | 3+3 | poza promocją: | Limit dzienny 6 szt. gratis | na kartę MB. | GRATIS | LIVoIIL | LOIL | n | 9 | VTCCUVD | 1 | 8 | 9 | 32 | ttuszczu | 3,2 | ttuszczu",
    "valid_from": "2025-12-30",
    "valid_to": "2026-01-02"
@@ -457,50 +457,6 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 7,
-   "source_url": "https://marketdino.pl/gazetka/390#strona-7",
-   "evidence_text": "2+1 GRATIS",
-   "valid_from": "2026-12-30",
-   "valid_to": "2026-12-31"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "3+2 GRATIS",
-   "page_number": 8,
-   "source_url": "https://marketdino.pl/gazetka/390#strona-8",
-   "evidence_text": "3+2 GRATIS |  |  | Cena przy zakupie butelka bezzwrotna, 330 ml 1 szt. 4,89 z7 (9,78 2ł/l) Cena za szt.przy zakupie 1 szt. 5 szt. 2,93 29 (5,86 2ł/1) Cena za szt. przy zakupie Najniższa cena z 30 dni 6 szt przed obniżką",
-   "valid_from": "2026-12-30",
-   "valid_to": "2026-12-31"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "4+4 GRATIS",
-   "page_number": 8,
-   "source_url": "https://marketdino.pl/gazetka/390#strona-8",
-   "evidence_text": "4+4 GRATIS",
-   "valid_from": "2026-12-30",
-   "valid_to": "2026-12-31"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "6+4 GRATIS",
-   "page_number": 8,
-   "source_url": "https://marketdino.pl/gazetka/390#strona-8",
-   "evidence_text": "6+4 GRATIS | butelka |  | Cena przy zakupie 6,99 zł (7,98 zł/I) puszka, 0,5 1 szt. Cena za szt. przy zakupie Cena przy zakupie 4,15 27 (8,30 zł/I) 10 szt. (2,39 z7 (4,78 2ł/1) 1 szt. Najniższa cena z 30 dni Cena za szt. przy z",
-   "valid_from": "2026-12-30",
-   "valid_to": "2026-12-31"
-  },
-  {
-   "store": "Dino",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "2+1 GRATIS",
    "page_number": 12,
    "source_url": "https://marketdino.pl/gazetka/389#strona-12",
    "evidence_text": "2+1 GRATIS",
@@ -512,8 +468,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "3+1 GRATIS",
-   "page_number": 66,
-   "source_url": "https://marketdino.pl/gazetka/389#strona-66",
+   "page_number": 67,
+   "source_url": "https://marketdino.pl/gazetka/389#strona-67",
    "evidence_text": "3+1 GRATIS |  |  | Cena przy zakupie 1 szt. 4,89 2ł (9,78 2ł/I) Cena za szt. przy zakupie 4 szt. 3,66 2ł (7,32 zł/I) Najniższa cena z 30 dni przed obniżką: (4,74 zł ęówniez AMYSKÓW",
    "valid_from": "2026-12-30",
    "valid_to": "2027-01-05"
@@ -523,8 +479,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "4+4 GRATIS",
-   "page_number": 67,
-   "source_url": "https://marketdino.pl/gazetka/389#strona-67",
+   "page_number": 68,
+   "source_url": "https://marketdino.pl/gazetka/389#strona-68",
    "evidence_text": "4+4 GRATIS",
    "valid_from": "2026-12-30",
    "valid_to": "2027-01-05"
@@ -534,8 +490,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "6+4 GRATIS",
-   "page_number": 68,
-   "source_url": "https://marketdino.pl/gazetka/389#strona-68",
+   "page_number": 69,
+   "source_url": "https://marketdino.pl/gazetka/389#strona-69",
    "evidence_text": "6+4 GRATIS |  |  | Cena przy zakupie 1 szt. 3,99 2ł (7,98 zł/I) Cena za szt. przy zakupie 10 szt. 2,39 2ł (4,78 zł/I) Najniższa cena z 30 dni przed obniżką: (2,49 2ł Nie łączy się z ofertą 11 za 10",
    "valid_from": "2026-12-30",
    "valid_to": "2027-01-05"
@@ -545,8 +501,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 68,
-   "source_url": "https://marketdino.pl/gazetka/389#strona-68",
+   "page_number": 69,
+   "source_url": "https://marketdino.pl/gazetka/389#strona-69",
    "evidence_text": "2+1 GRATIS",
    "valid_from": "2026-12-30",
    "valid_to": "2027-01-05"
@@ -556,8 +512,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "3+2 GRATIS",
-   "page_number": 69,
-   "source_url": "https://marketdino.pl/gazetka/389#strona-69",
+   "page_number": 70,
+   "source_url": "https://marketdino.pl/gazetka/389#strona-70",
    "evidence_text": "3+2 GRATIS |  |  | Cena przy zakupie 1 szt. 4,89 zł (9,78 2ł/I) Cena za szt. przy zakupie 5 szt. 2,93 2ł (5,86 z2ł/I) Najniższa cena z 30 dni przed obniżką: 3,69 2ł Nie łączy się z ofertą 11 za 10",
    "valid_from": "2026-12-30",
    "valid_to": "2027-01-05"
@@ -567,8 +523,8 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+1 GRATIS",
-   "page_number": 92,
-   "source_url": "https://marketdino.pl/gazetka/389#strona-92",
+   "page_number": 93,
+   "source_url": "https://marketdino.pl/gazetka/389#strona-93",
    "evidence_text": "2+1 GRATIS | rodzipsgoL |  | Cena przy zakupie L@ys 1 szt 49 z4 (47,45 52,72 zł/kg) 6,32 20 3 szt . ega (31,60 35,11 zł/kg) ag Najnizsza cena z 30 dni Faprika przed obniżkq: (7,49 20",
    "valid_from": "2026-12-30",
    "valid_to": "2027-01-05"
