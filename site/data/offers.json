@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2027-01-01T12:09:58+01:00",
- "last_success_at": "2027-01-01T12:09:58+01:00",
+ "generated_at": "2027-01-02T11:28:30+01:00",
+ "last_success_at": "2027-01-02T11:28:30+01:00",
  "offers": [
   {
    "id": "b2f6866b61b6528a",
@@ -37,7 +37,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/09_pantry/09-47_canned-food/09-47-03_pickled-vegetables/pl/63720000/0/63720000-0-1-ALL_SEASONS_KORNISZONY_PREMIUM_350G.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "33a4876acc893fed",
@@ -73,7 +73,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-12_avocados/pl/12150000/0/12150000-0-1-AWOKADO_HASS.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "5b5de8aa2966fe2c",
@@ -109,7 +109,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-08_bananas/pl/61510000/0/56240001-0-3-BIO_BANANY_KG.png",
    "confidence": 0.8,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "1fa6b9e2b90cad8c",
@@ -145,7 +145,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/10_non-alcoholic-beverages/10-80_carbonates/10-80-01_softdrinks-fruit-carbonates/pl/80207230000/0/80207230000-0-2-K._COCA_COLA_2L_PET.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "f18b338bed7b4a03",
@@ -181,7 +181,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/pds-asset-migration/8008757/pl/8008757-filety-z-tunczyka-w-sosie-wlasnym-01.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "5f1c80de03b6644c",
@@ -217,7 +217,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/11_snacking/11-44_savoury-crackers/11-44-01_savoury-biscuits-crackers/pl/36250000/0/36250000-0-1-LAJKONIK_KRAKERSY_SOLONE_180G.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "9ad423436e270bf3",
@@ -253,7 +253,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-06_citrus/pl/61370000/0/61370000-0-1-LIMONKA_SZT.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "762c2ebc88ef346c",
@@ -289,7 +289,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/11_snacking/11-86_chips-snacks/11-86-01_chips/pl/7680002/0/768-Crunchips-Roasted-Ribs-130g.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "f0dba46179f987d4",
@@ -325,7 +325,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-06_frankfurter-sausages/pl/58250002/0/5825-PAROWKI-100-MIESA-BEZ-KONSERWA-200G-01.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "1c172d4f8c0eca29",
@@ -361,7 +361,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/16_household/16-10_paper-products/16-10-01_toilet-paper/pl/80220690000/0/8022069_2.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "a2796776c096da65",
@@ -397,7 +397,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/10_non-alcoholic-beverages/10-05_water/10-05-01_water/pl/80215240000/0/80215240000-0-1-K.%C5%BBYWIEC_ZDR%C3%93J_WODA_MOCNY_GAZ_1%2C5L.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "9c57a83da7c934b1",
@@ -433,7 +433,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/10_non-alcoholic-beverages/10-05_water/10-05-01_water/pl/80215150000/0/80215150000-0-1-K.%C5%BBYWIEC_ZDR%C3%93J_WODA_NIEGAZ_1%2C5L.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "de7c2baa51e3ff43",
@@ -469,7 +469,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/04_dairy/04-84_cheese-cheese-alternatives/04-84-02_soft-cheese/pl/80044210000/0/80044210000-0-1-%21ZOTT_MOZZARELLA_CLASSIC_125G.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "cfecabd1b700f52a",
@@ -505,7 +505,7 @@
    "image_url": "https://prd.an-pcm.com/dam/products/04_dairy/04-50_long-life-milk-products-milk-substitutes/04-50-02_long-life-milk/pl/17780000/0/17780000-0-1-%C5%81ACIATE_MLEKO_3%2C2_UHT_1L.png",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "2c8c3129f1f81f39",
@@ -541,7 +541,7 @@
    "image_url": "https://kaufland.media.schwarz/is/image/schwarz/09700082a-1?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "ed842216440996c8",
@@ -577,7 +577,7 @@
    "image_url": "img/lidl/0a29e394c0385864.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "e550694da0081c9b",
@@ -613,7 +613,7 @@
    "image_url": "img/lidl/235bd6ca384a4510.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "e0059ed1b1560aea",
@@ -649,7 +649,7 @@
    "image_url": "img/lidl/98cf02439b74efc6.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "22bc46ce59c802fc",
@@ -685,7 +685,7 @@
    "image_url": "img/lidl/9b53ae2fa34d135d.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "b50868bca382d699",
@@ -721,7 +721,7 @@
    "image_url": "img/lidl/7c38d843b9d924d1.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "d7cba5e95eefc941",
@@ -757,7 +757,7 @@
    "image_url": "img/lidl/6cff63340b43543a.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "e0fac91d0c153791",
@@ -793,7 +793,7 @@
    "image_url": "img/lidl/0ec3e56657b733fa.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "255f7f9a63b3c0ce",
@@ -829,7 +829,7 @@
    "image_url": "img/lidl/f5d9ff80104ae861.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "9a5cb9ebc45eb004",
@@ -865,7 +865,7 @@
    "image_url": "img/lidl/9d9863d21875bcea.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "6a8b47e3a52e8b5d",
@@ -901,7 +901,7 @@
    "image_url": "img/lidl/b3720b1aff20e207.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "332af5dd6ba46832",
@@ -937,7 +937,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.17&x2r=1&y1r=0.13&y2r=0.46&s=8f946d894aeb57726f1d7d3275d79e95",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "ea734e5b0c2dcd8d",
@@ -973,7 +973,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FBdh5ckWQ%2Fp-8.webp&w=600&x1r=0.28&x2r=0.54&y1r=0.45&y2r=0.64&s=f48ab1cf1d87c49c464adc2cb1f528fe",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "d4dc65031e7ea93b",
@@ -1009,7 +1009,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.64&x2r=0.96&y1r=0.52&y2r=0.74&s=529d5adc9358696a3381e6130c4243c2",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "f3c0982623b6a31e",
@@ -1045,7 +1045,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.04&x2r=0.34&y1r=0.71&y2r=0.96&s=78c676b40c8de8377f89ca6bc06129b9",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "ca2e4b52a349e114",
@@ -1081,7 +1081,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FBdh5ckWQ%2Fp-3.webp&w=600&x1r=0.04&x2r=0.49&y1r=0.69&y2r=0.96&s=7b2812a404668a4376eb3e666ea04ec7",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "7ed0b37dc51cb1dd",
@@ -1117,7 +1117,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FaMv3f_eQ%2Fp-replacement-hiofYWEL-4.webp&w=600&x1r=0.02&x2r=0.62&y1r=0.08&y2r=0.64&s=14215a62ee2e0d282f445eec595b5e0f",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "c883a41c7df3da39",
@@ -1153,7 +1153,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-26.webp&w=600&x1r=0.5&x2r=0.99&y1r=0.23&y2r=0.42&s=bc27f349159ee4057bc43e138d3607c4",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "e829125841711aca",
@@ -1189,7 +1189,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-26.webp&w=600&x1r=0.5&x2r=0.99&y1r=0.01&y2r=0.22&s=a179dfb8eda2e0c5d4b58583451aa4f9",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "2352c041e0f77823",
@@ -1225,7 +1225,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FTRBU33tJ%2Fp-9.webp&w=600&x1r=0.03&x2r=0.36&y1r=0.52&y2r=0.73&s=b02c1697808fca2648134de06a4a2b22",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "89ac64e6891520a2",
@@ -1261,7 +1261,7 @@
    "image_url": "img/stokrotka/b8f656f29f240a14.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "e005c29d2886287f",
@@ -1297,7 +1297,7 @@
    "image_url": "img/stokrotka/aaca68d199360e94.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "1bd6355c089efa93",
@@ -1333,7 +1333,7 @@
    "image_url": "img/stokrotka/273a5f4409732eb3.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "3ae0247a98e377b6",
@@ -1369,7 +1369,7 @@
    "image_url": "img/stokrotka/06582df22f536bff.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "7ea64a400e83496c",
@@ -1405,7 +1405,7 @@
    "image_url": "img/stokrotka/53dd3f6194b5a01f.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "ddbf66fcd52826cd",
@@ -1441,7 +1441,7 @@
    "image_url": "img/stokrotka/5c14bd447a44cdeb.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "28e1846f89875b9e",
@@ -1477,7 +1477,7 @@
    "image_url": "img/stokrotka/b7b63b62f8979066.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "d58c1c254a1a785e",
@@ -1513,7 +1513,7 @@
    "image_url": "img/stokrotka/45bf8227fa890883.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "cc5a4ef922ef7661",
@@ -1549,7 +1549,7 @@
    "image_url": "img/stokrotka/fbd6b1c926de0d95.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "7828699fcfd15e72",
@@ -1585,7 +1585,7 @@
    "image_url": "img/stokrotka/9bf36ee4333b2e71.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "cad48d6d6861dc3b",
@@ -1621,7 +1621,7 @@
    "image_url": "img/stokrotka/7a9c2144be6f168a.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "1141251bd6997590",
@@ -1657,7 +1657,7 @@
    "image_url": "img/stokrotka/a6cbcca269edb7df.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "679bb9e804f074b8",
@@ -1693,7 +1693,7 @@
    "image_url": "img/stokrotka/58eee51c90d75c69.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "b38b2a725b2f7125",
@@ -1729,7 +1729,7 @@
    "image_url": "img/stokrotka/739d564307379c90.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "560ebecb765c74be",
@@ -1765,7 +1765,7 @@
    "image_url": "img/stokrotka/976d9ace16438511.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "6d961ac57caf50fe",
@@ -1801,7 +1801,7 @@
    "image_url": "img/stokrotka/eb1f9f4bb52fde4c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "5ceca74a0a9906ff",
@@ -1837,7 +1837,7 @@
    "image_url": "img/stokrotka/1a6aec3e8530a75d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "d4feadbbaa8a1385",
@@ -1873,7 +1873,7 @@
    "image_url": "img/stokrotka/7477e073266ea7fd.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "41f8375e1099d87a",
@@ -1909,7 +1909,7 @@
    "image_url": "img/stokrotka/fea82d2e7336bfa4.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "5ab81894beffc016",
@@ -1945,7 +1945,7 @@
    "image_url": "img/stokrotka/4412632cf9b54df9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "ef193e1269f3f386",
@@ -1981,7 +1981,7 @@
    "image_url": "img/stokrotka/1e519dc5591901e2.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "6d48c618b0ef5d0c",
@@ -2017,7 +2017,7 @@
    "image_url": "img/stokrotka/3ec23102cdc6862b.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "acba738fc7649552",
@@ -2053,7 +2053,7 @@
    "image_url": "img/stokrotka/fc2764011f79ba84.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "b3c8177f2d941f67",
@@ -2089,7 +2089,7 @@
    "image_url": "img/stokrotka/bd3bd20ae8b5ff75.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "0891212b0e9a27ef",
@@ -2125,7 +2125,7 @@
    "image_url": "img/stokrotka/9e72bfe959aeb82e.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "ec92a3f9910ef5fd",
@@ -2161,7 +2161,7 @@
    "image_url": "img/stokrotka/a4b9c50a0439bfad.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "ade32546ce5563a4",
@@ -2197,7 +2197,7 @@
    "image_url": "img/stokrotka/261c32dc02c55cf4.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "3b461bed5912bd60",
@@ -2233,7 +2233,7 @@
    "image_url": "img/stokrotka/1da22fa46ad54e56.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "e06f57da5f3310b9",
@@ -2269,7 +2269,7 @@
    "image_url": "img/stokrotka/a64df852d5226889.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "59369de9eaecd9d7",
@@ -2305,7 +2305,7 @@
    "image_url": "img/stokrotka/86c7e308388d8425.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "ea5e62b43ff8e074",
@@ -2341,7 +2341,7 @@
    "image_url": "img/stokrotka/ed40e5ed992e681c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "3d31169e8545cb4e",
@@ -2377,7 +2377,7 @@
    "image_url": "img/stokrotka/5990b1b2df1e3959.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "7e817bf42ca49120",
@@ -2413,7 +2413,7 @@
    "image_url": "img/stokrotka/9a04787cd9ffd610.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "1ff32b6eda71307e",
@@ -2449,7 +2449,7 @@
    "image_url": "img/stokrotka/3e3f26fc0640e431.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "544125ba3e3a8998",
@@ -2485,7 +2485,7 @@
    "image_url": "img/stokrotka/ea1a36251b96eeac.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "7a213e13388cfa59",
@@ -2521,7 +2521,7 @@
    "image_url": "img/stokrotka/ede6719c7513e961.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "7f24096a4eb8fa4d",
@@ -2557,7 +2557,7 @@
    "image_url": "img/stokrotka/e9cc55191293894d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "8b6e83d149c0e69c",
@@ -2593,7 +2593,7 @@
    "image_url": "img/stokrotka/3a76991ae9081687.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "57f300ff499864dd",
@@ -2629,7 +2629,7 @@
    "image_url": "img/stokrotka/29dd8514016ee114.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "9d40ef98fe0fcc32",
@@ -2665,7 +2665,7 @@
    "image_url": "img/stokrotka/1175e2c793801c06.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "1c52387096ca77d5",
@@ -2701,7 +2701,7 @@
    "image_url": "img/stokrotka/4bf22d8be7273bd9.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "f94b4860c9ab330a",
@@ -2737,7 +2737,7 @@
    "image_url": "img/stokrotka/a638cdd0282d3980.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "5e88541e6a7d1b2a",
@@ -2773,7 +2773,7 @@
    "image_url": "img/stokrotka/f11b4a16798f78ae.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "b4282a57a8d11339",
@@ -2809,7 +2809,7 @@
    "image_url": "img/stokrotka/7024e3863bb7d227.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "59cf596a7c486ec8",
@@ -2845,7 +2845,7 @@
    "image_url": "img/stokrotka/df48244f1bf45cf7.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "09a3805cc3d71f6f",
@@ -2881,7 +2881,7 @@
    "image_url": "img/stokrotka/baf9dd38544eed99.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "e9545915c452e499",
@@ -2917,7 +2917,7 @@
    "image_url": "img/stokrotka/3a0bf522689667c5.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "348c8325e45f0471",
@@ -2953,7 +2953,7 @@
    "image_url": "img/stokrotka/ba9cf2d168337a5c.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "f5a767d7886bb706",
@@ -2989,7 +2989,7 @@
    "image_url": "img/stokrotka/3235ba8bba591132.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "c4a1c14ce20b149d",
@@ -3025,7 +3025,7 @@
    "image_url": "img/stokrotka/9ad5d0e0930b7a81.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "c75146def65ee97c",
@@ -3061,7 +3061,7 @@
    "image_url": "img/stokrotka/aca472a8aa7609fa.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "f5dbc07ed7d08009",
@@ -3097,7 +3097,7 @@
    "image_url": "img/stokrotka/1ae111cf80111fea.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "7885e12f920ff6eb",
@@ -3133,7 +3133,7 @@
    "image_url": "img/stokrotka/6543b8d5feb0e1c6.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "9a08dda049be498b",
@@ -3169,7 +3169,7 @@
    "image_url": "img/stokrotka/03e1c44b32693492.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "9f83d6ae13e24349",
@@ -3205,7 +3205,7 @@
    "image_url": "img/stokrotka/20bf062dc8743835.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "95926af45ef3d890",
@@ -3241,7 +3241,7 @@
    "image_url": "img/stokrotka/fbe56d27f482f27d.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "19b1ceddbb8955b5",
@@ -3277,7 +3277,7 @@
    "image_url": "img/auchan/fe6604c6968927a7.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "e4d36e6d2a644d9e",
@@ -3313,7 +3313,7 @@
    "image_url": "img/auchan/7a71f0cd1902f475.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "14d3bc66deed7949",
@@ -3349,7 +3349,7 @@
    "image_url": "img/auchan/4eacd34219e21f5a.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "2a3a6797844867a3",
@@ -3385,7 +3385,7 @@
    "image_url": "img/auchan/551071b582fe88bf.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "9b23e3f319205e13",
@@ -3421,7 +3421,7 @@
    "image_url": "img/auchan/0e47e8b758faece9.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "f3b33a36a5253d93",
@@ -3457,7 +3457,7 @@
    "image_url": "img/auchan/930ce6312017c909.jpg",
    "confidence": 0.65,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "3932db25badea984",
@@ -3493,7 +3493,7 @@
    "image_url": "img/dino/f0d2160e9f88da48.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "9f0a7bb5ca0692d6",
@@ -3529,7 +3529,7 @@
    "image_url": "img/dino/7c34ea44d159749b.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "aedcae2d576eb42e",
@@ -3565,7 +3565,7 @@
    "image_url": "img/dino/f4e8994e3111e0cc.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "0e767f3a5869ffe4",
@@ -3601,7 +3601,7 @@
    "image_url": "img/dino/a27ef46061b913fd.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "776b55886095586a",
@@ -3637,7 +3637,7 @@
    "image_url": "img/dino/ff77379a40f58b9b.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "bf0b06225f9c8602",
@@ -3673,7 +3673,7 @@
    "image_url": "img/dino/bc30ab45064f3919.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "0eebca27d795ab13",
@@ -3709,7 +3709,7 @@
    "image_url": "img/dino/abfa7a28cd7d5ca8.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "74fa443697b35ee0",
@@ -3745,7 +3745,7 @@
    "image_url": "img/dino/e16626d021936036.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "051ed6ddd1c4ec95",
@@ -3781,7 +3781,7 @@
    "image_url": "img/dino/5ddaa319dac941d3.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "6a0886d9d656f7af",
@@ -3817,7 +3817,7 @@
    "image_url": "img/dino/598063df87111796.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "03972f634660a7fe",
@@ -3853,7 +3853,7 @@
    "image_url": "img/dino/c8e5dd002d32e3cc.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "db111b88b3af5c4a",
@@ -3889,7 +3889,7 @@
    "image_url": "img/dino/0338bce306d2f539.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "cf343e447cf7be4e",
@@ -3925,7 +3925,7 @@
    "image_url": "img/dino/4e9e5011ac02e124.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "4fe1513a53d7830a",
@@ -3961,7 +3961,7 @@
    "image_url": "img/dino/82589ce1f79f05f3.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "1a0654fcff9621f7",
@@ -3997,7 +3997,7 @@
    "image_url": "img/dino/178bc3caf39ee3fa.jpg",
    "confidence": 0.7,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "a20ad6b584c2c460",
@@ -4033,7 +4033,7 @@
    "image_url": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700052_P.jpg?wid=400",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "3f670d45a349139f",
@@ -4069,7 +4069,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FVNAgjU-F%2Fp-20.webp&w=600&x1r=0&x2r=0.5&y1r=0.53&y2r=0.74&s=d9ae7ec341aca2b551863e667e8e065e",
    "confidence": 0.85,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "ea1e9a181fdce2df",
@@ -4105,7 +4105,7 @@
    "image_url": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FVNAgjU-F%2Fp-8.webp&w=600&x1r=0.108&x2r=0.455&y1r=0&y2r=0.329&s=fd9a0c03d9a0af5afcb73fc84463aaf2",
    "confidence": 0.95,
    "verification_status": "confirmed_source",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "5b84bffb6824bd29",
@@ -4141,7 +4141,7 @@
    "image_url": "img/stokrotka/f919aba9533ce3d2.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "40d95a9d79835fde",
@@ -4177,7 +4177,7 @@
    "image_url": "img/stokrotka/b9f2a2fc8d48b3ea.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "97638f24fedf0182",
@@ -4213,7 +4213,7 @@
    "image_url": "img/stokrotka/0964d38539366efb.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "cb6edc39e79b9378",
@@ -4249,7 +4249,7 @@
    "image_url": "img/stokrotka/bae6743482785bc3.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "1bc6588be1b585b5",
@@ -4285,7 +4285,7 @@
    "image_url": "img/stokrotka/cbc9be34ebc663b5.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "db91f18f2659d375",
@@ -4321,7 +4321,7 @@
    "image_url": "img/stokrotka/cdd422696e507338.jpg",
    "confidence": 0.75,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "bf8511304f32afbd",
@@ -4357,7 +4357,7 @@
    "image_url": "img/lidl/4de2382b8e082081.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   },
   {
    "id": "55bc7826487944b0",
@@ -4393,15 +4393,15 @@
    "image_url": "img/lidl/5ce99e4122b50aa7.jpg",
    "confidence": 0.8,
    "verification_status": "auto_extracted",
-   "last_seen_at": "2027-01-01T12:09:58+01:00"
+   "last_seen_at": "2027-01-02T11:28:30+01:00"
   }
  ],
  "sources": [
   {
    "store": "Kaufland",
    "status": "ok",
-   "last_success_at": "2027-01-01T12:09:58+01:00",
-   "checked_at": "2027-01-01T12:06:41+01:00",
+   "last_success_at": "2027-01-02T11:28:30+01:00",
+   "checked_at": "2027-01-02T11:25:01+01:00",
    "error_summary": null,
    "offer_count": 2,
    "review_count": 0,
@@ -4411,8 +4411,8 @@
   {
    "store": "Aldi",
    "status": "ok",
-   "last_success_at": "2027-01-01T12:09:58+01:00",
-   "checked_at": "2027-01-01T12:06:42+01:00",
+   "last_success_at": "2027-01-02T11:28:30+01:00",
+   "checked_at": "2027-01-02T11:25:04+01:00",
    "error_summary": null,
    "offer_count": 14,
    "review_count": 0,
@@ -4422,8 +4422,8 @@
   {
    "store": "Netto",
    "status": "ok",
-   "last_success_at": "2027-01-01T12:09:58+01:00",
-   "checked_at": "2027-01-01T12:06:44+01:00",
+   "last_success_at": "2027-01-02T11:28:30+01:00",
+   "checked_at": "2027-01-02T11:25:05+01:00",
    "error_summary": null,
    "offer_count": 11,
    "review_count": 0,
@@ -4433,8 +4433,8 @@
   {
    "store": "Lidl",
    "status": "ok",
-   "last_success_at": "2027-01-01T12:09:58+01:00",
-   "checked_at": "2027-01-01T12:06:58+01:00",
+   "last_success_at": "2027-01-02T11:28:30+01:00",
+   "checked_at": "2027-01-02T11:25:22+01:00",
    "error_summary": null,
    "offer_count": 12,
    "review_count": 1,
@@ -4444,11 +4444,11 @@
   {
    "store": "Biedronka",
    "status": "ok",
-   "last_success_at": "2027-01-01T12:09:58+01:00",
-   "checked_at": "2027-01-01T12:07:04+01:00",
+   "last_success_at": "2027-01-02T11:28:30+01:00",
+   "checked_at": "2027-01-02T11:25:25+01:00",
    "error_summary": null,
    "offer_count": 0,
-   "review_count": 16,
+   "review_count": 17,
    "source_url": "https://www.biedronka.pl/pl/gazetki",
    "note": "Oferty odczytane automatycznie (OCR) z obrazów gazetki — sprawdź szczegóły w gazetce"
   },
@@ -4466,8 +4466,8 @@
   {
    "store": "Auchan",
    "status": "ok",
-   "last_success_at": "2027-01-01T12:09:58+01:00",
-   "checked_at": "2027-01-01T12:08:34+01:00",
+   "last_success_at": "2027-01-02T11:28:30+01:00",
+   "checked_at": "2027-01-02T11:27:01+01:00",
    "error_summary": null,
    "offer_count": 6,
    "review_count": 0,
@@ -4477,8 +4477,8 @@
   {
    "store": "Rossmann",
    "status": "ok",
-   "last_success_at": "2027-01-01T12:09:58+01:00",
-   "checked_at": "2027-01-01T12:09:21+01:00",
+   "last_success_at": "2027-01-02T11:28:30+01:00",
+   "checked_at": "2027-01-02T11:27:49+01:00",
    "error_summary": null,
    "offer_count": 0,
    "review_count": 0,
@@ -4488,8 +4488,8 @@
   {
    "store": "Stokrotka",
    "status": "ok",
-   "last_success_at": "2027-01-01T12:09:58+01:00",
-   "checked_at": "2027-01-01T12:09:28+01:00",
+   "last_success_at": "2027-01-02T11:28:30+01:00",
+   "checked_at": "2027-01-02T11:27:57+01:00",
    "error_summary": null,
    "offer_count": 62,
    "review_count": 24,
@@ -4499,8 +4499,8 @@
   {
    "store": "Dino",
    "status": "ok",
-   "last_success_at": "2027-01-01T12:09:58+01:00",
-   "checked_at": "2027-01-01T12:09:51+01:00",
+   "last_success_at": "2027-01-02T11:28:30+01:00",
+   "checked_at": "2027-01-02T11:28:27+01:00",
    "error_summary": null,
    "offer_count": 15,
    "review_count": 7,

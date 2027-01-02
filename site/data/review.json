@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:09:58+01:00",
+ "generated_at": "2027-01-02T11:28:30+01:00",
  "items": [
   {
    "store": "Lidl",
@@ -83,8 +83,19 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "1+1 GRATIS",
-   "page_number": 59,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=59",
+   "page_number": 41,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=41",
+   "evidence_text": "1+1 GRATIS | koszy | oznaczonych | ZABAWKI 1+1 GRATIS\" .",
+   "valid_from": "2025-12-30",
+   "valid_to": "2026-01-02"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "1+1 GRATIS",
+   "page_number": 61,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=61",
    "evidence_text": "1+1 GRATIS | 1+1 | GRATIS| | Tańszy produktgratis",
    "valid_from": "2025-12-30",
    "valid_to": "2026-01-02"
@@ -94,10 +105,21 @@
    "status": "needs_review",
    "reason": "brak nazwy",
    "promo_label": "2+2 GRATIS",
-   "page_number": 90,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=90",
+   "page_number": 92,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=92",
    "evidence_text": "2+2 GRATIS | E | Moje | Dada | chvreahnmahonr | 2+2 | AquA | GRATIS | Dada | Chusteczki nawilżane | Dada Aqua; 50 szt./52 szt | 6,99 | Cenaza Iopak | poza promocja b,i40i3/szt | Limit dzienny 2 opak. gratis na kartę MB_",
    "valid_from": "2025-12-30",
+   "valid_to": "2026-01-02"
+  },
+  {
+   "store": "Biedronka",
+   "status": "needs_review",
+   "reason": "brak nazwy",
+   "promo_label": "3+3 GRATIS",
+   "page_number": 4,
+   "source_url": "https://www.biedronka.pl/pl/press,id,j4kfheqj1,title,festiwal-nabiau-oferta-od-29-12#page=4",
+   "evidence_text": "3+3 GRATIS | Wypasione 3,29, | APKĄ | Dodrorho | Cenaza Iszt. | 3+3 | 4,49 | poza promocją: | Limit dzienny 6 szt. | gratis | nakartę MB. | GRATIS| | CKOUDI | CGRI | [ | 8 | 9 | 9 | CLIOUULD | 9 | 9 | 3,2 | ttuszczu",
+   "valid_from": "2025-12-29",
    "valid_to": "2026-01-02"
   },
   {
@@ -175,17 +197,6 @@
    "source_url": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=98",
    "evidence_text": "DRUGI ZA 1 ZŁ | XXL | DRUGI ZA | 1 | L | 74 | 88 | \" | Drugitanszy | produkt za 1zł | WSZYSTKIE | MIESZAJ | PRODUKTY | DOWOINIE- | BLEND-A-MED | Limit dzienny 2 szt.za 1zł na kartę MB. | 8",
    "valid_from": "2025-12-28",
-   "valid_to": "2026-01-02"
-  },
-  {
-   "store": "Biedronka",
-   "status": "needs_review",
-   "reason": "brak nazwy",
-   "promo_label": "3+3 GRATIS",
-   "page_number": 4,
-   "source_url": "https://www.biedronka.pl/pl/press,id,j4kfheqj1,title,festiwal-nabiau-oferta-od-29-12#page=4",
-   "evidence_text": "3+3 GRATIS | Wypasione 3,29, | APKĄ | Dodrorho | Cenaza Iszt. | 3+3 | 4,49 | poza promocją: | Limit dzienny 6 szt. | gratis | nakartę MB. | GRATIS| | CKOUDI | CGRI | [ | 8 | 9 | 9 | CLIOUULD | 9 | 9 | 3,2 | ttuszczu",
-   "valid_from": "2025-12-29",
    "valid_to": "2026-01-02"
   },
   {
