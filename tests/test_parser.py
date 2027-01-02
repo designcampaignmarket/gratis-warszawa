@@ -515,3 +515,9 @@ def test_auchan_new_badge_layout_2026_12():
     assert got["Masło Polskie ekstra, Mlekovita"] == (2, 1, "5,98")
     assert got["Piwo Beck's"][:2] == (5, 1)
     assert not any("Torebki" in n or "Chrzan" in n for n in got)   # „trzeci najtańszy za grosz” to nie GRATIS
+
+
+def test_page_dates_across_new_year():
+    # gazetka Biedronki od 29.12.2026: „30.12-2.01” to 30.12.2026–2.01.2027 (błąd z 1–2.01.2027)
+    assert page_dates("PONIEDZIAŁEK – PIĄTEK 30.12-2.01", date(2026, 12, 29)) == (date(2026, 12, 30), date(2027, 1, 2))
+    assert page_dates("TYLKO W PIĄTEK 2.01", date(2026, 12, 29)) == (date(2027, 1, 2), date(2027, 1, 2))

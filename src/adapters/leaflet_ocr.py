@@ -343,7 +343,7 @@ class BiedronkaAdapter(Adapter):
                 boxes = [OBox(*b) for b in c["boxes"]]
                 bmap = c.get("badges", {})
                 text = " ".join(b.text for b in sorted(boxes, key=lambda o: (o.y0, o.x0)))
-                pf, pt = page_dates(text, start.year)
+                pf, pt = page_dates(text, start)
                 dmap = c.setdefault("digits", {})
 
                 def _read_digits(x0, y0, x1, y1, _i=i, _c=c, _key=key_by_page.get(i)):

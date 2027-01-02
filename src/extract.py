@@ -491,25 +491,49 @@ PAGE_DATE_PATTERNS = [
 ]
 
 
-def page_dates(text: str, year: int):
-    """Daty z nagłówka strony Biedronki: „TYLKO W PONIEDZIAŁEK 30.11”, „30.11-2.12”."""
+def _near(ref, m: int, d: int):
+    """Data d.m w roku najbliższym dacie odniesienia (grudzień/styczeń na przełomie roku)."""
     from datetime import date as _d
+    best = None
+    for y in (ref.year - 1, ref.year, ref.year + 1):
+        try:
+            c = _d(y, m, d)
+        except ValueError:
+            continue
+        if best is None or abs((c - ref).days) < abs((best - ref).days):
+            best = c
+    return best
+
+
+def page_dates(text: str, ref):
+    """Daty z nagłówka strony Biedronki: „TYLKO W PONIEDZIAŁEK 30.11”, „30.12-2.01”.
+
+    ref: data startu gazetki (albo rok — wtedy 1 lipca tego roku). Rok każdej daty to ten,
+    w którym leży najbliżej startu gazetki: „30.12-2.01” z gazetki od 29.12.2026 ->
+    30.12.2026–2.01.2027 (przed 2.01.2027 wychodziło 30.12.2025–2.01.2026 i oferty znikały).
+    """
+    from datetime import date as _d
+    if isinstance(ref, int):
+        ref = _d(ref, 7, 1)
     t = clean_text(text)
     m = PAGE_DATE_PATTERNS[1][0].search(t)
     if m:
         d1, m1, d2, m2 = map(int, m.groups())
-        try:
-            y1 = year - 1 if m1 == 12 and m2 == 1 else year
-            return _d(y1, m1, d1), _d(year if not (m1 == 12 and m2 == 1) else year, m2, d2)
-        except ValueError:
-            pass
+        a = _near(ref, m1, d1)
+        if a:
+            b = _near(a, m2, d2)
+            if b and b < a:
+                try:
+                    b = b.replace(year=b.year + 1)
+                except ValueError:
+                    b = None
+            if b:
+                return a, b
     m = PAGE_DATE_PATTERNS[0][0].search(t)
     if m:
-        try:
-            d = _d(year, int(m.group(2)), int(m.group(1)))
+        d = _near(ref, int(m.group(2)), int(m.group(1)))
+        if d:
             return d, d
-        except ValueError:
-            pass
     return None, None
 
 
